@@ -1,0 +1,119 @@
+{
+  "autotest": "part_4",
+  "id": 4,
+  "questions": [
+    {
+      "question": "Dáta sú prenášané cez sieťové médium vo forme jednotiek a núl. Ako vie prijímajúce zariadenie rozlíšiť začiatok a koniec rámca?",
+      "answers": [
+        "Vysielajúce zariadenie odošle najprv špeciálny signál, v ktorom upozorní na prichádzajúce dáta.",
+        "Prijímajúce zariadenie identifikuje začiatok rámca podľa fyzickej adresy.",
+        "Vysielajúce zariadenie odošle tzv. out-of-band signál, aby príjemcu upozornil na začiatok rámca.",
+        "Vysielajúce zariadenie vloží do rámca špeciálne začiatočné a koncové bity."
+      ],
+      "correct_answer": ["Vysielajúce zariadenie vloží do rámca špeciálne začiatočné a koncové bity."]
+    },
+    {
+      "question": "Ktorú z nasledovných informácií považuje mailový klient za odosielateľa správy?",
+      "answers": [
+        "REPLY-TO:",
+        "MAIL FROM:",
+        "RCPT TO:",
+        "TO:",
+        "FROM:"
+      ],
+      "correct_answer": ["FROM:"]
+    },
+    {
+      "question": "Zariadenia spojovej vrstvy sú: (2 možnosti)",
+      "answers": [
+        "most",
+        "koncentrátor",
+        "prepínač",
+        "opakovač",
+        "smerovač"
+      ],
+      "correct_answer": ["most", "prepínač"]
+    },
+    {
+      "question": "Medzi FTP klientom (137.68.271.92:2049) a FTP serverom (66.42.58.223:21) je nadviazané TCP spojenie a vytvorený príkazový kanál. Klient a server spolu komunikujú v aktívnom režime FTP.",
+      "answers": [
+        "PORT 137.68.271.92,8,1",
+        "DIR",
+        "LIST",
+        "PORT 66.42.58.223,0,21",
+        "PORT 137.68.271.92,2049"
+      ],
+      "correct_answer": ["PORT 137.68.271.92,8,1"]
+    },
+    {
+      "question": "Ktorá z nasledujúcich bezdrôtových technológií sa používa na prenos dát na krátke vzdialenosti, pracujúca v nelicencovanom rádiovom pásme 2,4 GHz, má nízku spotrebu a je založená na lacných komunikačných mikročipoch?",
+      "answers": [
+        "Wi-Fi",
+        "GSM",
+        "Bluetooth",
+        "WiMAX",
+        "IrDA"
+      ],
+      "correct_answer": ["Bluetooth"]
+    },
+    {
+      "question": "Ktoré sú tri rozsahy privátnych IPv4 adries?",
+      "answers": [
+        "192.168.0.0/16",
+        "127.0.0.0/8",
+        "172.16.0.0/12",
+        "64.100.0.0/14",
+        "169.254.0.0/16"
+      ],
+      "correct_answer": ["192.168.0.0/16", "172.16.0.0/12", "127.0.0.0/8"]
+    },
+    {
+      "question": "Ktorá IPv4 adresa v bodkovom desiatkovom zápise (dotted decimal) zodpovedá adrese 11010111.00000000.01110001.11010011 zapísanej v binárnom tvare?",
+      "answers": [
+        "209.165.201.223",
+        "198.51.100.201",
+        "192.0.2.199",
+        "203.0.113.211",
+        "215.0.113.211"
+      ],
+      "correct_answer": ["215.0.113.211"]
+    },
+    {
+      "question": "Aká je minimálna veľkosť záhlavia TCP segmentu?",
+      "answers": [
+        "30 B",
+        "40 B",
+        "50 B",
+        "10 B",
+        "20 B"
+      ],
+      "correct_answer": ["20 B"]
+    },
+    {
+      "question": "Priraďte k protokolovým dátovým jednotkám OSI modelu.",
+      "answers": [
+        "bity: fyzická vrstva",
+        "segmenty: transportná vrstva",
+        "rámce: spojová (linková) vrstva",
+        "pakety: sieťová vrstva"
+      ],
+      "correct_answer": [
+        "bity: fyzická vrstva",
+        "segmenty: transportná vrstva",
+        "rámce: spojová (linková) vrstva",
+        "pakety: sieťová vrstva"
+      ]
+    },
+    {
+      "question": "Ako sa nazýva zoznam výnimiek (IP adries), na ktoré sa nebude aplikovať blacklist ani greylist?",
+      "answers": [
+        "DomainKeys Identified Mail (DKIM)",
+        "Sender Policy Framework (SPF)",
+        "Greylist",
+        "Whitelist",
+        "Realtime Blacklist (RBL)"
+      ],
+      "correct_answer": ["Whitelist"]
+    }
+  ]
+}

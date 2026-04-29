@@ -1,0 +1,2016 @@
+﻿{
+    "autotest":  "softverove_inzinierstvo_all",
+    "id":  "softverove-inzinierstvo",
+    "title":  "Softverove inzinierstvo - vsetky otazky",
+    "source":  "UVOD DO SOFTVEROVEHO INZINIERSTVA – TESTY-1.docx",
+    "tests":  [
+                  {
+                      "autotest":  "softverove_inzinierstvo_1",
+                      "id":  1,
+                      "title":  "Softverove inzinierstvo - Autotest 1",
+                      "questions":  [
+                                        {
+                                            "question":  "Zoraďte etapy životného cyklu softvéru (softvérového diela) do správneho poradia.",
+                                            "answers":  [
+                                                            "analýza požiadaviek: 1",
+                                                            "návrh: 2",
+                                                            "implementácia: 3",
+                                                            "testovanie: 4",
+                                                            "nasadenie: 5",
+                                                            "údržba a podpora: 6"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "analýza požiadaviek: 1",
+                                                                   "návrh: 2",
+                                                                   "implementácia: 3",
+                                                                   "testovanie: 4",
+                                                                   "nasadenie: 5",
+                                                                   "údržba a podpora: 6"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image1.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image1.png"
+                                        },
+                                        {
+                                            "question":  "Čo znamená skratka “UML“?",
+                                            "answers":  [
+                                                            "Uniform Modeling Language",
+                                                            "Unifying Model Language",
+                                                            "Unified Modeling Language",
+                                                            "Universal Modeling Language"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Unified Modeling Language"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image2.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image2.png"
+                                        },
+                                        {
+                                            "question":  "Aký je rozdiel medzi funkčnými a nefunkčnými požiadavkami v softvérovom inžinierstve?",
+                                            "answers":  [
+                                                            "Funkčné požiadavky popisujú, ako by mal softvérový systém fungovať, zatiaľ čo nefunkčné požiadavky popisujú, čo mal robiť.",
+                                                            "Funkčné požiadavky popisujú, čo by mal softvérový systém robiť, zatiaľ čo nefunkčné požiadavky popisujú, ako by mal fungovať.",
+                                                            "Funkčné požiadavky sú špecifické pre potreby používateľov, zatiaľ čo nefunkčné požiadavky sú špecifické pre architektúru systému.",
+                                                            "Funkčné požiadavky dokumentujú vývojári, zatiaľ čo nefunkčné požiadavky dokumentujú projektoví manažéri."
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Funkčné požiadavky popisujú, čo by mal softvérový systém robiť, zatiaľ čo nefunkčné požiadavky popisujú, ako by mal fungovať."
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image3.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image3.png"
+                                        },
+                                        {
+                                            "question":  "Čo je hlavným cieľom špecifikácie požiadaviek v softvérovom inžinierstve?",
+                                            "answers":  [
+                                                            "Identifikovať, dokumentovať a riadiť potreby a obmedzenia zainteresovaných strán.",
+                                                            "Overiť softvérový systém podľa požiadaviek.",
+                                                            "Vytvoriť zdrojový kód pre softvérový systém.",
+                                                            "Navrhnúť používateľské rozhranie softvérového systému."
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Identifikovať, dokumentovať a riadiť potreby a obmedzenia zainteresovaných strán."
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image4.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image4.png"
+                                        },
+                                        {
+                                            "question":  "Ktoré z nasledujúcich typov požiadaviek sa bežne zachytávajú v softvérovom inžinierstve?",
+                                            "answers":  [
+                                                            "nefunkčné požiadavky",
+                                                            "dynamické požiadavky",
+                                                            "obchodné požiadavky",
+                                                            "funkčné požiadavky"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "nefunkčné požiadavky",
+                                                                   "obchodné požiadavky",
+                                                                   "funkčné požiadavky"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image5.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image5.png"
+                                        },
+                                        {
+                                            "question":  "Čo je príkladom funkčnej požiadavky?",
+                                            "answers":  [
+                                                            "Po 10 minútach nečinnosti aplikácie automaticky obnoví obsah bez straty rozpracovaných údajov.",
+                                                            "Po odoslaní formulára systém vygeneruje PDF súbor s vyplnenými údajmi.",
+                                                            "Systém umožní používateľovi zaregistrovať sa pomocou e-mailu a hesla.",
+                                                            "Používateľ si bude môcť nastaviť dvojfaktorové overenie v nastaveniach účtu."
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Po odoslaní formulára systém vygeneruje PDF súbor s vyplnenými údajmi.",
+                                                                   "Systém umožní používateľovi zaregistrovať sa pomocou e-mailu a hesla.",
+                                                                   "Používateľ si bude môcť nastaviť dvojfaktorové overenie v nastaveniach účtu."
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image6.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image6.png"
+                                        },
+                                        {
+                                            "question":  "Čo je príkladom nefunkčnej požiadavky?",
+                                            "answers":  [
+                                                            "Ukladanie údajov musí prebiehať v súlade s požiadavkami na ochranu osobných údajov.",
+                                                            "Systém musí reagovať v priemere do 0,8 sekundy pri štandardnej záťaži.",
+                                                            "Softvér musí byť kompatibilný s najnovšími stabilnými verziami podporovaných operačných systémov.",
+                                                            "Systém bude zobrazovať chybové hlásenie pri zadaní neplatnej e-mailovej adresy pri registrácii."
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Ukladanie údajov musí prebiehať v súlade s požiadavkami na ochranu osobných údajov.",
+                                                                   "Systém musí reagovať v priemere do 0,8 sekundy pri štandardnej záťaži.",
+                                                                   "Softvér musí byť kompatibilný s najnovšími stabilnými verziami podporovaných operačných systémov."
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image7.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image7.png"
+                                        },
+                                        {
+                                            "question":  "Slovníky predstavujú metódu na zvýšenie presnosti dokumentácie požiadaviek.",
+                                            "answers":  [
+                                                            "Pravda",
+                                                            "Nepravda"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Pravda"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image8.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image8.png"
+                                        },
+                                        {
+                                            "question":  "Za akým účelom sa priradzujú požiadavkám priority v softvérovom inžinierstve?",
+                                            "answers":  [
+                                                            "Pre lepšie pochopenie požiadaviek zainteresovaných strán.",
+                                                            "Na overenie funkčnosti softvérového systému.",
+                                                            "Na určenie poradia, v ktorom budú požiadavky implementované.",
+                                                            "Pre návrh používateľského rozhrania softvérového systému."
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Na určenie poradia, v ktorom budú požiadavky implementované."
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image9.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image9.png"
+                                        },
+                                        {
+                                            "question":  "Koľko typov diagramov je zahrnutých v UML?",
+                                            "answers":  [
+                                                            "12",
+                                                            "10",
+                                                            "13",
+                                                            "14"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "14"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image10.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image10.png"
+                                        }
+                                    ]
+                  },
+                  {
+                      "autotest":  "softverove_inzinierstvo_2",
+                      "id":  2,
+                      "title":  "Softverove inzinierstvo - Autotest 2",
+                      "questions":  [
+                                        {
+                                            "question":  "Ktorý prípad použitia v nasledujúcom diagrame nemôže existovať samostatne, ale je začlenený do správania iného prípadu použitia?",
+                                            "answers":  [
+                                                            "F",
+                                                            "G",
+                                                            "I",
+                                                            "H",
+                                                            "D"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "H"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image11.png",
+                                                           "assets/software-engineering/image12.png",
+                                                           "assets/software-engineering/image13.png"
+                                                       ]
+                                        },
+                                        {
+                                            "question":  "V nasledujúcom diagrame, v ktorých dvoch prípadoch je znázornený vzťah generalizácie?",
+                                            "answers":  [
+                                                            "C a F",
+                                                            "F a H",
+                                                            "D a C",
+                                                            "D a B",
+                                                            "C a E"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "D a C"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image14.png",
+                                                           "assets/software-engineering/image15.png"
+                                                       ]
+                                        },
+                                        {
+                                            "question":  "Vzťah \u003c\u003cextend\u003e\u003e znázorňuje:",
+                                            "answers":  [
+                                                            "že prípady použitia voliteľne poskytujú v určitých bodoch dodatočnú funkčnosť ďalšiemu prípadu použitia",
+                                                            "správanie jedného prípadu použitia, ktorý nie je samostatný, ale je začlenený ako súčasť nejakého väčšieho prípadu použitia",
+                                                            "jeden prípad použitia zdedí správanie iného prípadu použitia",
+                                                            "jeden prípad použitia zahŕňa správanie externého aktéra v jeho správaní"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "že prípady použitia voliteľne poskytujú v určitých bodoch dodatočnú funkčnosť ďalšiemu prípadu použitia"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image16.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image16.png"
+                                        },
+                                        {
+                                            "question":  "Vzťah \u003c\u003cinclude\u003e\u003e znázorňuje:",
+                                            "answers":  [
+                                                            "správanie jedného prípadu použitia, ktorý nie je samostatný, ale je začlenený ako súčasť nejakého väčšieho prípadu použitia",
+                                                            "že prípady použitia voliteľne poskytujú v určitých bodoch dodatočnú funkčnosť ďalšiemu prípadu použitia",
+                                                            "jeden prípad použitia zdedí správanie iného prípadu použitia",
+                                                            "jeden prípad použitia zahŕňa správanie externého aktéra v jeho správaní"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "správanie jedného prípadu použitia, ktorý nie je samostatný, ale je začlenený ako súčasť nejakého väčšieho prípadu použitia"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image17.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image17.png"
+                                        },
+                                        {
+                                            "question":  "V diagrame prípadu použitia systému môže byť aktér umiestnený vnútri systémovej hranice.",
+                                            "answers":  [
+                                                            "Pravda",
+                                                            "Nepravda"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Nepravda"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image18.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image18.png"
+                                        },
+                                        {
+                                            "question":  "Pri vytváraní diagramu prípadov použitia musí mať každý prípad použitia priamy vzťah najmenej s jedným aktérom.",
+                                            "answers":  [
+                                                            "Pravda",
+                                                            "Nepravda"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Nepravda"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image19.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image19.png"
+                                        },
+                                        {
+                                            "question":  "Prípady použitia sú prostriedkom na zachytenie požiadaviek systému a špecifikujú, čo má systém byť schopný vykonať.",
+                                            "answers":  [
+                                                            "Pravda",
+                                                            "Nepravda"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Pravda"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image20.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image20.png"
+                                        },
+                                        {
+                                            "question":  "Ktorý aktér by mohol v nasledujúcom diagrame vyvolať prípad použitia F?",
+                                            "answers":  [
+                                                            "C",
+                                                            "K",
+                                                            "B",
+                                                            "L",
+                                                            "A"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "C",
+                                                                   "K",
+                                                                   "B"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image21.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image21.png"
+                                        },
+                                        {
+                                            "question":  "Ktorá definícia uvedená nižšie najlepšie popisuje prípad použitia?",
+                                            "answers":  [
+                                                            "prípad použitia je metóda, ktorú obchodný analytik používa na objasnenie toho. Ako by sa mal aktér správať",
+                                                            "prípad použitia predstavuje správanie aktéra, ktoré vyplýva z adekvátneho výkonu systému",
+                                                            "prípad použitia predstavuje súbor spôsobov správania sa subjektu (systému), ktoré poskytujú pozorovateľné výsledky jednému alebo viacerým aktérom",
+                                                            "prípad použitia predstavuje súbor krokov vykonaných aktérom pri pokuse o odhaľovanie správania sa aplikácie"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "prípad použitia predstavuje súbor spôsobov správania sa subjektu (systému), ktoré poskytujú pozorovateľné výsledky jednému alebo viacerým aktérom"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image22.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image22.png"
+                                        },
+                                        {
+                                            "question":  "Medzi základné prvky diagramu prípadov použitia patria:",
+                                            "answers":  [
+                                                            "hranica systému",
+                                                            "prípady použitia",
+                                                            "scenáre",
+                                                            "aktivity",
+                                                            "vzťahy"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "hranica systému",
+                                                                   "prípady použitia",
+                                                                   "vzťahy"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image23.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image23.png"
+                                        }
+                                    ]
+                  },
+                  {
+                      "autotest":  "softverove_inzinierstvo_3",
+                      "id":  3,
+                      "title":  "Softverove inzinierstvo - Autotest 3",
+                      "questions":  [
+                                        {
+                                            "question":  "Aký je primárny účel Scrum Mastera v tíme?",
+                                            "answers":  [
+                                                            "prideľovať úlohy členom tímu",
+                                                            "napísať kód pre vývojový tím",
+                                                            "uľahčovať a riadiť tím na princípoch Scrumu",
+                                                            "robiť všetky rozhodnutia za tím"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "uľahčovať a riadiť tím na princípoch Scrumu"
+                                                               ],
+                                            "images":  [
+
+                                                       ]
+                                        },
+                                        {
+                                            "question":  "Aká je v Scrume odporúčaná dĺžka sprintu?",
+                                            "answers":  [
+                                                            "2 týždne",
+                                                            "1 týždeň",
+                                                            "mesiac",
+                                                            "3 týždne"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "mesiac"
+                                                               ],
+                                            "images":  [
+
+                                                       ]
+                                        },
+                                        {
+                                            "question":  "Ktorý artefakt Scrumu je zodpovedný za zachytenie a uprednostnenie práce, ktorá sa má vykonať počas sprintu?",
+                                            "answers":  [
+                                                            "Sprint Backlog",
+                                                            "Burn-down chart",
+                                                            "Daily Scrum",
+                                                            "Product Backlog"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Sprint Backlog"
+                                                               ],
+                                            "images":  [
+
+                                                       ]
+                                        },
+                                        {
+                                            "question":  "Kto je zodpovedný za správu product backlogu v Scrume?",
+                                            "answers":  [
+                                                            "Product Owner",
+                                                            "vývojový tím",
+                                                            "zainteresované strany",
+                                                            "Scrum Master"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Product Owner"
+                                                               ],
+                                            "images":  [
+
+                                                       ]
+                                        },
+                                        {
+                                            "question":  "Ktorá udalosť v Scrume sa používa na kontrolu a prispôsobenie product backlogu, sprint backlogu a vykonávanej práce?",
+                                            "answers":  [
+                                                            "prehľad sprintu",
+                                                            "retrospektíva sprintu",
+                                                            "plánovanie sprintu",
+                                                            "daily scrum"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "daily scrum"
+                                                               ],
+                                            "images":  [
+
+                                                       ]
+                                        },
+                                        {
+                                            "question":  "Aký je účel Daily Scrum (Daily Standup) v Scrume?",
+                                            "answers":  [
+                                                            "diskutovať o cieli šprintu",
+                                                            "kontrolovať a schvaľovať prácu vykonanú v Sprinte",
+                                                            "na kontrolu pokroku a prispôsobenie Sprint Backlogu",
+                                                            "podávať správy vyššiemu manažmentu"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "na kontrolu pokroku a prispôsobenie Sprint Backlogu"
+                                                               ],
+                                            "images":  [
+
+                                                       ]
+                                        },
+                                        {
+                                            "question":  "Aká je úloha vývojového tímu v Scrume?",
+                                            "answers":  [
+                                                            "vytvoriť a udržiavať Product Backlog",
+                                                            "uprednostňovať príbehy používateľov",
+                                                            "na uľahčenie udalostí Scrumu",
+                                                            "vyvíjať produkt"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "vyvíjať produkt"
+                                                               ],
+                                            "images":  [
+
+                                                       ]
+                                        },
+                                        {
+                                            "question":  "Aká je v Scrume odporúčaná veľkosť tímu pre vývojový tím?",
+                                            "answers":  [
+                                                            "žiadna špecifická veľkosť",
+                                                            "5-9 členov",
+                                                            "15-20 členov",
+                                                            "1-2 členovia"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "5-9 členov"
+                                                               ],
+                                            "images":  [
+
+                                                       ]
+                                        },
+                                        {
+                                            "question":  "Ktoré z nasledujúcich tvrdení je pravdivé:",
+                                            "answers":  [
+                                                            "Product Owner určuje, ktoré funkcie alebo úlohy majú byť vyvinuté v rámci každého Sprintu.",
+                                                            "Scrum Master zabezpečuje, že Scrum udalosti a procesy sú správne implementované a",
+                                                            "dodržiavané.",
+                                                            "Úlohou Scrum Mastera je zabezpečiť, že Product Backlog obsahuje najdôležitejšie a prioritné",
+                                                            "úlohy na základe potrieb zákazníkov a trhu.",
+                                                            "Product Owner je zodpovedný za správu Product Backlogu, vrátane definovania a usporadúvania požiadaviek na produkt."
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Scrum Master zabezpečuje, že Scrum udalosti a procesy sú správne implementované a",
+                                                                   "dodržiavané.",
+                                                                   "Product Owner je zodpovedný za správu Product Backlogu, vrátane definovania a usporadúvania požiadaviek na produkt."
+                                                               ],
+                                            "images":  [
+
+                                                       ]
+                                        },
+                                        {
+                                            "question":  "Aký je hlavný rozdiel medzi Scrum Masterom a Product Ownerom?",
+                                            "answers":  [
+                                                            "Scrum Master je zodpovedný za určenie ceny produktu, zatiaľ čo Product Owner sleduje rýchlosť dodania.",
+                                                            "Scrum Master je zodpovedný za písanie user story, zatiaľ čo Product Owner sleduje pokrok tímu.",
+                                                            "Scrum Master a Product Owner majú rovnaké úlohy a zodpovednosti.",
+                                                            "Scrum Master sa stará o maximalizáciu hodnoty produktu, zatiaľ čo Product Owner sa stará o procesy tímu."
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Scrum Master sa stará o maximalizáciu hodnoty produktu, zatiaľ čo Product Owner sa stará o procesy tímu."
+                                                               ],
+                                            "images":  [
+
+                                                       ]
+                                        },
+                                        {
+                                            "question":  "Čo by mal Scrum Master robiť, ak člen tímu naruší zásady Scrumu alebo neplní svoje povinnosti?",
+                                            "answers":  [
+                                                            "podporiť tímový proces a spolupracovať s tímom na nájdení riešenia",
+                                                            "urobiť to za člena tímu a nenechať nikoho o tom vedieť",
+                                                            "povedať to Product Ownerovi a nechať ho vyriešiť problém",
+                                                            "nahlásiť člena tímu nadriadeným vedúcim pracovníkom"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "podporiť tímový proces a spolupracovať s tímom na nájdení riešenia"
+                                                               ],
+                                            "images":  [
+
+                                                       ]
+                                        },
+                                        {
+                                            "question":  "Kedy by Scrum Master mal zasahovať do problémov tímu?",
+                                            "answers":  [
+                                                            "len počas Sprint retrospektívy",
+                                                            "nikdy, Scrum Master by mal byť pasívny pozorovateľ",
+                                                            "len keď je priamo požiadaný členmi tímu",
+                                                            "pri každej príležitosti, aby zabezpečil, že všetko ide hladko"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "pri každej príležitosti, aby zabezpečil, že všetko ide hladko"
+                                                               ],
+                                            "images":  [
+
+                                                       ]
+                                        }
+                                    ]
+                  },
+                  {
+                      "autotest":  "softverove_inzinierstvo_4",
+                      "id":  4,
+                      "title":  "Softverove inzinierstvo - Autotest 4",
+                      "questions":  [
+                                        {
+                                            "question":  "Čo z uvedeného nie je súčasťou diagramu tried?",
+                                            "answers":  [
+                                                            "metódy",
+                                                            "trieda",
+                                                            "komponenty",
+                                                            "atribúty"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "komponenty"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image24.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image24.png"
+                                        },
+                                        {
+                                            "question":  "Ktoré z uvedených UML diagramov sú statické/štrukturálne diagramy?",
+                                            "answers":  [
+                                                            "diagram aktivít",
+                                                            "diagram tried",
+                                                            "diagram spolupráce",
+                                                            "diagram prípadov použitia"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "diagram tried"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image25.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image25.png"
+                                        },
+                                        {
+                                            "question":  "Ak chceme dosiahnuť, aby boli atribúty alebo metódy prístupné v rámci rovnakej triedy, v ktorej sú definované. Akú viditeľnosť by sa mala použiť?",
+                                            "answers":  [
+                                                            "private",
+                                                            "protected",
+                                                            "public",
+                                                            "package"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "private"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image26.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image26.png"
+                                        },
+                                        {
+                                            "question":  "Ak potrebujeme dosiahnuť, aby boli atribúty prístupné iba v triede a jej podtriedach, aká viditeľnosť by sa mala použiť?",
+                                            "answers":  [
+                                                            "private",
+                                                            "protected",
+                                                            "public",
+                                                            "package"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "protected"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image27.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image27.png"
+                                        },
+                                        {
+                                            "question":  "Ktorý diagram nám dáva predstavu o štruktúre zdrojového kódu?",
+                                            "answers":  [
+                                                            "diagram objektov/inštancií",
+                                                            "diagram nasadenia",
+                                                            "diagram komponentov",
+                                                            "diagram tried"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "diagram tried"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image28.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image28.png"
+                                        },
+                                        {
+                                            "question":  "Ako dokážeme určiť počet inštancií jednej triedy prepojených s inštanciami inej triedy?",
+                                            "answers":  [
+                                                            "použiť atribúty",
+                                                            "použiť viditeľnosť",
+                                                            "použiť násobnosť",
+                                                            "použiť dedičnosť"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "použiť násobnosť"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image29.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image29.png"
+                                        },
+                                        {
+                                            "question":  "Ktorá z uvedených násobností nie je platná?",
+                                            "answers":  [
+                                                            "1:N (one to many)",
+                                                            "žiadna z uvedených",
+                                                            "1:1 (one to one)",
+                                                            "N:1 (many to one)",
+                                                            "M:N (many to many)"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "žiadna z uvedených"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image30.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image30.png"
+                                        },
+                                        {
+                                            "question":  "Vzťah v ktorom jedna trieda dedí vlastnosti od druhej sa nazýva?",
+                                            "answers":  [
+                                                            "Odpoveď: dedičnosť"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Odpoveď: dedičnosť"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image31.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image31.png"
+                                        },
+                                        {
+                                            "question":  "Spoločnosť (Company) pozostáva z oddelení. Oddelenia (Department) sa nachádzajú v jednej alebo viacerých kanceláriách. Jedna kancelária (Office) funguje ako ústredie. Každé oddelenie má manažéra, ktorý sa získava z množiny zamestnancov (Employee). Zvážte, či nasledovné tvrdia sú pravdivé:",
+                                            "answers":  [
+                                                            "Hodnoty atribútov v triedach sú reprezentované ako textové reťazce. Pravda",
+                                                            "Vzťah zovšeobecnenia je znázornený správne vzhľadom na zadanie. Pravda",
+                                                            "Znázornený diagram reprezentuje doménový model. Pravda",
+                                                            "Chýbajúce multiplicity možno považovať za chybu. Pravda"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Hodnoty atribútov v triedach sú reprezentované ako textové reťazce. Pravda",
+                                                                   "Vzťah zovšeobecnenia je znázornený správne vzhľadom na zadanie. Pravda",
+                                                                   "Znázornený diagram reprezentuje doménový model. Pravda",
+                                                                   "Chýbajúce multiplicity možno považovať za chybu. Pravda"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image32.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image32.png"
+                                        },
+                                        {
+                                            "question":  "Ako nazývame vzťah, v ktorom môže “časť“ existovať bez “celku“?",
+                                            "answers":  [
+                                                            "Odpoveď: agregácia"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Odpoveď: agregácia"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image33.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image33.png"
+                                        }
+                                    ]
+                  },
+                  {
+                      "autotest":  "softverove_inzinierstvo_5",
+                      "id":  5,
+                      "title":  "Softverove inzinierstvo - Autotest 5",
+                      "questions":  [
+                                        {
+                                            "question":  "Ktorý komponent v MVC architektúre je zodpovedný za manipuláciu s dátami?",
+                                            "answers":  [
+                                                            "Model",
+                                                            "Controller",
+                                                            "Presenter",
+                                                            "View"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Model"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image34.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image34.png"
+                                        },
+                                        {
+                                            "question":  "MVC architektúra oddeľuje používateľské rozhranie od \u003cdoplňte slovo\u003e logiky systému.",
+                                            "answers":  [
+                                                            "Odpoveď: obchodnej"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Odpoveď: obchodnej"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image35.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image35.png"
+                                        },
+                                        {
+                                            "question":  "Aké sú výhody použitia komponentového diagramu v návrhu softvéru?",
+                                            "answers":  [
+                                                            "jasná definícia rozhraní medzi modulmi",
+                                                            "zobrazenie fyzickej architektúry systému",
+                                                            "modelovanie používateľských interakcií",
+                                                            "lepšie pochopenie rozdelenia systému na moduly"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "jasná definícia rozhraní medzi modulmi",
+                                                                   "lepšie pochopenie rozdelenia systému na moduly"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image36.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image36.png"
+                                        },
+                                        {
+                                            "question":  "Assembly connector spája komponenty v diagrame nasadenia.",
+                                            "answers":  [
+                                                            "Pravda",
+                                                            "Nepravda"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Nepravda"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image37.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image37.png"
+                                        },
+                                        {
+                                            "question":  "Diagram balíkov slúži na vizualizáciu správania používateľov v systéme.",
+                                            "answers":  [
+                                                            "Pravda",
+                                                            "Nepravda"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Nepravda"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image38.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image38.png"
+                                        },
+                                        {
+                                            "question":  "V diagrame nasadenia sa používa prvok ______, ktorý reprezentuje výpočtový prostriedok ako server alebo zariadenie.",
+                                            "answers":  [
+                                                            "Odpoveď: uzol"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Odpoveď: uzol"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image39.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image39.png"
+                                        },
+                                        {
+                                            "question":  "Komponentový diagram zobrazuje vzťahy medzi \u003cdoplňte slovo\u003e a ich rozhraniami.",
+                                            "answers":  [
+                                                            "Odpoveď: komponentmi"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Odpoveď: komponentmi"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image40.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image40.png"
+                                        },
+                                        {
+                                            "question":  "Ktoré z nasledujúcich prvkov môžu byť súčasťou diagramu nasadenia?",
+                                            "answers":  [
+                                                            "klientské zariadenie",
+                                                            "uzol (node)",
+                                                            "komponent",
+                                                            "slučka (loop)"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "klientské zariadenie",
+                                                                   "uzol (node)",
+                                                                   "komponent"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image41.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image41.png"
+                                        },
+                                        {
+                                            "question":  "Ktorý typ UML diagramu sa najčastejšie používa na zoskupovanie súvisiacich tried do logických celkov?",
+                                            "answers":  [
+                                                            "Diagram nasadenia",
+                                                            "Diagram balíkov",
+                                                            "Diagram aktivít",
+                                                            "Diagram tried"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Diagram balíkov"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image42.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image42.png"
+                                        },
+                                        {
+                                            "question":  "Ktorý UML diagram by ste použili na vizualizáciu modularity a interakcií medzi systémovými službami?",
+                                            "answers":  [
+                                                            "Diagram tried",
+                                                            "Diagram komponentov",
+                                                            "Diagram nasadenia",
+                                                            "Sekvenčný diagram"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Diagram komponentov"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image43.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image43.png"
+                                        }
+                                    ]
+                  },
+                  {
+                      "autotest":  "softverove_inzinierstvo_6",
+                      "id":  6,
+                      "title":  "Softverove inzinierstvo - Autotest 6",
+                      "questions":  [
+                                        {
+                                            "question":  "Ako označuje typ správy, ktorá vyžaduje odpoveď od príjemcu a odosielateľ musí pred pokračovaním počkať na odpoveď.",
+                                            "answers":  [
+                                                            "Odpoveď: Synchrónna správa"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Odpoveď: Synchrónna správa"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image44.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image44.png"
+                                        },
+                                        {
+                                            "question":  "Ako sa nazýva podmienka pri prechode medzi stavmi, ktorá musí byť pravdivá, aby nastal prechod?",
+                                            "answers":  [
+                                                            "Odpoveď: Guard"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Odpoveď: Guard"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image45.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image45.png"
+                                        },
+                                        {
+                                            "question":  "Fragment „opt“ slúži na podmienené vykonanie jedného prípadu.",
+                                            "answers":  [
+                                                            "Pravda",
+                                                            "Nepravda"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Pravda"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image46.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image46.png"
+                                        },
+                                        {
+                                            "question":  "Ktoré z týchto fragmentov znázorňujú opakovanie správania?",
+                                            "answers":  [
+                                                            "loop",
+                                                            "par",
+                                                            "opt",
+                                                            "alt"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "loop"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image47.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image47.png"
+                                        },
+                                        {
+                                            "question":  "Čo je typické pre asynchrónne správy v sekvenčných diagramoch?",
+                                            "answers":  [
+                                                            "vždy sa vykonávajú až po všetkých synchrónnych",
+                                                            "nečakajú na odpoveď",
+                                                            "môžu spustiť nové vlákno",
+                                                            "nemôže byť posledná medzi dvoma rôznymi objektmi"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "nečakajú na odpoveď"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image48.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image48.png"
+                                        },
+                                        {
+                                            "question":  "Ako nazývame správu, ktorú objekt pošle sám sebe?",
+                                            "answers":  [
+                                                            "Odpoveď: Self-message"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Odpoveď: Self-message"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image49.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image49.png"
+                                        },
+                                        {
+                                            "question":  "Ktoré pseudo-stavy poznáme v UML stavových diagramoch?",
+                                            "answers":  [
+                                                            "Choice",
+                                                            "Exit",
+                                                            "Initial",
+                                                            "Fork"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "Choice",
+                                                                   "Exit",
+                                                                   "Initial",
+                                                                   "Fork"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image50.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image50.png"
+                                        },
+                                        {
+                                            "question":  "Čo platí o prechodoch medzi stavmi?",
+                                            "answers":  [
+                                                            "môžu byť podmienené guard podmienkou",
+                                                            "môžu byť spustené len používateľom",
+                                                            "môžu byť aktivované udalosťou",
+                                                            "nemôžu obsahovať akcie"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "môžu byť podmienené guard podmienkou",
+                                                                   "môžu byť aktivované udalosťou"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image51.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image51.png"
+                                        },
+                                        {
+                                            "question":  "Čo platí o pseudo-stave „junction“?",
+                                            "answers":  [
+                                                            "je povinný vo všetkých stavových diagramoch",
+                                                            "slúži na zreťazenie prechodov",
+                                                            "môže byť použitý ako spojovací bod viac vetiev",
+                                                            "ukončuje spracovanie systému"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "slúži na zreťazenie prechodov",
+                                                                   "môže byť použitý ako spojovací bod viac vetiev"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image52.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image52.png"
+                                        },
+                                        {
+                                            "question":  "Ktoré tvrdenia o „lifeline“ sú pravdivé?",
+                                            "answers":  [
+                                                            "reprezentuje existenciu objektu v čase",
+                                                            "je vertikálna čiara pod objektom alebo aktérom",
+                                                            "je zakončená zánikom alebo pokračuje",
+                                                            "musí mať minimálne 3 správy"
+                                                        ],
+                                            "correct_answer":  [
+                                                                   "reprezentuje existenciu objektu v čase",
+                                                                   "je vertikálna čiara pod objektom alebo aktérom",
+                                                                   "je zakončená zánikom alebo pokračuje"
+                                                               ],
+                                            "images":  [
+                                                           "assets/software-engineering/image53.png"
+                                                       ],
+                                            "image":  "assets/software-engineering/image53.png"
+                                        }
+                                    ]
+                  }
+              ],
+    "questions":  [
+                      {
+                          "question":  "Zoraďte etapy životného cyklu softvéru (softvérového diela) do správneho poradia.",
+                          "answers":  [
+                                          "analýza požiadaviek: 1",
+                                          "návrh: 2",
+                                          "implementácia: 3",
+                                          "testovanie: 4",
+                                          "nasadenie: 5",
+                                          "údržba a podpora: 6"
+                                      ],
+                          "correct_answer":  [
+                                                 "analýza požiadaviek: 1",
+                                                 "návrh: 2",
+                                                 "implementácia: 3",
+                                                 "testovanie: 4",
+                                                 "nasadenie: 5",
+                                                 "údržba a podpora: 6"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image1.png"
+                                     ],
+                          "image":  "assets/software-engineering/image1.png"
+                      },
+                      {
+                          "question":  "Čo znamená skratka “UML“?",
+                          "answers":  [
+                                          "Uniform Modeling Language",
+                                          "Unifying Model Language",
+                                          "Unified Modeling Language",
+                                          "Universal Modeling Language"
+                                      ],
+                          "correct_answer":  [
+                                                 "Unified Modeling Language"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image2.png"
+                                     ],
+                          "image":  "assets/software-engineering/image2.png"
+                      },
+                      {
+                          "question":  "Aký je rozdiel medzi funkčnými a nefunkčnými požiadavkami v softvérovom inžinierstve?",
+                          "answers":  [
+                                          "Funkčné požiadavky popisujú, ako by mal softvérový systém fungovať, zatiaľ čo nefunkčné požiadavky popisujú, čo mal robiť.",
+                                          "Funkčné požiadavky popisujú, čo by mal softvérový systém robiť, zatiaľ čo nefunkčné požiadavky popisujú, ako by mal fungovať.",
+                                          "Funkčné požiadavky sú špecifické pre potreby používateľov, zatiaľ čo nefunkčné požiadavky sú špecifické pre architektúru systému.",
+                                          "Funkčné požiadavky dokumentujú vývojári, zatiaľ čo nefunkčné požiadavky dokumentujú projektoví manažéri."
+                                      ],
+                          "correct_answer":  [
+                                                 "Funkčné požiadavky popisujú, čo by mal softvérový systém robiť, zatiaľ čo nefunkčné požiadavky popisujú, ako by mal fungovať."
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image3.png"
+                                     ],
+                          "image":  "assets/software-engineering/image3.png"
+                      },
+                      {
+                          "question":  "Čo je hlavným cieľom špecifikácie požiadaviek v softvérovom inžinierstve?",
+                          "answers":  [
+                                          "Identifikovať, dokumentovať a riadiť potreby a obmedzenia zainteresovaných strán.",
+                                          "Overiť softvérový systém podľa požiadaviek.",
+                                          "Vytvoriť zdrojový kód pre softvérový systém.",
+                                          "Navrhnúť používateľské rozhranie softvérového systému."
+                                      ],
+                          "correct_answer":  [
+                                                 "Identifikovať, dokumentovať a riadiť potreby a obmedzenia zainteresovaných strán."
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image4.png"
+                                     ],
+                          "image":  "assets/software-engineering/image4.png"
+                      },
+                      {
+                          "question":  "Ktoré z nasledujúcich typov požiadaviek sa bežne zachytávajú v softvérovom inžinierstve?",
+                          "answers":  [
+                                          "nefunkčné požiadavky",
+                                          "dynamické požiadavky",
+                                          "obchodné požiadavky",
+                                          "funkčné požiadavky"
+                                      ],
+                          "correct_answer":  [
+                                                 "nefunkčné požiadavky",
+                                                 "obchodné požiadavky",
+                                                 "funkčné požiadavky"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image5.png"
+                                     ],
+                          "image":  "assets/software-engineering/image5.png"
+                      },
+                      {
+                          "question":  "Čo je príkladom funkčnej požiadavky?",
+                          "answers":  [
+                                          "Po 10 minútach nečinnosti aplikácie automaticky obnoví obsah bez straty rozpracovaných údajov.",
+                                          "Po odoslaní formulára systém vygeneruje PDF súbor s vyplnenými údajmi.",
+                                          "Systém umožní používateľovi zaregistrovať sa pomocou e-mailu a hesla.",
+                                          "Používateľ si bude môcť nastaviť dvojfaktorové overenie v nastaveniach účtu."
+                                      ],
+                          "correct_answer":  [
+                                                 "Po odoslaní formulára systém vygeneruje PDF súbor s vyplnenými údajmi.",
+                                                 "Systém umožní používateľovi zaregistrovať sa pomocou e-mailu a hesla.",
+                                                 "Používateľ si bude môcť nastaviť dvojfaktorové overenie v nastaveniach účtu."
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image6.png"
+                                     ],
+                          "image":  "assets/software-engineering/image6.png"
+                      },
+                      {
+                          "question":  "Čo je príkladom nefunkčnej požiadavky?",
+                          "answers":  [
+                                          "Ukladanie údajov musí prebiehať v súlade s požiadavkami na ochranu osobných údajov.",
+                                          "Systém musí reagovať v priemere do 0,8 sekundy pri štandardnej záťaži.",
+                                          "Softvér musí byť kompatibilný s najnovšími stabilnými verziami podporovaných operačných systémov.",
+                                          "Systém bude zobrazovať chybové hlásenie pri zadaní neplatnej e-mailovej adresy pri registrácii."
+                                      ],
+                          "correct_answer":  [
+                                                 "Ukladanie údajov musí prebiehať v súlade s požiadavkami na ochranu osobných údajov.",
+                                                 "Systém musí reagovať v priemere do 0,8 sekundy pri štandardnej záťaži.",
+                                                 "Softvér musí byť kompatibilný s najnovšími stabilnými verziami podporovaných operačných systémov."
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image7.png"
+                                     ],
+                          "image":  "assets/software-engineering/image7.png"
+                      },
+                      {
+                          "question":  "Slovníky predstavujú metódu na zvýšenie presnosti dokumentácie požiadaviek.",
+                          "answers":  [
+                                          "Pravda",
+                                          "Nepravda"
+                                      ],
+                          "correct_answer":  [
+                                                 "Pravda"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image8.png"
+                                     ],
+                          "image":  "assets/software-engineering/image8.png"
+                      },
+                      {
+                          "question":  "Za akým účelom sa priradzujú požiadavkám priority v softvérovom inžinierstve?",
+                          "answers":  [
+                                          "Pre lepšie pochopenie požiadaviek zainteresovaných strán.",
+                                          "Na overenie funkčnosti softvérového systému.",
+                                          "Na určenie poradia, v ktorom budú požiadavky implementované.",
+                                          "Pre návrh používateľského rozhrania softvérového systému."
+                                      ],
+                          "correct_answer":  [
+                                                 "Na určenie poradia, v ktorom budú požiadavky implementované."
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image9.png"
+                                     ],
+                          "image":  "assets/software-engineering/image9.png"
+                      },
+                      {
+                          "question":  "Koľko typov diagramov je zahrnutých v UML?",
+                          "answers":  [
+                                          "12",
+                                          "10",
+                                          "13",
+                                          "14"
+                                      ],
+                          "correct_answer":  [
+                                                 "14"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image10.png"
+                                     ],
+                          "image":  "assets/software-engineering/image10.png"
+                      },
+                      {
+                          "question":  "Ktorý prípad použitia v nasledujúcom diagrame nemôže existovať samostatne, ale je začlenený do správania iného prípadu použitia?",
+                          "answers":  [
+                                          "F",
+                                          "G",
+                                          "I",
+                                          "H",
+                                          "D"
+                                      ],
+                          "correct_answer":  [
+                                                 "H"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image11.png",
+                                         "assets/software-engineering/image12.png",
+                                         "assets/software-engineering/image13.png"
+                                     ]
+                      },
+                      {
+                          "question":  "V nasledujúcom diagrame, v ktorých dvoch prípadoch je znázornený vzťah generalizácie?",
+                          "answers":  [
+                                          "C a F",
+                                          "F a H",
+                                          "D a C",
+                                          "D a B",
+                                          "C a E"
+                                      ],
+                          "correct_answer":  [
+                                                 "D a C"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image14.png",
+                                         "assets/software-engineering/image15.png"
+                                     ]
+                      },
+                      {
+                          "question":  "Vzťah \u003c\u003cextend\u003e\u003e znázorňuje:",
+                          "answers":  [
+                                          "že prípady použitia voliteľne poskytujú v určitých bodoch dodatočnú funkčnosť ďalšiemu prípadu použitia",
+                                          "správanie jedného prípadu použitia, ktorý nie je samostatný, ale je začlenený ako súčasť nejakého väčšieho prípadu použitia",
+                                          "jeden prípad použitia zdedí správanie iného prípadu použitia",
+                                          "jeden prípad použitia zahŕňa správanie externého aktéra v jeho správaní"
+                                      ],
+                          "correct_answer":  [
+                                                 "že prípady použitia voliteľne poskytujú v určitých bodoch dodatočnú funkčnosť ďalšiemu prípadu použitia"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image16.png"
+                                     ],
+                          "image":  "assets/software-engineering/image16.png"
+                      },
+                      {
+                          "question":  "Vzťah \u003c\u003cinclude\u003e\u003e znázorňuje:",
+                          "answers":  [
+                                          "správanie jedného prípadu použitia, ktorý nie je samostatný, ale je začlenený ako súčasť nejakého väčšieho prípadu použitia",
+                                          "že prípady použitia voliteľne poskytujú v určitých bodoch dodatočnú funkčnosť ďalšiemu prípadu použitia",
+                                          "jeden prípad použitia zdedí správanie iného prípadu použitia",
+                                          "jeden prípad použitia zahŕňa správanie externého aktéra v jeho správaní"
+                                      ],
+                          "correct_answer":  [
+                                                 "správanie jedného prípadu použitia, ktorý nie je samostatný, ale je začlenený ako súčasť nejakého väčšieho prípadu použitia"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image17.png"
+                                     ],
+                          "image":  "assets/software-engineering/image17.png"
+                      },
+                      {
+                          "question":  "V diagrame prípadu použitia systému môže byť aktér umiestnený vnútri systémovej hranice.",
+                          "answers":  [
+                                          "Pravda",
+                                          "Nepravda"
+                                      ],
+                          "correct_answer":  [
+                                                 "Nepravda"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image18.png"
+                                     ],
+                          "image":  "assets/software-engineering/image18.png"
+                      },
+                      {
+                          "question":  "Pri vytváraní diagramu prípadov použitia musí mať každý prípad použitia priamy vzťah najmenej s jedným aktérom.",
+                          "answers":  [
+                                          "Pravda",
+                                          "Nepravda"
+                                      ],
+                          "correct_answer":  [
+                                                 "Nepravda"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image19.png"
+                                     ],
+                          "image":  "assets/software-engineering/image19.png"
+                      },
+                      {
+                          "question":  "Prípady použitia sú prostriedkom na zachytenie požiadaviek systému a špecifikujú, čo má systém byť schopný vykonať.",
+                          "answers":  [
+                                          "Pravda",
+                                          "Nepravda"
+                                      ],
+                          "correct_answer":  [
+                                                 "Pravda"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image20.png"
+                                     ],
+                          "image":  "assets/software-engineering/image20.png"
+                      },
+                      {
+                          "question":  "Ktorý aktér by mohol v nasledujúcom diagrame vyvolať prípad použitia F?",
+                          "answers":  [
+                                          "C",
+                                          "K",
+                                          "B",
+                                          "L",
+                                          "A"
+                                      ],
+                          "correct_answer":  [
+                                                 "C",
+                                                 "K",
+                                                 "B"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image21.png"
+                                     ],
+                          "image":  "assets/software-engineering/image21.png"
+                      },
+                      {
+                          "question":  "Ktorá definícia uvedená nižšie najlepšie popisuje prípad použitia?",
+                          "answers":  [
+                                          "prípad použitia je metóda, ktorú obchodný analytik používa na objasnenie toho. Ako by sa mal aktér správať",
+                                          "prípad použitia predstavuje správanie aktéra, ktoré vyplýva z adekvátneho výkonu systému",
+                                          "prípad použitia predstavuje súbor spôsobov správania sa subjektu (systému), ktoré poskytujú pozorovateľné výsledky jednému alebo viacerým aktérom",
+                                          "prípad použitia predstavuje súbor krokov vykonaných aktérom pri pokuse o odhaľovanie správania sa aplikácie"
+                                      ],
+                          "correct_answer":  [
+                                                 "prípad použitia predstavuje súbor spôsobov správania sa subjektu (systému), ktoré poskytujú pozorovateľné výsledky jednému alebo viacerým aktérom"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image22.png"
+                                     ],
+                          "image":  "assets/software-engineering/image22.png"
+                      },
+                      {
+                          "question":  "Medzi základné prvky diagramu prípadov použitia patria:",
+                          "answers":  [
+                                          "hranica systému",
+                                          "prípady použitia",
+                                          "scenáre",
+                                          "aktivity",
+                                          "vzťahy"
+                                      ],
+                          "correct_answer":  [
+                                                 "hranica systému",
+                                                 "prípady použitia",
+                                                 "vzťahy"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image23.png"
+                                     ],
+                          "image":  "assets/software-engineering/image23.png"
+                      },
+                      {
+                          "question":  "Aký je primárny účel Scrum Mastera v tíme?",
+                          "answers":  [
+                                          "prideľovať úlohy členom tímu",
+                                          "napísať kód pre vývojový tím",
+                                          "uľahčovať a riadiť tím na princípoch Scrumu",
+                                          "robiť všetky rozhodnutia za tím"
+                                      ],
+                          "correct_answer":  [
+                                                 "uľahčovať a riadiť tím na princípoch Scrumu"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Aká je v Scrume odporúčaná dĺžka sprintu?",
+                          "answers":  [
+                                          "2 týždne",
+                                          "1 týždeň",
+                                          "mesiac",
+                                          "3 týždne"
+                                      ],
+                          "correct_answer":  [
+                                                 "mesiac"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Ktorý artefakt Scrumu je zodpovedný za zachytenie a uprednostnenie práce, ktorá sa má vykonať počas sprintu?",
+                          "answers":  [
+                                          "Sprint Backlog",
+                                          "Burn-down chart",
+                                          "Daily Scrum",
+                                          "Product Backlog"
+                                      ],
+                          "correct_answer":  [
+                                                 "Sprint Backlog"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Kto je zodpovedný za správu product backlogu v Scrume?",
+                          "answers":  [
+                                          "Product Owner",
+                                          "vývojový tím",
+                                          "zainteresované strany",
+                                          "Scrum Master"
+                                      ],
+                          "correct_answer":  [
+                                                 "Product Owner"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Ktorá udalosť v Scrume sa používa na kontrolu a prispôsobenie product backlogu, sprint backlogu a vykonávanej práce?",
+                          "answers":  [
+                                          "prehľad sprintu",
+                                          "retrospektíva sprintu",
+                                          "plánovanie sprintu",
+                                          "daily scrum"
+                                      ],
+                          "correct_answer":  [
+                                                 "daily scrum"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Aký je účel Daily Scrum (Daily Standup) v Scrume?",
+                          "answers":  [
+                                          "diskutovať o cieli šprintu",
+                                          "kontrolovať a schvaľovať prácu vykonanú v Sprinte",
+                                          "na kontrolu pokroku a prispôsobenie Sprint Backlogu",
+                                          "podávať správy vyššiemu manažmentu"
+                                      ],
+                          "correct_answer":  [
+                                                 "na kontrolu pokroku a prispôsobenie Sprint Backlogu"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Aká je úloha vývojového tímu v Scrume?",
+                          "answers":  [
+                                          "vytvoriť a udržiavať Product Backlog",
+                                          "uprednostňovať príbehy používateľov",
+                                          "na uľahčenie udalostí Scrumu",
+                                          "vyvíjať produkt"
+                                      ],
+                          "correct_answer":  [
+                                                 "vyvíjať produkt"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Aká je v Scrume odporúčaná veľkosť tímu pre vývojový tím?",
+                          "answers":  [
+                                          "žiadna špecifická veľkosť",
+                                          "5-9 členov",
+                                          "15-20 členov",
+                                          "1-2 členovia"
+                                      ],
+                          "correct_answer":  [
+                                                 "5-9 členov"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Ktoré z nasledujúcich tvrdení je pravdivé:",
+                          "answers":  [
+                                          "Product Owner určuje, ktoré funkcie alebo úlohy majú byť vyvinuté v rámci každého Sprintu.",
+                                          "Scrum Master zabezpečuje, že Scrum udalosti a procesy sú správne implementované a",
+                                          "dodržiavané.",
+                                          "Úlohou Scrum Mastera je zabezpečiť, že Product Backlog obsahuje najdôležitejšie a prioritné",
+                                          "úlohy na základe potrieb zákazníkov a trhu.",
+                                          "Product Owner je zodpovedný za správu Product Backlogu, vrátane definovania a usporadúvania požiadaviek na produkt."
+                                      ],
+                          "correct_answer":  [
+                                                 "Scrum Master zabezpečuje, že Scrum udalosti a procesy sú správne implementované a",
+                                                 "dodržiavané.",
+                                                 "Product Owner je zodpovedný za správu Product Backlogu, vrátane definovania a usporadúvania požiadaviek na produkt."
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Aký je hlavný rozdiel medzi Scrum Masterom a Product Ownerom?",
+                          "answers":  [
+                                          "Scrum Master je zodpovedný za určenie ceny produktu, zatiaľ čo Product Owner sleduje rýchlosť dodania.",
+                                          "Scrum Master je zodpovedný za písanie user story, zatiaľ čo Product Owner sleduje pokrok tímu.",
+                                          "Scrum Master a Product Owner majú rovnaké úlohy a zodpovednosti.",
+                                          "Scrum Master sa stará o maximalizáciu hodnoty produktu, zatiaľ čo Product Owner sa stará o procesy tímu."
+                                      ],
+                          "correct_answer":  [
+                                                 "Scrum Master sa stará o maximalizáciu hodnoty produktu, zatiaľ čo Product Owner sa stará o procesy tímu."
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Čo by mal Scrum Master robiť, ak člen tímu naruší zásady Scrumu alebo neplní svoje povinnosti?",
+                          "answers":  [
+                                          "podporiť tímový proces a spolupracovať s tímom na nájdení riešenia",
+                                          "urobiť to za člena tímu a nenechať nikoho o tom vedieť",
+                                          "povedať to Product Ownerovi a nechať ho vyriešiť problém",
+                                          "nahlásiť člena tímu nadriadeným vedúcim pracovníkom"
+                                      ],
+                          "correct_answer":  [
+                                                 "podporiť tímový proces a spolupracovať s tímom na nájdení riešenia"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Kedy by Scrum Master mal zasahovať do problémov tímu?",
+                          "answers":  [
+                                          "len počas Sprint retrospektívy",
+                                          "nikdy, Scrum Master by mal byť pasívny pozorovateľ",
+                                          "len keď je priamo požiadaný členmi tímu",
+                                          "pri každej príležitosti, aby zabezpečil, že všetko ide hladko"
+                                      ],
+                          "correct_answer":  [
+                                                 "pri každej príležitosti, aby zabezpečil, že všetko ide hladko"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Čo z uvedeného nie je súčasťou diagramu tried?",
+                          "answers":  [
+                                          "metódy",
+                                          "trieda",
+                                          "komponenty",
+                                          "atribúty"
+                                      ],
+                          "correct_answer":  [
+                                                 "komponenty"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image24.png"
+                                     ],
+                          "image":  "assets/software-engineering/image24.png"
+                      },
+                      {
+                          "question":  "Ktoré z uvedených UML diagramov sú statické/štrukturálne diagramy?",
+                          "answers":  [
+                                          "diagram aktivít",
+                                          "diagram tried",
+                                          "diagram spolupráce",
+                                          "diagram prípadov použitia"
+                                      ],
+                          "correct_answer":  [
+                                                 "diagram tried"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image25.png"
+                                     ],
+                          "image":  "assets/software-engineering/image25.png"
+                      },
+                      {
+                          "question":  "Ak chceme dosiahnuť, aby boli atribúty alebo metódy prístupné v rámci rovnakej triedy, v ktorej sú definované. Akú viditeľnosť by sa mala použiť?",
+                          "answers":  [
+                                          "private",
+                                          "protected",
+                                          "public",
+                                          "package"
+                                      ],
+                          "correct_answer":  [
+                                                 "private"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image26.png"
+                                     ],
+                          "image":  "assets/software-engineering/image26.png"
+                      },
+                      {
+                          "question":  "Ak potrebujeme dosiahnuť, aby boli atribúty prístupné iba v triede a jej podtriedach, aká viditeľnosť by sa mala použiť?",
+                          "answers":  [
+                                          "private",
+                                          "protected",
+                                          "public",
+                                          "package"
+                                      ],
+                          "correct_answer":  [
+                                                 "protected"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image27.png"
+                                     ],
+                          "image":  "assets/software-engineering/image27.png"
+                      },
+                      {
+                          "question":  "Ktorý diagram nám dáva predstavu o štruktúre zdrojového kódu?",
+                          "answers":  [
+                                          "diagram objektov/inštancií",
+                                          "diagram nasadenia",
+                                          "diagram komponentov",
+                                          "diagram tried"
+                                      ],
+                          "correct_answer":  [
+                                                 "diagram tried"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image28.png"
+                                     ],
+                          "image":  "assets/software-engineering/image28.png"
+                      },
+                      {
+                          "question":  "Ako dokážeme určiť počet inštancií jednej triedy prepojených s inštanciami inej triedy?",
+                          "answers":  [
+                                          "použiť atribúty",
+                                          "použiť viditeľnosť",
+                                          "použiť násobnosť",
+                                          "použiť dedičnosť"
+                                      ],
+                          "correct_answer":  [
+                                                 "použiť násobnosť"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image29.png"
+                                     ],
+                          "image":  "assets/software-engineering/image29.png"
+                      },
+                      {
+                          "question":  "Ktorá z uvedených násobností nie je platná?",
+                          "answers":  [
+                                          "1:N (one to many)",
+                                          "žiadna z uvedených",
+                                          "1:1 (one to one)",
+                                          "N:1 (many to one)",
+                                          "M:N (many to many)"
+                                      ],
+                          "correct_answer":  [
+                                                 "žiadna z uvedených"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image30.png"
+                                     ],
+                          "image":  "assets/software-engineering/image30.png"
+                      },
+                      {
+                          "question":  "Vzťah v ktorom jedna trieda dedí vlastnosti od druhej sa nazýva?",
+                          "answers":  [
+                                          "Odpoveď: dedičnosť"
+                                      ],
+                          "correct_answer":  [
+                                                 "Odpoveď: dedičnosť"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image31.png"
+                                     ],
+                          "image":  "assets/software-engineering/image31.png"
+                      },
+                      {
+                          "question":  "Spoločnosť (Company) pozostáva z oddelení. Oddelenia (Department) sa nachádzajú v jednej alebo viacerých kanceláriách. Jedna kancelária (Office) funguje ako ústredie. Každé oddelenie má manažéra, ktorý sa získava z množiny zamestnancov (Employee). Zvážte, či nasledovné tvrdia sú pravdivé:",
+                          "answers":  [
+                                          "Hodnoty atribútov v triedach sú reprezentované ako textové reťazce. Pravda",
+                                          "Vzťah zovšeobecnenia je znázornený správne vzhľadom na zadanie. Pravda",
+                                          "Znázornený diagram reprezentuje doménový model. Pravda",
+                                          "Chýbajúce multiplicity možno považovať za chybu. Pravda"
+                                      ],
+                          "correct_answer":  [
+                                                 "Hodnoty atribútov v triedach sú reprezentované ako textové reťazce. Pravda",
+                                                 "Vzťah zovšeobecnenia je znázornený správne vzhľadom na zadanie. Pravda",
+                                                 "Znázornený diagram reprezentuje doménový model. Pravda",
+                                                 "Chýbajúce multiplicity možno považovať za chybu. Pravda"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image32.png"
+                                     ],
+                          "image":  "assets/software-engineering/image32.png"
+                      },
+                      {
+                          "question":  "Ako nazývame vzťah, v ktorom môže “časť“ existovať bez “celku“?",
+                          "answers":  [
+                                          "Odpoveď: agregácia"
+                                      ],
+                          "correct_answer":  [
+                                                 "Odpoveď: agregácia"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image33.png"
+                                     ],
+                          "image":  "assets/software-engineering/image33.png"
+                      },
+                      {
+                          "question":  "Ktorý komponent v MVC architektúre je zodpovedný za manipuláciu s dátami?",
+                          "answers":  [
+                                          "Model",
+                                          "Controller",
+                                          "Presenter",
+                                          "View"
+                                      ],
+                          "correct_answer":  [
+                                                 "Model"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image34.png"
+                                     ],
+                          "image":  "assets/software-engineering/image34.png"
+                      },
+                      {
+                          "question":  "MVC architektúra oddeľuje používateľské rozhranie od \u003cdoplňte slovo\u003e logiky systému.",
+                          "answers":  [
+                                          "Odpoveď: obchodnej"
+                                      ],
+                          "correct_answer":  [
+                                                 "Odpoveď: obchodnej"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image35.png"
+                                     ],
+                          "image":  "assets/software-engineering/image35.png"
+                      },
+                      {
+                          "question":  "Aké sú výhody použitia komponentového diagramu v návrhu softvéru?",
+                          "answers":  [
+                                          "jasná definícia rozhraní medzi modulmi",
+                                          "zobrazenie fyzickej architektúry systému",
+                                          "modelovanie používateľských interakcií",
+                                          "lepšie pochopenie rozdelenia systému na moduly"
+                                      ],
+                          "correct_answer":  [
+                                                 "jasná definícia rozhraní medzi modulmi",
+                                                 "lepšie pochopenie rozdelenia systému na moduly"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image36.png"
+                                     ],
+                          "image":  "assets/software-engineering/image36.png"
+                      },
+                      {
+                          "question":  "Assembly connector spája komponenty v diagrame nasadenia.",
+                          "answers":  [
+                                          "Pravda",
+                                          "Nepravda"
+                                      ],
+                          "correct_answer":  [
+                                                 "Nepravda"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image37.png"
+                                     ],
+                          "image":  "assets/software-engineering/image37.png"
+                      },
+                      {
+                          "question":  "Diagram balíkov slúži na vizualizáciu správania používateľov v systéme.",
+                          "answers":  [
+                                          "Pravda",
+                                          "Nepravda"
+                                      ],
+                          "correct_answer":  [
+                                                 "Nepravda"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image38.png"
+                                     ],
+                          "image":  "assets/software-engineering/image38.png"
+                      },
+                      {
+                          "question":  "V diagrame nasadenia sa používa prvok ______, ktorý reprezentuje výpočtový prostriedok ako server alebo zariadenie.",
+                          "answers":  [
+                                          "Odpoveď: uzol"
+                                      ],
+                          "correct_answer":  [
+                                                 "Odpoveď: uzol"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image39.png"
+                                     ],
+                          "image":  "assets/software-engineering/image39.png"
+                      },
+                      {
+                          "question":  "Komponentový diagram zobrazuje vzťahy medzi \u003cdoplňte slovo\u003e a ich rozhraniami.",
+                          "answers":  [
+                                          "Odpoveď: komponentmi"
+                                      ],
+                          "correct_answer":  [
+                                                 "Odpoveď: komponentmi"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image40.png"
+                                     ],
+                          "image":  "assets/software-engineering/image40.png"
+                      },
+                      {
+                          "question":  "Ktoré z nasledujúcich prvkov môžu byť súčasťou diagramu nasadenia?",
+                          "answers":  [
+                                          "klientské zariadenie",
+                                          "uzol (node)",
+                                          "komponent",
+                                          "slučka (loop)"
+                                      ],
+                          "correct_answer":  [
+                                                 "klientské zariadenie",
+                                                 "uzol (node)",
+                                                 "komponent"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image41.png"
+                                     ],
+                          "image":  "assets/software-engineering/image41.png"
+                      },
+                      {
+                          "question":  "Ktorý typ UML diagramu sa najčastejšie používa na zoskupovanie súvisiacich tried do logických celkov?",
+                          "answers":  [
+                                          "Diagram nasadenia",
+                                          "Diagram balíkov",
+                                          "Diagram aktivít",
+                                          "Diagram tried"
+                                      ],
+                          "correct_answer":  [
+                                                 "Diagram balíkov"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image42.png"
+                                     ],
+                          "image":  "assets/software-engineering/image42.png"
+                      },
+                      {
+                          "question":  "Ktorý UML diagram by ste použili na vizualizáciu modularity a interakcií medzi systémovými službami?",
+                          "answers":  [
+                                          "Diagram tried",
+                                          "Diagram komponentov",
+                                          "Diagram nasadenia",
+                                          "Sekvenčný diagram"
+                                      ],
+                          "correct_answer":  [
+                                                 "Diagram komponentov"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image43.png"
+                                     ],
+                          "image":  "assets/software-engineering/image43.png"
+                      },
+                      {
+                          "question":  "Ako označuje typ správy, ktorá vyžaduje odpoveď od príjemcu a odosielateľ musí pred pokračovaním počkať na odpoveď.",
+                          "answers":  [
+                                          "Odpoveď: Synchrónna správa"
+                                      ],
+                          "correct_answer":  [
+                                                 "Odpoveď: Synchrónna správa"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image44.png"
+                                     ],
+                          "image":  "assets/software-engineering/image44.png"
+                      },
+                      {
+                          "question":  "Ako sa nazýva podmienka pri prechode medzi stavmi, ktorá musí byť pravdivá, aby nastal prechod?",
+                          "answers":  [
+                                          "Odpoveď: Guard"
+                                      ],
+                          "correct_answer":  [
+                                                 "Odpoveď: Guard"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image45.png"
+                                     ],
+                          "image":  "assets/software-engineering/image45.png"
+                      },
+                      {
+                          "question":  "Fragment „opt“ slúži na podmienené vykonanie jedného prípadu.",
+                          "answers":  [
+                                          "Pravda",
+                                          "Nepravda"
+                                      ],
+                          "correct_answer":  [
+                                                 "Pravda"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image46.png"
+                                     ],
+                          "image":  "assets/software-engineering/image46.png"
+                      },
+                      {
+                          "question":  "Ktoré z týchto fragmentov znázorňujú opakovanie správania?",
+                          "answers":  [
+                                          "loop",
+                                          "par",
+                                          "opt",
+                                          "alt"
+                                      ],
+                          "correct_answer":  [
+                                                 "loop"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image47.png"
+                                     ],
+                          "image":  "assets/software-engineering/image47.png"
+                      },
+                      {
+                          "question":  "Čo je typické pre asynchrónne správy v sekvenčných diagramoch?",
+                          "answers":  [
+                                          "vždy sa vykonávajú až po všetkých synchrónnych",
+                                          "nečakajú na odpoveď",
+                                          "môžu spustiť nové vlákno",
+                                          "nemôže byť posledná medzi dvoma rôznymi objektmi"
+                                      ],
+                          "correct_answer":  [
+                                                 "nečakajú na odpoveď"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image48.png"
+                                     ],
+                          "image":  "assets/software-engineering/image48.png"
+                      },
+                      {
+                          "question":  "Ako nazývame správu, ktorú objekt pošle sám sebe?",
+                          "answers":  [
+                                          "Odpoveď: Self-message"
+                                      ],
+                          "correct_answer":  [
+                                                 "Odpoveď: Self-message"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image49.png"
+                                     ],
+                          "image":  "assets/software-engineering/image49.png"
+                      },
+                      {
+                          "question":  "Ktoré pseudo-stavy poznáme v UML stavových diagramoch?",
+                          "answers":  [
+                                          "Choice",
+                                          "Exit",
+                                          "Initial",
+                                          "Fork"
+                                      ],
+                          "correct_answer":  [
+                                                 "Choice",
+                                                 "Exit",
+                                                 "Initial",
+                                                 "Fork"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image50.png"
+                                     ],
+                          "image":  "assets/software-engineering/image50.png"
+                      },
+                      {
+                          "question":  "Čo platí o prechodoch medzi stavmi?",
+                          "answers":  [
+                                          "môžu byť podmienené guard podmienkou",
+                                          "môžu byť spustené len používateľom",
+                                          "môžu byť aktivované udalosťou",
+                                          "nemôžu obsahovať akcie"
+                                      ],
+                          "correct_answer":  [
+                                                 "môžu byť podmienené guard podmienkou",
+                                                 "môžu byť aktivované udalosťou"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image51.png"
+                                     ],
+                          "image":  "assets/software-engineering/image51.png"
+                      },
+                      {
+                          "question":  "Čo platí o pseudo-stave „junction“?",
+                          "answers":  [
+                                          "je povinný vo všetkých stavových diagramoch",
+                                          "slúži na zreťazenie prechodov",
+                                          "môže byť použitý ako spojovací bod viac vetiev",
+                                          "ukončuje spracovanie systému"
+                                      ],
+                          "correct_answer":  [
+                                                 "slúži na zreťazenie prechodov",
+                                                 "môže byť použitý ako spojovací bod viac vetiev"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image52.png"
+                                     ],
+                          "image":  "assets/software-engineering/image52.png"
+                      },
+                      {
+                          "question":  "Ktoré tvrdenia o „lifeline“ sú pravdivé?",
+                          "answers":  [
+                                          "reprezentuje existenciu objektu v čase",
+                                          "je vertikálna čiara pod objektom alebo aktérom",
+                                          "je zakončená zánikom alebo pokračuje",
+                                          "musí mať minimálne 3 správy"
+                                      ],
+                          "correct_answer":  [
+                                                 "reprezentuje existenciu objektu v čase",
+                                                 "je vertikálna čiara pod objektom alebo aktérom",
+                                                 "je zakončená zánikom alebo pokračuje"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image53.png"
+                                     ],
+                          "image":  "assets/software-engineering/image53.png"
+                      }
+                  ]
+}

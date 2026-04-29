@@ -1,0 +1,107 @@
+{
+  "autotest": "part_5",
+  "id": 5,
+  "questions": [
+    {
+      "question": "Ktorú oblasť siete by mali IT zamestnanci vysokej školy s najväčšou pravdepodobnosťou prerobiť, ak si do školy mnohí študenti prinesú vlastné tablety a smartfóny, aby mali prístupové do školských zdrojov?",
+      "answers": [
+        "intranet",
+        "bezdrôtová WAN",
+        "drôtová LAN",
+        "bezdrôtová LAN",
+        "extranet"
+      ],
+      "correct_answer": ["bezdrôtová LAN"]
+    },
+    {
+      "question": "Ako sa nazýva skupina navzájom prepojených komunikačných zariadení určených na prenos a spracovanie informácií? (dve možnosti)",
+      "answers": [
+        "Dátová sieť",
+        "Počítačová sieť",
+        "Podobná sieť",
+        "Súkromná sieť",
+        "Komunikačná sieť"
+      ],
+      "correct_answer": ["Dátová sieť", "Počítačová sieť"]
+    },
+    {
+      "question": "Ktorú z HTTP metód použije proxy server na zistenie aktuálnosti stránky uloženej v cache?",
+      "answers": [
+        "HEAD",
+        "GET",
+        "COMPARE",
+        "PUT"
+      ],
+      "correct_answer": ["HEAD"]
+    },
+    {
+      "question": "Koľko platných adries použiteľných pre koncové stanice je dostupných v IPv4 podsieti s maskou /26?",
+      "answers": [
+        "64",
+        "192",
+        "62",
+        "192",
+        "254"
+      ],
+      "correct_answer": ["62"]
+    },
+    {
+      "question": "Nižšie je zobrazená hlavička e-mailovej správy. Z akého počítača bola táto správa odoslaná?",
+      "answers": [
+        "mail Header:",
+        "elivered-To: pr@ukf.sk",
+        "y localhost (localhost.localdomain [127.0.0.1]) (amavisd-new, port 10024)",
+        "ontent-Type: multipart/alternative; boundary=\"x_2_11c6d8d9d2d8d12b6f2b7f87f\"",
+        "posta.ukf.sk",
+        "moodle.cz",
+        "spsfm.cz",
+        "inmail.ukf.sk",
+        "titan.pedf.cuni.cz"
+      ],
+      "correct_answer": ["moodle.cz"]
+    },
+    {
+      "question": "Proces vytvárania TCP segmentov sa nazýva:",
+      "answers": [
+        "segmentácia",
+        "desegmentácia",
+        "enkapsulácia",
+        "fragmentácia",
+        "defragmentácia"
+      ],
+      "correct_answer": ["segmentácia"]
+    },
+    {
+      "question": "Ktorú z nasledovných informácií považuje mailový server za príjemcu správy?",
+      "answers": ["REPLY-TO:", "FROM:", "TO:", "RCPT TO:", "MAIL FROM:"],
+      "correct_answer": ["RCPT TO:"]
+    },
+    {
+      "question": "Ktoré tri vrstvy OSI modelu môžeme prirovnať k aplikačnej vrstve TCP/IP? (Vyberte tri)",
+      "answers": [
+        "transportná",
+        "prezentačná",
+        "fyzická",
+        "aplikačná",
+        "relačná"
+      ],
+      "correct_answer": ["prezentačná", "aplikačná", "relačná"]
+    },
+    {
+      "question": "Napíšte decimálny zápis subnet masky IP adresy 182.15.50.100/30. Píšte v podobe x.x.x.x",
+      "answers": ["255.255.255.252"],
+      "correct_answer": ["255.255.255.252"]
+    },
+    {
+      "question": "Ktoré z nasledovných algoritmov zaraďujeme k algoritmom symetrickej kryptografie? (2 možnosti) OZNAČTE JEDNU ALEBO VIAC ODPOVEDÍ:",
+      "answers": [
+        "DES",
+        "RSA",
+        "MD5",
+        "AES",
+        "SHA-1"
+      ],
+      "correct_answer": ["DES", "AES"]
+    }
+  ]
+}

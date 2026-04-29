@@ -1,0 +1,126 @@
+{
+  "autotest": "part_2",
+  "id": 2,
+  "questions": [
+    {
+      "question": "Ktorá z nasledujúcich vrstiev OSI modelu ponúka spoľahlivé, spojovo orientované dátové komunikačné služby?  OZNAČTE JEDNU ODPOVEĎ:",
+      "answers": [
+        "aplikačná",
+        "sieťová",
+        "spojová / linková",
+        "prezentačná",
+        "transportná"
+      ],
+      "correct_answer": ["transportná"]
+    },
+    {
+      "question": "Ktorý z nasledovných algoritmov zaradujeme k algoritmom asymetrickej kryptografie?",
+      "answers": [
+        "MD5",
+        "AES",
+        "DES",
+        "SHA-1",
+        "RSA"
+      ],
+      "correct_answer": ["RSA"]
+    },
+    {
+      "question": "Ktorá maska je v skrátenom formáte zapísaná ako /22?",
+      "answers": [
+        "255.255.255.0",
+        "255.255.224.0",
+        "255.255.252.0",
+        "255.255.240.0",
+        "255.255.255.192"
+      ],
+      "correct_answer": ["255.255.252.0"]
+    },
+    {
+      "question": "Na akých typoch name servera sú uložené údaje zóny? (2 možnosti)",
+      "answers": [
+        "primárny",
+        "sekundárny",
+        "caching only (forwarder)"
+      ],
+      "correct_answer": ["primárny", "sekundárny"]
+    },
+    {
+      "question": "Ktoré z nasledovných algoritmov zaradujeme k algoritmom symetrickej kryptografie? (2 možnosti)",
+      "answers": [
+        "DES",
+        "AES",
+        "MD5",
+        "SHA-1",
+        "RSA"
+      ],
+      "correct_answer": ["DES", "AES"]
+    },
+    {
+      "question": "Aké sú vlastnosti TCP protokolu (3 možnosti)",
+      "answers": [
+        "protokol sieťovej vrstvy",
+        "má fixnú dĺžku",
+        "má variabilnú dĺžku",
+        "spojovo orientovaný",
+        "pracuje v režime bez spojenia",
+        "protokol transportnej vrstvy"
+    ],
+      "correct_answer": ["má variabilnú dĺžku", "spojovo orientovaný", "protokol transportnej vrstvy"]
+    },
+    {
+      "question": "Firma si objednala u svojho poskytovateľa internetu služby webového servera, prenosu súborov a e-mail. Ktoré protokoly reprezentujú tieto tri kľúčové aplikácie? (Vyberte tri)",
+      "answers": [
+        "HTTP",
+        "FTP",
+        "SNMP",
+        "DNS",
+        "SMTP",
+        "DHCP"
+      ],
+      "correct_answer": ["HTTP", "FTP", "SMTP"]
+    },
+    {
+      "question": "Vyberte správny pojem pre nasledujúcu charakteristiku: Používatelia domácej siete využívajú existujúce elektrické vedenie pre pripojenie konkrétneho zariadenia do počítačovej siete. Využiť môžu ktorúkoľvek elektrickú zásuvku, čo šetrí náklady na inštaláciu dátovej kabeláže.",
+      "answers": [
+        "Cloud computing",
+        "Bring Your Own Device (BYOD)",
+        "Powerline networking",
+        "Internet of Everything"
+      ],
+      "correct_answer": ["Powerline networking"]
+    },
+    {
+      "question": "Klient s bezdrôtovým pripojením potrebuje požiadať o IP adresu. Ktorý protokol zabezpečí tento proces?",
+      "answers": [
+        "HTTP",
+        "ICMP",
+        "FTP",
+        "DHCP",
+        "SNMP"
+      ],
+      "correct_answer": ["DHCP"]
+    },
+    {
+      "question": "Ako sa nazýva hlavička reprezentujúca adresu primárneho príjemcu správy?",
+      "answers": [
+        "FROM",
+        "Reply-To",
+        "Cc",
+        "TO",
+        "FOR"
+      ],
+      "correct_answer": ["TO"]
+    },
+    {
+      "question": "Ktorá z HTTP metód sa použije na prenesenie obrázku zo servera ku klientovi?",
+      "answers": [
+        "RETRIEVE",
+        "HEAD",
+        "CONNECT",
+        "PUT",
+        "GET"
+      ],
+      "correct_answer": ["GET"]
+    }
+  ]
+}

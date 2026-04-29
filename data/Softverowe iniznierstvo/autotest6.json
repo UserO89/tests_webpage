@@ -1,0 +1,163 @@
+﻿{
+    "autotest":  "softverove_inzinierstvo_6",
+    "id":  6,
+    "title":  "Softverove inzinierstvo - Autotest 6",
+    "questions":  [
+                      {
+                          "question":  "Ako označuje typ správy, ktorá vyžaduje odpoveď od príjemcu a odosielateľ musí pred pokračovaním počkať na odpoveď.",
+                          "answers":  [
+                                          "Odpoveď: Synchrónna správa"
+                                      ],
+                          "correct_answer":  [
+                                                 "Odpoveď: Synchrónna správa"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image44.png"
+                                     ],
+                          "image":  "assets/software-engineering/image44.png"
+                      },
+                      {
+                          "question":  "Ako sa nazýva podmienka pri prechode medzi stavmi, ktorá musí byť pravdivá, aby nastal prechod?",
+                          "answers":  [
+                                          "Odpoveď: Guard"
+                                      ],
+                          "correct_answer":  [
+                                                 "Odpoveď: Guard"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image45.png"
+                                     ],
+                          "image":  "assets/software-engineering/image45.png"
+                      },
+                      {
+                          "question":  "Fragment „opt“ slúži na podmienené vykonanie jedného prípadu.",
+                          "answers":  [
+                                          "Pravda",
+                                          "Nepravda"
+                                      ],
+                          "correct_answer":  [
+                                                 "Pravda"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image46.png"
+                                     ],
+                          "image":  "assets/software-engineering/image46.png"
+                      },
+                      {
+                          "question":  "Ktoré z týchto fragmentov znázorňujú opakovanie správania?",
+                          "answers":  [
+                                          "loop",
+                                          "par",
+                                          "opt",
+                                          "alt"
+                                      ],
+                          "correct_answer":  [
+                                                 "loop"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image47.png"
+                                     ],
+                          "image":  "assets/software-engineering/image47.png"
+                      },
+                      {
+                          "question":  "Čo je typické pre asynchrónne správy v sekvenčných diagramoch?",
+                          "answers":  [
+                                          "vždy sa vykonávajú až po všetkých synchrónnych",
+                                          "nečakajú na odpoveď",
+                                          "môžu spustiť nové vlákno",
+                                          "nemôže byť posledná medzi dvoma rôznymi objektmi"
+                                      ],
+                          "correct_answer":  [
+                                                 "nečakajú na odpoveď"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image48.png"
+                                     ],
+                          "image":  "assets/software-engineering/image48.png"
+                      },
+                      {
+                          "question":  "Ako nazývame správu, ktorú objekt pošle sám sebe?",
+                          "answers":  [
+                                          "Odpoveď: Self-message"
+                                      ],
+                          "correct_answer":  [
+                                                 "Odpoveď: Self-message"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image49.png"
+                                     ],
+                          "image":  "assets/software-engineering/image49.png"
+                      },
+                      {
+                          "question":  "Ktoré pseudo-stavy poznáme v UML stavových diagramoch?",
+                          "answers":  [
+                                          "Choice",
+                                          "Exit",
+                                          "Initial",
+                                          "Fork"
+                                      ],
+                          "correct_answer":  [
+                                                 "Choice",
+                                                 "Exit",
+                                                 "Initial",
+                                                 "Fork"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image50.png"
+                                     ],
+                          "image":  "assets/software-engineering/image50.png"
+                      },
+                      {
+                          "question":  "Čo platí o prechodoch medzi stavmi?",
+                          "answers":  [
+                                          "môžu byť podmienené guard podmienkou",
+                                          "môžu byť spustené len používateľom",
+                                          "môžu byť aktivované udalosťou",
+                                          "nemôžu obsahovať akcie"
+                                      ],
+                          "correct_answer":  [
+                                                 "môžu byť podmienené guard podmienkou",
+                                                 "môžu byť aktivované udalosťou"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image51.png"
+                                     ],
+                          "image":  "assets/software-engineering/image51.png"
+                      },
+                      {
+                          "question":  "Čo platí o pseudo-stave „junction“?",
+                          "answers":  [
+                                          "je povinný vo všetkých stavových diagramoch",
+                                          "slúži na zreťazenie prechodov",
+                                          "môže byť použitý ako spojovací bod viac vetiev",
+                                          "ukončuje spracovanie systému"
+                                      ],
+                          "correct_answer":  [
+                                                 "slúži na zreťazenie prechodov",
+                                                 "môže byť použitý ako spojovací bod viac vetiev"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image52.png"
+                                     ],
+                          "image":  "assets/software-engineering/image52.png"
+                      },
+                      {
+                          "question":  "Ktoré tvrdenia o „lifeline“ sú pravdivé?",
+                          "answers":  [
+                                          "reprezentuje existenciu objektu v čase",
+                                          "je vertikálna čiara pod objektom alebo aktérom",
+                                          "je zakončená zánikom alebo pokračuje",
+                                          "musí mať minimálne 3 správy"
+                                      ],
+                          "correct_answer":  [
+                                                 "reprezentuje existenciu objektu v čase",
+                                                 "je vertikálna čiara pod objektom alebo aktérom",
+                                                 "je zakončená zánikom alebo pokračuje"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image53.png"
+                                     ],
+                          "image":  "assets/software-engineering/image53.png"
+                      }
+                  ]
+}

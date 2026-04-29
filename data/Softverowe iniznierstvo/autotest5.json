@@ -1,0 +1,157 @@
+﻿{
+    "autotest":  "softverove_inzinierstvo_5",
+    "id":  5,
+    "title":  "Softverove inzinierstvo - Autotest 5",
+    "questions":  [
+                      {
+                          "question":  "Ktorý komponent v MVC architektúre je zodpovedný za manipuláciu s dátami?",
+                          "answers":  [
+                                          "Model",
+                                          "Controller",
+                                          "Presenter",
+                                          "View"
+                                      ],
+                          "correct_answer":  [
+                                                 "Model"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image34.png"
+                                     ],
+                          "image":  "assets/software-engineering/image34.png"
+                      },
+                      {
+                          "question":  "MVC architektúra oddeľuje používateľské rozhranie od \u003cdoplňte slovo\u003e logiky systému.",
+                          "answers":  [
+                                          "Odpoveď: obchodnej"
+                                      ],
+                          "correct_answer":  [
+                                                 "Odpoveď: obchodnej"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image35.png"
+                                     ],
+                          "image":  "assets/software-engineering/image35.png"
+                      },
+                      {
+                          "question":  "Aké sú výhody použitia komponentového diagramu v návrhu softvéru?",
+                          "answers":  [
+                                          "jasná definícia rozhraní medzi modulmi",
+                                          "zobrazenie fyzickej architektúry systému",
+                                          "modelovanie používateľských interakcií",
+                                          "lepšie pochopenie rozdelenia systému na moduly"
+                                      ],
+                          "correct_answer":  [
+                                                 "jasná definícia rozhraní medzi modulmi",
+                                                 "lepšie pochopenie rozdelenia systému na moduly"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image36.png"
+                                     ],
+                          "image":  "assets/software-engineering/image36.png"
+                      },
+                      {
+                          "question":  "Assembly connector spája komponenty v diagrame nasadenia.",
+                          "answers":  [
+                                          "Pravda",
+                                          "Nepravda"
+                                      ],
+                          "correct_answer":  [
+                                                 "Nepravda"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image37.png"
+                                     ],
+                          "image":  "assets/software-engineering/image37.png"
+                      },
+                      {
+                          "question":  "Diagram balíkov slúži na vizualizáciu správania používateľov v systéme.",
+                          "answers":  [
+                                          "Pravda",
+                                          "Nepravda"
+                                      ],
+                          "correct_answer":  [
+                                                 "Nepravda"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image38.png"
+                                     ],
+                          "image":  "assets/software-engineering/image38.png"
+                      },
+                      {
+                          "question":  "V diagrame nasadenia sa používa prvok ______, ktorý reprezentuje výpočtový prostriedok ako server alebo zariadenie.",
+                          "answers":  [
+                                          "Odpoveď: uzol"
+                                      ],
+                          "correct_answer":  [
+                                                 "Odpoveď: uzol"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image39.png"
+                                     ],
+                          "image":  "assets/software-engineering/image39.png"
+                      },
+                      {
+                          "question":  "Komponentový diagram zobrazuje vzťahy medzi \u003cdoplňte slovo\u003e a ich rozhraniami.",
+                          "answers":  [
+                                          "Odpoveď: komponentmi"
+                                      ],
+                          "correct_answer":  [
+                                                 "Odpoveď: komponentmi"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image40.png"
+                                     ],
+                          "image":  "assets/software-engineering/image40.png"
+                      },
+                      {
+                          "question":  "Ktoré z nasledujúcich prvkov môžu byť súčasťou diagramu nasadenia?",
+                          "answers":  [
+                                          "klientské zariadenie",
+                                          "uzol (node)",
+                                          "komponent",
+                                          "slučka (loop)"
+                                      ],
+                          "correct_answer":  [
+                                                 "klientské zariadenie",
+                                                 "uzol (node)",
+                                                 "komponent"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image41.png"
+                                     ],
+                          "image":  "assets/software-engineering/image41.png"
+                      },
+                      {
+                          "question":  "Ktorý typ UML diagramu sa najčastejšie používa na zoskupovanie súvisiacich tried do logických celkov?",
+                          "answers":  [
+                                          "Diagram nasadenia",
+                                          "Diagram balíkov",
+                                          "Diagram aktivít",
+                                          "Diagram tried"
+                                      ],
+                          "correct_answer":  [
+                                                 "Diagram balíkov"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image42.png"
+                                     ],
+                          "image":  "assets/software-engineering/image42.png"
+                      },
+                      {
+                          "question":  "Ktorý UML diagram by ste použili na vizualizáciu modularity a interakcií medzi systémovými službami?",
+                          "answers":  [
+                                          "Diagram tried",
+                                          "Diagram komponentov",
+                                          "Diagram nasadenia",
+                                          "Sekvenčný diagram"
+                                      ],
+                          "correct_answer":  [
+                                                 "Diagram komponentov"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image43.png"
+                                     ],
+                          "image":  "assets/software-engineering/image43.png"
+                      }
+                  ]
+}

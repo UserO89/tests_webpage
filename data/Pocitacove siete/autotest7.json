@@ -1,0 +1,100 @@
+{
+  "autotest": "part_6",
+  "id": 6,
+  "questions": [
+    {
+      "question": "Sieťový technik sa pripravuje na inštaláciu štruktúrovanej kabeláže pre firemnú sieť. Ktoré kritériá nie sú vôbec podstatné pri výbere vhodného sieťového média medzi zariadeniami?",
+      "answers": [
+        "operačný systém medzivrstvových zariadení nainštalovaných v sieti",
+        "prostredie, v ktorom má byť zvolené médium nainštalované",
+        "typy údajov, ktoré je potrebné pri prenose sieťou uprednostniť",
+        "cena koncových zariadení, ktoré sú použité v sieti",
+        "vzdialenosť, na akú je schopné zvolené médium preniesť signal"
+      ],
+      "correct_answer": ["operačný systém medzivrstvových zariadení nainštalovaných v sieti", "typy údajov, ktoré je potrebné pri prenose sieťou uprednostniť"]
+    },
+    {
+      "question": "Aký je význam sieťovej masky v kombinácii s IP adresou sieťového rozhrania?",
+      "answers": [
+        "maskovať IP adresu pre cudzie osoby",
+        "určiť podsieť, do ktorej patrí daný používateľ",
+        "jednoznačne identifikovať používateľa",
+        "identifikovať, či je adresa verejná alebo privátna"
+      ],
+      "correct_answer": ["určiť podsieť, do ktorej patrí daný používateľ"]
+    },
+    {
+      "question": "Sieťový administrátor implementuje bezpečnostnú politiku, ktorá vyžaduje silné a zložité heslá. Akú cieľovú funkciu ochrany dát táto politika podporuje?",
+      "answers": [
+        "kvalitu dát (data quality)",
+        "dôvernosť dát (data confidentiality)",
+        "dostupnosť dát (data availability)",
+        "integritu dát (data integrity)",
+        "redundanciu dát (data redundancy)"
+      ],
+      "correct_answer": ["dôvernosť dát (data confidentiality)"]
+    },
+    {
+      "question": "Ktorý výraz pravdivo popisuje sieťovú technológiu „powerline“, t.j. po elektrických napäťových rozvodoch?",
+      "answers": [
+        "Bezdrôtové prístupové body používajú „powerline“ adaptéry pre distribúciu dát v domácej sieti.",
+        "Domáca sieť je nainštalovaná bez použitia akejkoľvek fyzickej kabeláže.",
+        "Sieťové zariadenia pre potreby sieťovej komunikácie sa prepájajú cez powerline adaptér, ktorý je jednoducho pripojený do elektrickej zásuvky exist. domácej elektrickej siete.",
+        "Pre rozšírenie existujúcej domácej siete je použitá nová inteligentná elektrická kabeláž."
+      ],
+      "correct_answer": ["Sieťové zariadenia pre potreby sieťovej komunikácie sa prepájajú cez powerline adaptér, ktorý je jednoducho pripojený do elektrickej zásuvky exist. domácej elektrickej siete."]
+    },
+    {
+      "question": "V akej situácii rozpošle switch rámce na všetky porty okrem portu odkiaľ prišiel (2 možnosti)?",
+      "answers": [
+        "Ak je cieľová MAC adresa nenachádza v tabuľke MAC adries.",
+        "Ak je zdrojová a cieľová adresa rovnaká.",
+        "Ak je cieľová MAC adresa nastavená na 00:00:00:00:00:00",
+        "Ak je cieľová MAC adresa nastavená na FF:FF:FF:FF:FF:FF",
+        "Ak nie je vyplnené pole cieľovej MAC adresy."
+      ],
+      "correct_answer": ["Ak je cieľová MAC adresa nenachádza v tabuľke MAC adries.", "Ak je cieľová MAC adresa nastavená na FF:FF:FF:FF:FF:FF"]
+    },
+    {
+      "question": "Ako sa nazýva kľúč používaný v symetrickej kryptografii? (2 možnosti)",
+      "answers": [
+        "symetrický",
+        "verejný",
+        "zdieľaný",
+        "súkromný",
+        "privátny"
+      ],
+      "correct_answer": ["symetrický", "zdieľaný"]
+    },
+    {
+      "question": "Ktorá z nasledovných informácií považuje mailový server za odosielateľa správy?",
+      "answers": ["REPLY-TO:", "FROM:", "MAIL FROM:", "TO:", "RCPT TO:"],
+      "correct_answer": ["MAIL FROM:"]
+    },
+    {
+      "question": "Ktorá vrstva TCP/IP modelu sa používa na formovanie, kompresiu a šifrovanie dát?",
+      "answers": [
+        "aplikačná",
+        "sieťová",
+        "vrstva prístupu k médiu",
+        "prezentačná",
+        "relačná"
+      ],
+      "correct_answer": ["aplikačná"]
+    },
+    {
+      "question": "Čo z doménového mena \"www.amazon.co.uk\" predstavuje TLD?",
+      "answers": [
+        "uk"
+      ],
+      "correct_answer": ["uk"]
+    },
+    {
+      "question": "Čo z doménového mena \"www.zahornadolina.edu.sk\" predstavuje TLD (Top Level Domain)?",
+      "answers": [
+        "sk"
+      ],
+      "correct_answer": ["sk"]
+    }
+  ]
+}

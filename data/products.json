@@ -1,0 +1,96 @@
+{
+  "subjects": [
+    {
+      "id": "pocitacove-siete",
+      "title": "Pocitacove siete",
+      "tests": [
+        {
+          "id": "ps-2",
+          "label": "Test 2",
+          "path": "data/Pocitacove%20siete/autotest2.json"
+        },
+        {
+          "id": "ps-3",
+          "label": "Test 3",
+          "path": "data/Pocitacove%20siete/autotest3.json"
+        },
+        {
+          "id": "ps-4",
+          "label": "Test 4",
+          "path": "data/Pocitacove%20siete/autotest4.json"
+        },
+        {
+          "id": "ps-5",
+          "label": "Test 5",
+          "path": "data/Pocitacove%20siete/autotest5.json"
+        },
+        {
+          "id": "ps-6",
+          "label": "Test 6",
+          "path": "data/Pocitacove%20siete/autotest6.json"
+        },
+        {
+          "id": "ps-7",
+          "label": "Test 7",
+          "path": "data/Pocitacove%20siete/autotest7.json"
+        },
+        {
+          "id": "ps-8",
+          "label": "Test 8",
+          "path": "data/Pocitacove%20siete/autotest8.json"
+        },
+        {
+          "id": "ps-9",
+          "label": "Test 9",
+          "path": "data/Pocitacove%20siete/autotest9.json"
+        },
+        {
+          "id": "ps-10",
+          "label": "Test 10 - vsetky otazky",
+          "path": "data/Pocitacove%20siete/autotest10.json"
+        }
+      ]
+    },
+    {
+      "id": "softverowe-inzinierstvo",
+      "title": "Softverowe iniznierstvo",
+      "tests": [
+        {
+          "id": "si-all",
+          "label": "Vsetky otazky",
+          "path": "data/Softverowe%20iniznierstvo/autotesty.json"
+        },
+        {
+          "id": "si-1",
+          "label": "Autotest 1",
+          "path": "data/Softverowe%20iniznierstvo/autotest1.json"
+        },
+        {
+          "id": "si-2",
+          "label": "Autotest 2",
+          "path": "data/Softverowe%20iniznierstvo/autotest2.json"
+        },
+        {
+          "id": "si-3",
+          "label": "Autotest 3",
+          "path": "data/Softverowe%20iniznierstvo/autotest3.json"
+        },
+        {
+          "id": "si-4",
+          "label": "Autotest 4",
+          "path": "data/Softverowe%20iniznierstvo/autotest4.json"
+        },
+        {
+          "id": "si-5",
+          "label": "Autotest 5",
+          "path": "data/Softverowe%20iniznierstvo/autotest5.json"
+        },
+        {
+          "id": "si-6",
+          "label": "Autotest 6",
+          "path": "data/Softverowe%20iniznierstvo/autotest6.json"
+        }
+      ]
+    }
+  ]
+}

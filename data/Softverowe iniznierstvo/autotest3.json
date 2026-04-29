@@ -1,0 +1,191 @@
+﻿{
+    "autotest":  "softverove_inzinierstvo_3",
+    "id":  3,
+    "title":  "Softverove inzinierstvo - Autotest 3",
+    "questions":  [
+                      {
+                          "question":  "Aký je primárny účel Scrum Mastera v tíme?",
+                          "answers":  [
+                                          "prideľovať úlohy členom tímu",
+                                          "napísať kód pre vývojový tím",
+                                          "uľahčovať a riadiť tím na princípoch Scrumu",
+                                          "robiť všetky rozhodnutia za tím"
+                                      ],
+                          "correct_answer":  [
+                                                 "uľahčovať a riadiť tím na princípoch Scrumu"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Aká je v Scrume odporúčaná dĺžka sprintu?",
+                          "answers":  [
+                                          "2 týždne",
+                                          "1 týždeň",
+                                          "mesiac",
+                                          "3 týždne"
+                                      ],
+                          "correct_answer":  [
+                                                 "mesiac"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Ktorý artefakt Scrumu je zodpovedný za zachytenie a uprednostnenie práce, ktorá sa má vykonať počas sprintu?",
+                          "answers":  [
+                                          "Sprint Backlog",
+                                          "Burn-down chart",
+                                          "Daily Scrum",
+                                          "Product Backlog"
+                                      ],
+                          "correct_answer":  [
+                                                 "Sprint Backlog"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Kto je zodpovedný za správu product backlogu v Scrume?",
+                          "answers":  [
+                                          "Product Owner",
+                                          "vývojový tím",
+                                          "zainteresované strany",
+                                          "Scrum Master"
+                                      ],
+                          "correct_answer":  [
+                                                 "Product Owner"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Ktorá udalosť v Scrume sa používa na kontrolu a prispôsobenie product backlogu, sprint backlogu a vykonávanej práce?",
+                          "answers":  [
+                                          "prehľad sprintu",
+                                          "retrospektíva sprintu",
+                                          "plánovanie sprintu",
+                                          "daily scrum"
+                                      ],
+                          "correct_answer":  [
+                                                 "daily scrum"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Aký je účel Daily Scrum (Daily Standup) v Scrume?",
+                          "answers":  [
+                                          "diskutovať o cieli šprintu",
+                                          "kontrolovať a schvaľovať prácu vykonanú v Sprinte",
+                                          "na kontrolu pokroku a prispôsobenie Sprint Backlogu",
+                                          "podávať správy vyššiemu manažmentu"
+                                      ],
+                          "correct_answer":  [
+                                                 "na kontrolu pokroku a prispôsobenie Sprint Backlogu"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Aká je úloha vývojového tímu v Scrume?",
+                          "answers":  [
+                                          "vytvoriť a udržiavať Product Backlog",
+                                          "uprednostňovať príbehy používateľov",
+                                          "na uľahčenie udalostí Scrumu",
+                                          "vyvíjať produkt"
+                                      ],
+                          "correct_answer":  [
+                                                 "vyvíjať produkt"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Aká je v Scrume odporúčaná veľkosť tímu pre vývojový tím?",
+                          "answers":  [
+                                          "žiadna špecifická veľkosť",
+                                          "5-9 členov",
+                                          "15-20 členov",
+                                          "1-2 členovia"
+                                      ],
+                          "correct_answer":  [
+                                                 "5-9 členov"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Ktoré z nasledujúcich tvrdení je pravdivé:",
+                          "answers":  [
+                                          "Product Owner určuje, ktoré funkcie alebo úlohy majú byť vyvinuté v rámci každého Sprintu.",
+                                          "Scrum Master zabezpečuje, že Scrum udalosti a procesy sú správne implementované a",
+                                          "dodržiavané.",
+                                          "Úlohou Scrum Mastera je zabezpečiť, že Product Backlog obsahuje najdôležitejšie a prioritné",
+                                          "úlohy na základe potrieb zákazníkov a trhu.",
+                                          "Product Owner je zodpovedný za správu Product Backlogu, vrátane definovania a usporadúvania požiadaviek na produkt."
+                                      ],
+                          "correct_answer":  [
+                                                 "Scrum Master zabezpečuje, že Scrum udalosti a procesy sú správne implementované a",
+                                                 "dodržiavané.",
+                                                 "Product Owner je zodpovedný za správu Product Backlogu, vrátane definovania a usporadúvania požiadaviek na produkt."
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Aký je hlavný rozdiel medzi Scrum Masterom a Product Ownerom?",
+                          "answers":  [
+                                          "Scrum Master je zodpovedný za určenie ceny produktu, zatiaľ čo Product Owner sleduje rýchlosť dodania.",
+                                          "Scrum Master je zodpovedný za písanie user story, zatiaľ čo Product Owner sleduje pokrok tímu.",
+                                          "Scrum Master a Product Owner majú rovnaké úlohy a zodpovednosti.",
+                                          "Scrum Master sa stará o maximalizáciu hodnoty produktu, zatiaľ čo Product Owner sa stará o procesy tímu."
+                                      ],
+                          "correct_answer":  [
+                                                 "Scrum Master sa stará o maximalizáciu hodnoty produktu, zatiaľ čo Product Owner sa stará o procesy tímu."
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Čo by mal Scrum Master robiť, ak člen tímu naruší zásady Scrumu alebo neplní svoje povinnosti?",
+                          "answers":  [
+                                          "podporiť tímový proces a spolupracovať s tímom na nájdení riešenia",
+                                          "urobiť to za člena tímu a nenechať nikoho o tom vedieť",
+                                          "povedať to Product Ownerovi a nechať ho vyriešiť problém",
+                                          "nahlásiť člena tímu nadriadeným vedúcim pracovníkom"
+                                      ],
+                          "correct_answer":  [
+                                                 "podporiť tímový proces a spolupracovať s tímom na nájdení riešenia"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      },
+                      {
+                          "question":  "Kedy by Scrum Master mal zasahovať do problémov tímu?",
+                          "answers":  [
+                                          "len počas Sprint retrospektívy",
+                                          "nikdy, Scrum Master by mal byť pasívny pozorovateľ",
+                                          "len keď je priamo požiadaný členmi tímu",
+                                          "pri každej príležitosti, aby zabezpečil, že všetko ide hladko"
+                                      ],
+                          "correct_answer":  [
+                                                 "pri každej príležitosti, aby zabezpečil, že všetko ide hladko"
+                                             ],
+                          "images":  [
+
+                                     ]
+                      }
+                  ]
+}

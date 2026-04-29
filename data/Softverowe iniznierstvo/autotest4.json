@@ -1,0 +1,165 @@
+﻿{
+    "autotest":  "softverove_inzinierstvo_4",
+    "id":  4,
+    "title":  "Softverove inzinierstvo - Autotest 4",
+    "questions":  [
+                      {
+                          "question":  "Čo z uvedeného nie je súčasťou diagramu tried?",
+                          "answers":  [
+                                          "metódy",
+                                          "trieda",
+                                          "komponenty",
+                                          "atribúty"
+                                      ],
+                          "correct_answer":  [
+                                                 "komponenty"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image24.png"
+                                     ],
+                          "image":  "assets/software-engineering/image24.png"
+                      },
+                      {
+                          "question":  "Ktoré z uvedených UML diagramov sú statické/štrukturálne diagramy?",
+                          "answers":  [
+                                          "diagram aktivít",
+                                          "diagram tried",
+                                          "diagram spolupráce",
+                                          "diagram prípadov použitia"
+                                      ],
+                          "correct_answer":  [
+                                                 "diagram tried"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image25.png"
+                                     ],
+                          "image":  "assets/software-engineering/image25.png"
+                      },
+                      {
+                          "question":  "Ak chceme dosiahnuť, aby boli atribúty alebo metódy prístupné v rámci rovnakej triedy, v ktorej sú definované. Akú viditeľnosť by sa mala použiť?",
+                          "answers":  [
+                                          "private",
+                                          "protected",
+                                          "public",
+                                          "package"
+                                      ],
+                          "correct_answer":  [
+                                                 "private"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image26.png"
+                                     ],
+                          "image":  "assets/software-engineering/image26.png"
+                      },
+                      {
+                          "question":  "Ak potrebujeme dosiahnuť, aby boli atribúty prístupné iba v triede a jej podtriedach, aká viditeľnosť by sa mala použiť?",
+                          "answers":  [
+                                          "private",
+                                          "protected",
+                                          "public",
+                                          "package"
+                                      ],
+                          "correct_answer":  [
+                                                 "protected"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image27.png"
+                                     ],
+                          "image":  "assets/software-engineering/image27.png"
+                      },
+                      {
+                          "question":  "Ktorý diagram nám dáva predstavu o štruktúre zdrojového kódu?",
+                          "answers":  [
+                                          "diagram objektov/inštancií",
+                                          "diagram nasadenia",
+                                          "diagram komponentov",
+                                          "diagram tried"
+                                      ],
+                          "correct_answer":  [
+                                                 "diagram tried"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image28.png"
+                                     ],
+                          "image":  "assets/software-engineering/image28.png"
+                      },
+                      {
+                          "question":  "Ako dokážeme určiť počet inštancií jednej triedy prepojených s inštanciami inej triedy?",
+                          "answers":  [
+                                          "použiť atribúty",
+                                          "použiť viditeľnosť",
+                                          "použiť násobnosť",
+                                          "použiť dedičnosť"
+                                      ],
+                          "correct_answer":  [
+                                                 "použiť násobnosť"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image29.png"
+                                     ],
+                          "image":  "assets/software-engineering/image29.png"
+                      },
+                      {
+                          "question":  "Ktorá z uvedených násobností nie je platná?",
+                          "answers":  [
+                                          "1:N (one to many)",
+                                          "žiadna z uvedených",
+                                          "1:1 (one to one)",
+                                          "N:1 (many to one)",
+                                          "M:N (many to many)"
+                                      ],
+                          "correct_answer":  [
+                                                 "žiadna z uvedených"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image30.png"
+                                     ],
+                          "image":  "assets/software-engineering/image30.png"
+                      },
+                      {
+                          "question":  "Vzťah v ktorom jedna trieda dedí vlastnosti od druhej sa nazýva?",
+                          "answers":  [
+                                          "Odpoveď: dedičnosť"
+                                      ],
+                          "correct_answer":  [
+                                                 "Odpoveď: dedičnosť"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image31.png"
+                                     ],
+                          "image":  "assets/software-engineering/image31.png"
+                      },
+                      {
+                          "question":  "Spoločnosť (Company) pozostáva z oddelení. Oddelenia (Department) sa nachádzajú v jednej alebo viacerých kanceláriách. Jedna kancelária (Office) funguje ako ústredie. Každé oddelenie má manažéra, ktorý sa získava z množiny zamestnancov (Employee). Zvážte, či nasledovné tvrdia sú pravdivé:",
+                          "answers":  [
+                                          "Hodnoty atribútov v triedach sú reprezentované ako textové reťazce. Pravda",
+                                          "Vzťah zovšeobecnenia je znázornený správne vzhľadom na zadanie. Pravda",
+                                          "Znázornený diagram reprezentuje doménový model. Pravda",
+                                          "Chýbajúce multiplicity možno považovať za chybu. Pravda"
+                                      ],
+                          "correct_answer":  [
+                                                 "Hodnoty atribútov v triedach sú reprezentované ako textové reťazce. Pravda",
+                                                 "Vzťah zovšeobecnenia je znázornený správne vzhľadom na zadanie. Pravda",
+                                                 "Znázornený diagram reprezentuje doménový model. Pravda",
+                                                 "Chýbajúce multiplicity možno považovať za chybu. Pravda"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image32.png"
+                                     ],
+                          "image":  "assets/software-engineering/image32.png"
+                      },
+                      {
+                          "question":  "Ako nazývame vzťah, v ktorom môže “časť“ existovať bez “celku“?",
+                          "answers":  [
+                                          "Odpoveď: agregácia"
+                                      ],
+                          "correct_answer":  [
+                                                 "Odpoveď: agregácia"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image33.png"
+                                     ],
+                          "image":  "assets/software-engineering/image33.png"
+                      }
+                  ]
+}

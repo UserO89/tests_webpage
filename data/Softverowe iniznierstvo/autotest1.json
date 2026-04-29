@@ -1,0 +1,178 @@
+﻿{
+    "autotest":  "softverove_inzinierstvo_1",
+    "id":  1,
+    "title":  "Softverove inzinierstvo - Autotest 1",
+    "questions":  [
+                      {
+                          "question":  "Zoraďte etapy životného cyklu softvéru (softvérového diela) do správneho poradia.",
+                          "answers":  [
+                                          "analýza požiadaviek: 1",
+                                          "návrh: 2",
+                                          "implementácia: 3",
+                                          "testovanie: 4",
+                                          "nasadenie: 5",
+                                          "údržba a podpora: 6"
+                                      ],
+                          "correct_answer":  [
+                                                 "analýza požiadaviek: 1",
+                                                 "návrh: 2",
+                                                 "implementácia: 3",
+                                                 "testovanie: 4",
+                                                 "nasadenie: 5",
+                                                 "údržba a podpora: 6"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image1.png"
+                                     ],
+                          "image":  "assets/software-engineering/image1.png"
+                      },
+                      {
+                          "question":  "Čo znamená skratka “UML“?",
+                          "answers":  [
+                                          "Uniform Modeling Language",
+                                          "Unifying Model Language",
+                                          "Unified Modeling Language",
+                                          "Universal Modeling Language"
+                                      ],
+                          "correct_answer":  [
+                                                 "Unified Modeling Language"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image2.png"
+                                     ],
+                          "image":  "assets/software-engineering/image2.png"
+                      },
+                      {
+                          "question":  "Aký je rozdiel medzi funkčnými a nefunkčnými požiadavkami v softvérovom inžinierstve?",
+                          "answers":  [
+                                          "Funkčné požiadavky popisujú, ako by mal softvérový systém fungovať, zatiaľ čo nefunkčné požiadavky popisujú, čo mal robiť.",
+                                          "Funkčné požiadavky popisujú, čo by mal softvérový systém robiť, zatiaľ čo nefunkčné požiadavky popisujú, ako by mal fungovať.",
+                                          "Funkčné požiadavky sú špecifické pre potreby používateľov, zatiaľ čo nefunkčné požiadavky sú špecifické pre architektúru systému.",
+                                          "Funkčné požiadavky dokumentujú vývojári, zatiaľ čo nefunkčné požiadavky dokumentujú projektoví manažéri."
+                                      ],
+                          "correct_answer":  [
+                                                 "Funkčné požiadavky popisujú, čo by mal softvérový systém robiť, zatiaľ čo nefunkčné požiadavky popisujú, ako by mal fungovať."
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image3.png"
+                                     ],
+                          "image":  "assets/software-engineering/image3.png"
+                      },
+                      {
+                          "question":  "Čo je hlavným cieľom špecifikácie požiadaviek v softvérovom inžinierstve?",
+                          "answers":  [
+                                          "Identifikovať, dokumentovať a riadiť potreby a obmedzenia zainteresovaných strán.",
+                                          "Overiť softvérový systém podľa požiadaviek.",
+                                          "Vytvoriť zdrojový kód pre softvérový systém.",
+                                          "Navrhnúť používateľské rozhranie softvérového systému."
+                                      ],
+                          "correct_answer":  [
+                                                 "Identifikovať, dokumentovať a riadiť potreby a obmedzenia zainteresovaných strán."
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image4.png"
+                                     ],
+                          "image":  "assets/software-engineering/image4.png"
+                      },
+                      {
+                          "question":  "Ktoré z nasledujúcich typov požiadaviek sa bežne zachytávajú v softvérovom inžinierstve?",
+                          "answers":  [
+                                          "nefunkčné požiadavky",
+                                          "dynamické požiadavky",
+                                          "obchodné požiadavky",
+                                          "funkčné požiadavky"
+                                      ],
+                          "correct_answer":  [
+                                                 "nefunkčné požiadavky",
+                                                 "obchodné požiadavky",
+                                                 "funkčné požiadavky"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image5.png"
+                                     ],
+                          "image":  "assets/software-engineering/image5.png"
+                      },
+                      {
+                          "question":  "Čo je príkladom funkčnej požiadavky?",
+                          "answers":  [
+                                          "Po 10 minútach nečinnosti aplikácie automaticky obnoví obsah bez straty rozpracovaných údajov.",
+                                          "Po odoslaní formulára systém vygeneruje PDF súbor s vyplnenými údajmi.",
+                                          "Systém umožní používateľovi zaregistrovať sa pomocou e-mailu a hesla.",
+                                          "Používateľ si bude môcť nastaviť dvojfaktorové overenie v nastaveniach účtu."
+                                      ],
+                          "correct_answer":  [
+                                                 "Po odoslaní formulára systém vygeneruje PDF súbor s vyplnenými údajmi.",
+                                                 "Systém umožní používateľovi zaregistrovať sa pomocou e-mailu a hesla.",
+                                                 "Používateľ si bude môcť nastaviť dvojfaktorové overenie v nastaveniach účtu."
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image6.png"
+                                     ],
+                          "image":  "assets/software-engineering/image6.png"
+                      },
+                      {
+                          "question":  "Čo je príkladom nefunkčnej požiadavky?",
+                          "answers":  [
+                                          "Ukladanie údajov musí prebiehať v súlade s požiadavkami na ochranu osobných údajov.",
+                                          "Systém musí reagovať v priemere do 0,8 sekundy pri štandardnej záťaži.",
+                                          "Softvér musí byť kompatibilný s najnovšími stabilnými verziami podporovaných operačných systémov.",
+                                          "Systém bude zobrazovať chybové hlásenie pri zadaní neplatnej e-mailovej adresy pri registrácii."
+                                      ],
+                          "correct_answer":  [
+                                                 "Ukladanie údajov musí prebiehať v súlade s požiadavkami na ochranu osobných údajov.",
+                                                 "Systém musí reagovať v priemere do 0,8 sekundy pri štandardnej záťaži.",
+                                                 "Softvér musí byť kompatibilný s najnovšími stabilnými verziami podporovaných operačných systémov."
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image7.png"
+                                     ],
+                          "image":  "assets/software-engineering/image7.png"
+                      },
+                      {
+                          "question":  "Slovníky predstavujú metódu na zvýšenie presnosti dokumentácie požiadaviek.",
+                          "answers":  [
+                                          "Pravda",
+                                          "Nepravda"
+                                      ],
+                          "correct_answer":  [
+                                                 "Pravda"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image8.png"
+                                     ],
+                          "image":  "assets/software-engineering/image8.png"
+                      },
+                      {
+                          "question":  "Za akým účelom sa priradzujú požiadavkám priority v softvérovom inžinierstve?",
+                          "answers":  [
+                                          "Pre lepšie pochopenie požiadaviek zainteresovaných strán.",
+                                          "Na overenie funkčnosti softvérového systému.",
+                                          "Na určenie poradia, v ktorom budú požiadavky implementované.",
+                                          "Pre návrh používateľského rozhrania softvérového systému."
+                                      ],
+                          "correct_answer":  [
+                                                 "Na určenie poradia, v ktorom budú požiadavky implementované."
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image9.png"
+                                     ],
+                          "image":  "assets/software-engineering/image9.png"
+                      },
+                      {
+                          "question":  "Koľko typov diagramov je zahrnutých v UML?",
+                          "answers":  [
+                                          "12",
+                                          "10",
+                                          "13",
+                                          "14"
+                                      ],
+                          "correct_answer":  [
+                                                 "14"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image10.png"
+                                     ],
+                          "image":  "assets/software-engineering/image10.png"
+                      }
+                  ]
+}

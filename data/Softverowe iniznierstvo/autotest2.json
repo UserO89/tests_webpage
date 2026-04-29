@@ -1,0 +1,170 @@
+﻿{
+    "autotest":  "softverove_inzinierstvo_2",
+    "id":  2,
+    "title":  "Softverove inzinierstvo - Autotest 2",
+    "questions":  [
+                      {
+                          "question":  "Ktorý prípad použitia v nasledujúcom diagrame nemôže existovať samostatne, ale je začlenený do správania iného prípadu použitia?",
+                          "answers":  [
+                                          "F",
+                                          "G",
+                                          "I",
+                                          "H",
+                                          "D"
+                                      ],
+                          "correct_answer":  [
+                                                 "H"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image11.png",
+                                         "assets/software-engineering/image12.png",
+                                         "assets/software-engineering/image13.png"
+                                     ]
+                      },
+                      {
+                          "question":  "V nasledujúcom diagrame, v ktorých dvoch prípadoch je znázornený vzťah generalizácie?",
+                          "answers":  [
+                                          "C a F",
+                                          "F a H",
+                                          "D a C",
+                                          "D a B",
+                                          "C a E"
+                                      ],
+                          "correct_answer":  [
+                                                 "D a C"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image14.png",
+                                         "assets/software-engineering/image15.png"
+                                     ]
+                      },
+                      {
+                          "question":  "Vzťah \u003c\u003cextend\u003e\u003e znázorňuje:",
+                          "answers":  [
+                                          "že prípady použitia voliteľne poskytujú v určitých bodoch dodatočnú funkčnosť ďalšiemu prípadu použitia",
+                                          "správanie jedného prípadu použitia, ktorý nie je samostatný, ale je začlenený ako súčasť nejakého väčšieho prípadu použitia",
+                                          "jeden prípad použitia zdedí správanie iného prípadu použitia",
+                                          "jeden prípad použitia zahŕňa správanie externého aktéra v jeho správaní"
+                                      ],
+                          "correct_answer":  [
+                                                 "že prípady použitia voliteľne poskytujú v určitých bodoch dodatočnú funkčnosť ďalšiemu prípadu použitia"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image16.png"
+                                     ],
+                          "image":  "assets/software-engineering/image16.png"
+                      },
+                      {
+                          "question":  "Vzťah \u003c\u003cinclude\u003e\u003e znázorňuje:",
+                          "answers":  [
+                                          "správanie jedného prípadu použitia, ktorý nie je samostatný, ale je začlenený ako súčasť nejakého väčšieho prípadu použitia",
+                                          "že prípady použitia voliteľne poskytujú v určitých bodoch dodatočnú funkčnosť ďalšiemu prípadu použitia",
+                                          "jeden prípad použitia zdedí správanie iného prípadu použitia",
+                                          "jeden prípad použitia zahŕňa správanie externého aktéra v jeho správaní"
+                                      ],
+                          "correct_answer":  [
+                                                 "správanie jedného prípadu použitia, ktorý nie je samostatný, ale je začlenený ako súčasť nejakého väčšieho prípadu použitia"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image17.png"
+                                     ],
+                          "image":  "assets/software-engineering/image17.png"
+                      },
+                      {
+                          "question":  "V diagrame prípadu použitia systému môže byť aktér umiestnený vnútri systémovej hranice.",
+                          "answers":  [
+                                          "Pravda",
+                                          "Nepravda"
+                                      ],
+                          "correct_answer":  [
+                                                 "Nepravda"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image18.png"
+                                     ],
+                          "image":  "assets/software-engineering/image18.png"
+                      },
+                      {
+                          "question":  "Pri vytváraní diagramu prípadov použitia musí mať každý prípad použitia priamy vzťah najmenej s jedným aktérom.",
+                          "answers":  [
+                                          "Pravda",
+                                          "Nepravda"
+                                      ],
+                          "correct_answer":  [
+                                                 "Nepravda"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image19.png"
+                                     ],
+                          "image":  "assets/software-engineering/image19.png"
+                      },
+                      {
+                          "question":  "Prípady použitia sú prostriedkom na zachytenie požiadaviek systému a špecifikujú, čo má systém byť schopný vykonať.",
+                          "answers":  [
+                                          "Pravda",
+                                          "Nepravda"
+                                      ],
+                          "correct_answer":  [
+                                                 "Pravda"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image20.png"
+                                     ],
+                          "image":  "assets/software-engineering/image20.png"
+                      },
+                      {
+                          "question":  "Ktorý aktér by mohol v nasledujúcom diagrame vyvolať prípad použitia F?",
+                          "answers":  [
+                                          "C",
+                                          "K",
+                                          "B",
+                                          "L",
+                                          "A"
+                                      ],
+                          "correct_answer":  [
+                                                 "C",
+                                                 "K",
+                                                 "B"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image21.png"
+                                     ],
+                          "image":  "assets/software-engineering/image21.png"
+                      },
+                      {
+                          "question":  "Ktorá definícia uvedená nižšie najlepšie popisuje prípad použitia?",
+                          "answers":  [
+                                          "prípad použitia je metóda, ktorú obchodný analytik používa na objasnenie toho. Ako by sa mal aktér správať",
+                                          "prípad použitia predstavuje správanie aktéra, ktoré vyplýva z adekvátneho výkonu systému",
+                                          "prípad použitia predstavuje súbor spôsobov správania sa subjektu (systému), ktoré poskytujú pozorovateľné výsledky jednému alebo viacerým aktérom",
+                                          "prípad použitia predstavuje súbor krokov vykonaných aktérom pri pokuse o odhaľovanie správania sa aplikácie"
+                                      ],
+                          "correct_answer":  [
+                                                 "prípad použitia predstavuje súbor spôsobov správania sa subjektu (systému), ktoré poskytujú pozorovateľné výsledky jednému alebo viacerým aktérom"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image22.png"
+                                     ],
+                          "image":  "assets/software-engineering/image22.png"
+                      },
+                      {
+                          "question":  "Medzi základné prvky diagramu prípadov použitia patria:",
+                          "answers":  [
+                                          "hranica systému",
+                                          "prípady použitia",
+                                          "scenáre",
+                                          "aktivity",
+                                          "vzťahy"
+                                      ],
+                          "correct_answer":  [
+                                                 "hranica systému",
+                                                 "prípady použitia",
+                                                 "vzťahy"
+                                             ],
+                          "images":  [
+                                         "assets/software-engineering/image23.png"
+                                     ],
+                          "image":  "assets/software-engineering/image23.png"
+                      }
+                  ]
+}

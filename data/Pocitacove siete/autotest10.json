@@ -1,0 +1,2409 @@
+{
+  "autotest": "all_questions_with_images",
+  "id": 9,
+  "questions": [
+    {
+      "question": "Ktorý z HTTP metód použije proxy server na zisteníe aktuálnosti stránky uloženej v cache?",
+      "answers": [
+        "GET",
+        "DIFF",
+        "COMPARE",
+        "PUT",
+        "HEAD"
+      ],
+      "correct_answer": [
+        "HEAD"
+      ]
+    },
+    {
+      "question": "Ktorý z nasledujúcich príznakov určených pre riadenie fragmentácie IP datagramu zakáže fragmentáciu?",
+      "answers": [
+        "101",
+        "010",
+        "001",
+        "111",
+        "100"
+      ],
+      "correct_answer": [
+        "010"
+      ]
+    },
+    {
+      "question": "Na obrázku je znázornený spôsob prenosu údajov. Ako sa nazýva?",
+      "answers": [
+        "paketový",
+        "simplexný",
+        "poloduplexný",
+        "duplexný",
+        "asynchrónny"
+      ],
+      "correct_answer": [
+        "duplexný"
+      ],
+      "image": "assets/docx-media/image8.png"
+    },
+    {
+      "question": "Vyberte pre každý podpis správnu formu komunikácie.",
+      "answers": [
+        "zvukovo-založená služba, ktorá umožňuje používateľom doručovať ich zvukové záznamy širokej verejnosti: podcast",
+        "komunikácia medzi dvoma alebo viacerými ľuďmi prebiehajúca v reálnom čase: instant messaging",
+        "webové stránky, ktoré môžu ľudia v skupine spoločne prezerať a editovať: wiki",
+        "interaktívne stránky, prostredníctvom ktorých ľudia tvoria a zdieľajú používateľmi vytvorený obsah so svojimi priateľmi a rodinou: social media"
+      ],
+      "correct_answer": [
+        "zvukovo-založená služba, ktorá umožňuje používateľom doručovať ich zvukové záznamy širokej verejnosti: podcast",
+        "komunikácia medzi dvoma alebo viacerými ľuďmi prebiehajúca v reálnom čase: instant messaging",
+        "webové stránky, ktoré môžu ľudia v skupine spoločne prezerať a editovať: wiki",
+        "interaktívne stránky, prostredníctvom ktorých ľudia tvoria a zdieľajú používateľmi vytvorený obsah so svojimi priateľmi a rodinou: social media"
+      ]
+    },
+    {
+      "question": "Aký dopad na kolíziu domén bude mať pridanie 8-portového prepínača do siete? (2 možnosti)",
+      "answers": [
+        "zvýšenie počtu broadcast domén",
+        "nemá žiadny dopad na broadcast domény",
+        "nemá žiadny dopad na kolíznu doménu",
+        "zníženie počtu kolíznych domén",
+        "zvýšenie počtu kolíznych domén"
+      ],
+      "correct_answer": [
+        "nemá žiadny dopad na broadcast domény",
+        "zvýšenie počtu kolíznych domén"
+      ]
+    },
+    {
+      "question": "Ktorý protokol preberá malú ponuku jednotností, centralizované ukladanie zálohovaní správ, a je vhodný pre malé a stredné podniky?",
+      "answers": [
+        "POP",
+        "IMAP",
+        "SMTP",
+        "HTTPS"
+      ],
+      "correct_answer": [
+        "IMAP"
+      ]
+    },
+    {
+      "question": "Na základe akého fyzikálneho princípu pracujú optické vlákna?",
+      "answers": [
+        "totálna disperzia svetelného lúča",
+        "totálna reflexia svetelného lúča",
+        "parciálna refrakcia svetelného lúča",
+        "parciálna reflexia svetelného lúča"
+      ],
+      "correct_answer": [
+        "totálna reflexia svetelného lúča"
+      ]
+    },
+    {
+      "question": "Sieťový administrátor meria priepustnosť siete kritické situácie jednotnej aplikácie. Pri meraní zistí, že priepustnosť siete (throughput) je výrazne nižšia ako šírka pásma (bandwidth). Ktoré tri faktory môžu ovplyvniť priepustnosť? (Vyberte tri)",
+      "answers": [
+        "spoľahlivosť chrbticovej (backbone) gigabitovej Ethernetovej siete",
+        "zložitosť použitej metódy zapúzdrenia aplikovaný na dáta",
+        "množstvo prevádzky, ktorá aktuálne prechádza cez sieť",
+        "typ prevádzky, ktorá aktuálne prechádza cez sieť",
+        "šírka pásma (bandwidth) WAN rozhrania do internetu",
+        "oneskorenie tvorené zariadeniami, cez ktoré prevádzka prechádza"
+      ],
+      "correct_answer": [
+        "zložitosť použitej metódy zapúzdrenia aplikovaný na dáta",
+        "množstvo prevádzky, ktorá aktuálne prechádza cez sieť",
+        "oneskorenie tvorené zariadeniami, cez ktoré prevádzka prechádza"
+      ]
+    },
+    {
+      "question": "Medzi FTP klientom (92.65.78.18:2561) a FTP serverom (26.147.65.123:21) je nadviazané TCP spojenie a vytvorený príkazový kanál. Klient je v aktívnom režime FTP. Po zadaní príkazu dir na strane klienta sa na server pošle informácia o vytvorení dátového kanála. Ako vyzerá systémový FTP príkaz, ktorý informuje o tejto skutočnosti FTP server? OZNAČTE JEDNU ODPOVEĎ:",
+      "answers": [
+        "LIST",
+        "DIR",
+        "PORT 92,65,78,18,10,1",
+        "PORT 26,147,65,123,0,21",
+        "PORT 92,65,78,18,2561,0"
+      ],
+      "correct_answer": [
+        "PORT 92,65,78,18,10,1"
+      ]
+    },
+    {
+      "question": "Ktorá z nasledujúcich vrstiev OSI modelu ponúka prenos dát od zdroja k cieľu jednou alebo viacerými sieťami?",
+      "answers": [
+        "prezentačná",
+        "transportná",
+        "spojová / linková",
+        "aplikačná",
+        "sieťová"
+      ],
+      "correct_answer": [
+        "sieťová"
+      ]
+    },
+    {
+      "question": "Ktoré tri adresy sú privátne? (Vyberte tri.)",
+      "answers": [
+        "224.6.6.6",
+        "192.168.5.5",
+        "250.167.10.10",
+        "172.16.4.4",
+        "10.1.1.1"
+      ],
+      "correct_answer": [
+        "192.168.5.5",
+        "172.16.4.4",
+        "10.1.1.1"
+      ]
+    },
+    {
+      "question": "Ktorá z nasledujúcich vrstiev OSI modelu ponúka spoľahlivé, spojovo orientované dátové komunikačné služby?  OZNAČTE JEDNU ODPOVEĎ:",
+      "answers": [
+        "aplikačná",
+        "sieťová",
+        "spojová / linková",
+        "prezentačná",
+        "transportná"
+      ],
+      "correct_answer": [
+        "transportná"
+      ]
+    },
+    {
+      "question": "Ktorý z nasledovných algoritmov zaradujeme k algoritmom asymetrickej kryptografie?",
+      "answers": [
+        "MD5",
+        "AES",
+        "DES",
+        "SHA-1",
+        "RSA"
+      ],
+      "correct_answer": [
+        "RSA"
+      ]
+    },
+    {
+      "question": "Ktorá maska je v skrátenom formáte zapísaná ako /22?",
+      "answers": [
+        "255.255.255.0",
+        "255.255.224.0",
+        "255.255.252.0",
+        "255.255.240.0",
+        "255.255.255.192"
+      ],
+      "correct_answer": [
+        "255.255.252.0"
+      ]
+    },
+    {
+      "question": "Na akých typoch name servera sú uložené údaje zóny? (2 možnosti)",
+      "answers": [
+        "primárny",
+        "sekundárny",
+        "caching only (forwarder)"
+      ],
+      "correct_answer": [
+        "primárny",
+        "sekundárny"
+      ]
+    },
+    {
+      "question": "Ktoré z nasledovných algoritmov zaradujeme k algoritmom symetrickej kryptografie? (2 možnosti)",
+      "answers": [
+        "DES",
+        "AES",
+        "MD5",
+        "SHA-1",
+        "RSA"
+      ],
+      "correct_answer": [
+        "DES",
+        "AES"
+      ]
+    },
+    {
+      "question": "Aké sú vlastnosti TCP protokolu (3 možnosti)",
+      "answers": [
+        "protokol sieťovej vrstvy",
+        "má fixnú dĺžku",
+        "má variabilnú dĺžku",
+        "spojovo orientovaný",
+        "pracuje v režime bez spojenia",
+        "protokol transportnej vrstvy"
+      ],
+      "correct_answer": [
+        "má variabilnú dĺžku",
+        "spojovo orientovaný",
+        "protokol transportnej vrstvy"
+      ]
+    },
+    {
+      "question": "Firma si objednala u svojho poskytovateľa internetu služby webového servera, prenosu súborov a e-mail. Ktoré protokoly reprezentujú tieto tri kľúčové aplikácie? (Vyberte tri)",
+      "answers": [
+        "HTTP",
+        "FTP",
+        "SNMP",
+        "DNS",
+        "SMTP",
+        "DHCP"
+      ],
+      "correct_answer": [
+        "HTTP",
+        "FTP",
+        "SMTP"
+      ]
+    },
+    {
+      "question": "Vyberte správny pojem pre nasledujúcu charakteristiku: Používatelia domácej siete využívajú existujúce elektrické vedenie pre pripojenie konkrétneho zariadenia do počítačovej siete. Využiť môžu ktorúkoľvek elektrickú zásuvku, čo šetrí náklady na inštaláciu dátovej kabeláže.",
+      "answers": [
+        "Cloud computing",
+        "Bring Your Own Device (BYOD)",
+        "Powerline networking",
+        "Internet of Everything"
+      ],
+      "correct_answer": [
+        "Powerline networking"
+      ]
+    },
+    {
+      "question": "Klient s bezdrôtovým pripojením potrebuje požiadať o IP adresu. Ktorý protokol zabezpečí tento proces?",
+      "answers": [
+        "HTTP",
+        "ICMP",
+        "FTP",
+        "DHCP",
+        "SNMP"
+      ],
+      "correct_answer": [
+        "DHCP"
+      ]
+    },
+    {
+      "question": "Ako sa nazýva hlavička reprezentujúca adresu primárneho príjemcu správy?",
+      "answers": [
+        "FROM",
+        "Reply-To",
+        "Cc",
+        "TO",
+        "FOR"
+      ],
+      "correct_answer": [
+        "TO"
+      ]
+    },
+    {
+      "question": "Ktorá z HTTP metód sa použije na prenesenie obrázku zo servera ku klientovi?",
+      "answers": [
+        "RETRIEVE",
+        "HEAD",
+        "CONNECT",
+        "PUT",
+        "GET"
+      ],
+      "correct_answer": [
+        "GET"
+      ]
+    },
+    {
+      "question": "Do ktorého typu siete sa musí domáci používateľ pripojiť, aby mohol nakupovať online?",
+      "answers": [
+        "Internet",
+        "lokálna sieť",
+        "intranet",
+        "extranet"
+      ],
+      "correct_answer": [
+        "Internet"
+      ]
+    },
+    {
+      "question": "Na obrázku je znázornená logická topológia. Ako sa nazýva?",
+      "answers": [
+        "multicast",
+        "token passing",
+        "unicast",
+        "anycast",
+        "broadcast"
+      ],
+      "correct_answer": [
+        "broadcast"
+      ],
+      "image": "assets/docx-media/image15.png"
+    },
+    {
+      "question": "Do ktorej triedy IP adries patrí IP adresa 241.0.0.1?",
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "correct_answer": [
+        "E"
+      ]
+    },
+    {
+      "question": "Ktorá z nasledujúcich TLD nie je country-code?",
+      "answers": [
+        ".tv",
+        ".eu",
+        ".cx",
+        ".org",
+        ".sk"
+      ],
+      "correct_answer": [
+        ".org"
+      ]
+    },
+    {
+      "question": "Čo predstavuje IP adresa 172.17.4.250/24?",
+      "answers": [
+        "adresu siete (network address)",
+        "broadcastovú adresu (broadcast address)",
+        "multicastovú adresu (multicast address)",
+        "adresu uzla (host address)"
+      ],
+      "correct_answer": [
+        "adresu uzla (host address)"
+      ]
+    },
+    {
+      "question": "Ktorá z nasledujúcich fyzických adries slúži pre L2 multicast?",
+      "answers": [
+        "01:00:5E:AB:C4:3A",
+        "FF-FF-FF-AB:C4:3A",
+        "01:30:50:FF:FF:FF",
+        "FF-FF-FF-FF:FF:FF",
+        "00:00:00:00:00:00"
+      ],
+      "correct_answer": [
+        "01:00:5E:AB:C4:3A"
+      ]
+    },
+    {
+      "question": "Ktoré z nasledujúcich jednotiek sa v dátových sieťach používajú na meranie šírky pásma? (tri možnosti)",
+      "answers": [
+        "MHz/s",
+        "Gb/s",
+        "Kb/s",
+        "Mb/s",
+        "GHz/s"
+      ],
+      "correct_answer": [
+        "Gb/s",
+        "Kb/s",
+        "Mb/s"
+      ]
+    },
+    {
+      "question": "Ktoré tri možnosti pripojenia poskytujú počítačom v domácej kancelárii vždy dostupné a vysokorýchlostné pripojenie do internetu (Vyberte tri.)",
+      "answers": [
+        "Pripojenie cez rozvody káblovej televízie (CATV)",
+        "Satelitné pripojenie (satellite)",
+        "Mobilné pripojenie (bunkové/cellular, cez mobilného operátora)",
+        "Digitálna účastnícka prípojka (DSL) cez telefónnu linku",
+        "Pripojenie cez bežnú telefónnu linku (dial-up)"
+      ],
+      "correct_answer": [
+        "Pripojenie cez rozvody káblovej televízie (CATV)",
+        "Satelitné pripojenie (satellite)",
+        "Digitálna účastnícka prípojka (DSL) cez telefónnu linku"
+      ]
+    },
+    {
+      "question": "Dáta sú prenášané cez sieťové médium vo forme jednotiek a núl. Ako vie prijímajúce zariadenie rozlíšiť začiatok a koniec rámca?",
+      "answers": [
+        "Vysielajúce zariadenie odošle najprv špeciálny signál, v ktorom upozorní na prichádzajúce dáta.",
+        "Prijímajúce zariadenie identifikuje začiatok rámca podľa fyzickej adresy.",
+        "Vysielajúce zariadenie odošle tzv. out-of-band signál, aby príjemcu upozornil na začiatok rámca.",
+        "Vysielajúce zariadenie vloží do rámca špeciálne začiatočné a koncové bity."
+      ],
+      "correct_answer": [
+        "Vysielajúce zariadenie vloží do rámca špeciálne začiatočné a koncové bity."
+      ]
+    },
+    {
+      "question": "Ktorú z nasledovných informácií považuje mailový klient za odosielateľa správy?",
+      "answers": [
+        "REPLY-TO:",
+        "MAIL FROM:",
+        "RCPT TO:",
+        "TO:",
+        "FROM:"
+      ],
+      "correct_answer": [
+        "FROM:"
+      ]
+    },
+    {
+      "question": "Zariadenia spojovej vrstvy sú: (2 možnosti)",
+      "answers": [
+        "most",
+        "koncentrátor",
+        "prepínač",
+        "opakovač",
+        "smerovač"
+      ],
+      "correct_answer": [
+        "most",
+        "prepínač"
+      ]
+    },
+    {
+      "question": "Medzi FTP klientom (137.68.271.92:2049) a FTP serverom (66.42.58.223:21) je nadviazané TCP spojenie a vytvorený príkazový kanál. Klient a server spolu komunikujú v aktívnom režime FTP.",
+      "answers": [
+        "PORT 137.68.271.92,8,1",
+        "DIR",
+        "LIST",
+        "PORT 66.42.58.223,0,21",
+        "PORT 137.68.271.92,2049"
+      ],
+      "correct_answer": [
+        "PORT 137.68.271.92,8,1"
+      ]
+    },
+    {
+      "question": "Ktorá z nasledujúcich bezdrôtových technológií sa používa na prenos dát na krátke vzdialenosti, pracujúca v nelicencovanom rádiovom pásme 2,4 GHz, má nízku spotrebu a je založená na lacných komunikačných mikročipoch?",
+      "answers": [
+        "Wi-Fi",
+        "GSM",
+        "Bluetooth",
+        "WiMAX",
+        "IrDA"
+      ],
+      "correct_answer": [
+        "Bluetooth"
+      ]
+    },
+    {
+      "question": "Ktoré sú tri rozsahy privátnych IPv4 adries?",
+      "answers": [
+        "192.168.0.0/16",
+        "127.0.0.0/8",
+        "172.16.0.0/12",
+        "64.100.0.0/14",
+        "169.254.0.0/16"
+      ],
+      "correct_answer": [
+        "192.168.0.0/16",
+        "172.16.0.0/12",
+        "127.0.0.0/8"
+      ]
+    },
+    {
+      "question": "Ktorá IPv4 adresa v bodkovom desiatkovom zápise (dotted decimal) zodpovedá adrese 11010111.00000000.01110001.11010011 zapísanej v binárnom tvare?",
+      "answers": [
+        "209.165.201.223",
+        "198.51.100.201",
+        "192.0.2.199",
+        "203.0.113.211",
+        "215.0.113.211"
+      ],
+      "correct_answer": [
+        "215.0.113.211"
+      ]
+    },
+    {
+      "question": "Aká je minimálna veľkosť záhlavia TCP segmentu?",
+      "answers": [
+        "30 B",
+        "40 B",
+        "50 B",
+        "10 B",
+        "20 B"
+      ],
+      "correct_answer": [
+        "20 B"
+      ]
+    },
+    {
+      "question": "Priraďte k protokolovým dátovým jednotkám OSI modelu.",
+      "answers": [
+        "bity: fyzická vrstva",
+        "segmenty: transportná vrstva",
+        "rámce: spojová (linková) vrstva",
+        "pakety: sieťová vrstva"
+      ],
+      "correct_answer": [
+        "bity: fyzická vrstva",
+        "segmenty: transportná vrstva",
+        "rámce: spojová (linková) vrstva",
+        "pakety: sieťová vrstva"
+      ]
+    },
+    {
+      "question": "Ako sa nazýva zoznam výnimiek (IP adries), na ktoré sa nebude aplikovať blacklist ani greylist?",
+      "answers": [
+        "DomainKeys Identified Mail (DKIM)",
+        "Sender Policy Framework (SPF)",
+        "Greylist",
+        "Whitelist",
+        "Realtime Blacklist (RBL)"
+      ],
+      "correct_answer": [
+        "Whitelist"
+      ]
+    },
+    {
+      "question": "Ktorú oblasť siete by mali IT zamestnanci vysokej školy s najväčšou pravdepodobnosťou prerobiť, ak si do školy mnohí študenti prinesú vlastné tablety a smartfóny, aby mali prístupové do školských zdrojov?",
+      "answers": [
+        "intranet",
+        "bezdrôtová WAN",
+        "drôtová LAN",
+        "bezdrôtová LAN",
+        "extranet"
+      ],
+      "correct_answer": [
+        "bezdrôtová LAN"
+      ]
+    },
+    {
+      "question": "Ako sa nazýva skupina navzájom prepojených komunikačných zariadení určených na prenos a spracovanie informácií? (dve možnosti)",
+      "answers": [
+        "Dátová sieť",
+        "Počítačová sieť",
+        "Podobná sieť",
+        "Súkromná sieť",
+        "Komunikačná sieť"
+      ],
+      "correct_answer": [
+        "Dátová sieť",
+        "Počítačová sieť"
+      ]
+    },
+    {
+      "question": "Ktorú z HTTP metód použije proxy server na zistenie aktuálnosti stránky uloženej v cache?",
+      "answers": [
+        "HEAD",
+        "GET",
+        "COMPARE",
+        "PUT"
+      ],
+      "correct_answer": [
+        "HEAD"
+      ]
+    },
+    {
+      "question": "Koľko platných adries použiteľných pre koncové stanice je dostupných v IPv4 podsieti s maskou /26?",
+      "answers": [
+        "64",
+        "192",
+        "62",
+        "192",
+        "254"
+      ],
+      "correct_answer": [
+        "62"
+      ]
+    },
+    {
+      "question": "Nižšie je zobrazená hlavička e-mailovej správy. Z akého počítača bola táto správa odoslaná?",
+      "answers": [
+        "mail Header:",
+        "elivered-To: pr@ukf.sk",
+        "y localhost (localhost.localdomain [127.0.0.1]) (amavisd-new, port 10024)",
+        "ontent-Type: multipart/alternative; boundary=\"x_2_11c6d8d9d2d8d12b6f2b7f87f\"",
+        "posta.ukf.sk",
+        "moodle.cz",
+        "spsfm.cz",
+        "inmail.ukf.sk",
+        "titan.pedf.cuni.cz"
+      ],
+      "correct_answer": [
+        "moodle.cz"
+      ]
+    },
+    {
+      "question": "Proces vytvárania TCP segmentov sa nazýva:",
+      "answers": [
+        "segmentácia",
+        "desegmentácia",
+        "enkapsulácia",
+        "fragmentácia",
+        "defragmentácia"
+      ],
+      "correct_answer": [
+        "segmentácia"
+      ]
+    },
+    {
+      "question": "Ktorú z nasledovných informácií považuje mailový server za príjemcu správy?",
+      "answers": [
+        "REPLY-TO:",
+        "FROM:",
+        "TO:",
+        "RCPT TO:",
+        "MAIL FROM:"
+      ],
+      "correct_answer": [
+        "RCPT TO:"
+      ]
+    },
+    {
+      "question": "Ktoré tri vrstvy OSI modelu môžeme prirovnať k aplikačnej vrstve TCP/IP? (Vyberte tri)",
+      "answers": [
+        "transportná",
+        "prezentačná",
+        "fyzická",
+        "aplikačná",
+        "relačná"
+      ],
+      "correct_answer": [
+        "prezentačná",
+        "aplikačná",
+        "relačná"
+      ]
+    },
+    {
+      "question": "Napíšte decimálny zápis subnet masky IP adresy 182.15.50.100/30. Píšte v podobe x.x.x.x",
+      "answers": [
+        "255.255.255.252"
+      ],
+      "correct_answer": [
+        "255.255.255.252"
+      ]
+    },
+    {
+      "question": "Ktoré z nasledovných algoritmov zaraďujeme k algoritmom symetrickej kryptografie? (2 možnosti) OZNAČTE JEDNU ALEBO VIAC ODPOVEDÍ:",
+      "answers": [
+        "DES",
+        "RSA",
+        "MD5",
+        "AES",
+        "SHA-1"
+      ],
+      "correct_answer": [
+        "DES",
+        "AES"
+      ]
+    },
+    {
+      "question": "Sieťový technik sa pripravuje na inštaláciu štruktúrovanej kabeláže pre firemnú sieť. Ktoré kritériá nie sú vôbec podstatné pri výbere vhodného sieťového média medzi zariadeniami?",
+      "answers": [
+        "operačný systém medzivrstvových zariadení nainštalovaných v sieti",
+        "prostredie, v ktorom má byť zvolené médium nainštalované",
+        "typy údajov, ktoré je potrebné pri prenose sieťou uprednostniť",
+        "cena koncových zariadení, ktoré sú použité v sieti",
+        "vzdialenosť, na akú je schopné zvolené médium preniesť signal"
+      ],
+      "correct_answer": [
+        "operačný systém medzivrstvových zariadení nainštalovaných v sieti",
+        "typy údajov, ktoré je potrebné pri prenose sieťou uprednostniť"
+      ]
+    },
+    {
+      "question": "Aký je význam sieťovej masky v kombinácii s IP adresou sieťového rozhrania?",
+      "answers": [
+        "maskovať IP adresu pre cudzie osoby",
+        "určiť podsieť, do ktorej patrí daný používateľ",
+        "jednoznačne identifikovať používateľa",
+        "identifikovať, či je adresa verejná alebo privátna"
+      ],
+      "correct_answer": [
+        "určiť podsieť, do ktorej patrí daný používateľ"
+      ]
+    },
+    {
+      "question": "Sieťový administrátor implementuje bezpečnostnú politiku, ktorá vyžaduje silné a zložité heslá. Akú cieľovú funkciu ochrany dát táto politika podporuje?",
+      "answers": [
+        "kvalitu dát (data quality)",
+        "dôvernosť dát (data confidentiality)",
+        "dostupnosť dát (data availability)",
+        "integritu dát (data integrity)",
+        "redundanciu dát (data redundancy)"
+      ],
+      "correct_answer": [
+        "dôvernosť dát (data confidentiality)"
+      ]
+    },
+    {
+      "question": "Ktorý výraz pravdivo popisuje sieťovú technológiu „powerline“, t.j. po elektrických napäťových rozvodoch?",
+      "answers": [
+        "Bezdrôtové prístupové body používajú „powerline“ adaptéry pre distribúciu dát v domácej sieti.",
+        "Domáca sieť je nainštalovaná bez použitia akejkoľvek fyzickej kabeláže.",
+        "Sieťové zariadenia pre potreby sieťovej komunikácie sa prepájajú cez powerline adaptér, ktorý je jednoducho pripojený do elektrickej zásuvky exist. domácej elektrickej siete.",
+        "Pre rozšírenie existujúcej domácej siete je použitá nová inteligentná elektrická kabeláž."
+      ],
+      "correct_answer": [
+        "Sieťové zariadenia pre potreby sieťovej komunikácie sa prepájajú cez powerline adaptér, ktorý je jednoducho pripojený do elektrickej zásuvky exist. domácej elektrickej siete."
+      ]
+    },
+    {
+      "question": "V akej situácii rozpošle switch rámce na všetky porty okrem portu odkiaľ prišiel (2 možnosti)?",
+      "answers": [
+        "Ak je cieľová MAC adresa nenachádza v tabuľke MAC adries.",
+        "Ak je zdrojová a cieľová adresa rovnaká.",
+        "Ak je cieľová MAC adresa nastavená na 00:00:00:00:00:00",
+        "Ak je cieľová MAC adresa nastavená na FF:FF:FF:FF:FF:FF",
+        "Ak nie je vyplnené pole cieľovej MAC adresy."
+      ],
+      "correct_answer": [
+        "Ak je cieľová MAC adresa nenachádza v tabuľke MAC adries.",
+        "Ak je cieľová MAC adresa nastavená na FF:FF:FF:FF:FF:FF"
+      ]
+    },
+    {
+      "question": "Ako sa nazýva kľúč používaný v symetrickej kryptografii? (2 možnosti)",
+      "answers": [
+        "symetrický",
+        "verejný",
+        "zdieľaný",
+        "súkromný",
+        "privátny"
+      ],
+      "correct_answer": [
+        "symetrický",
+        "zdieľaný"
+      ]
+    },
+    {
+      "question": "Ktorá z nasledovných informácií považuje mailový server za odosielateľa správy?",
+      "answers": [
+        "REPLY-TO:",
+        "FROM:",
+        "MAIL FROM:",
+        "TO:",
+        "RCPT TO:"
+      ],
+      "correct_answer": [
+        "MAIL FROM:"
+      ]
+    },
+    {
+      "question": "Ktorá vrstva TCP/IP modelu sa používa na formovanie, kompresiu a šifrovanie dát?",
+      "answers": [
+        "aplikačná",
+        "sieťová",
+        "vrstva prístupu k médiu",
+        "prezentačná",
+        "relačná"
+      ],
+      "correct_answer": [
+        "aplikačná"
+      ]
+    },
+    {
+      "question": "Čo z doménového mena \"www.amazon.co.uk\" predstavuje TLD?",
+      "answers": [
+        "uk"
+      ],
+      "correct_answer": [
+        "uk"
+      ]
+    },
+    {
+      "question": "Čo z doménového mena \"www.zahornadolina.edu.sk\" predstavuje TLD (Top Level Domain)?",
+      "answers": [
+        "sk"
+      ],
+      "correct_answer": [
+        "sk"
+      ]
+    },
+    {
+      "question": "Medzi FTP klientom (137.68.271.92:2049) a FTP serverom (66.42.58.223:21) je nadviazané TCP spojenie a vytvorený príkazový kanál. Používateľ zadá príkaz PASV. Aká bude odpoveď FTP servera, ak bude ukazovať vytvorenie dátového kanála?",
+      "answers": [
+        "Entering Passive Mode (137.68.271.98,8,1)",
+        "Entering Passive Mode (137.68.271.98, 2049)",
+        "Entering Passive Mode (66.42.58.223, 8, 2)",
+        "Entering Passive Mode (66.42.58.223, 2049)",
+        "Entering Passive Mode (66.42.58.223, 2050)"
+      ],
+      "correct_answer": [
+        "Entering Passive Mode (66.42.58.223, 8, 2)"
+      ]
+    },
+    {
+      "question": "Ktoré sú tri rozsahy privátnych IP adries?",
+      "answers": [
+        "10.0.0.0/8",
+        "64.100.0.0/14",
+        "127.0.0.0/8",
+        "192.31.7.0/24",
+        "192.168.0.0/16",
+        "172.16.0.0/12"
+      ],
+      "correct_answer": [
+        "10.0.0.0/8",
+        "192.168.0.0/16",
+        "172.16.0.0/12"
+      ]
+    },
+    {
+      "question": "Máme IP adresu 195.160.5.13/30. Koľko bitov je v nej použitých na identifikáciu siete?",
+      "answers": [
+        "30"
+      ],
+      "correct_answer": [
+        "30"
+      ]
+    },
+    {
+      "question": "Ktorý z nasledovných algoritmov zaraďujeme k algoritmom asymetrickej kryptografie?",
+      "answers": [
+        "MD5",
+        "DES",
+        "AES",
+        "SHA-1",
+        "RSA"
+      ],
+      "correct_answer": [
+        "RSA"
+      ]
+    },
+    {
+      "question": "Spoločnosť zvažuje, či má použiť model siete: klient/server alebo peer-to-peer. Aké sú tri charakteristiky siete typu klient server? (Vyberte tri.)",
+      "answers": [
+        "Je bez centralizovanej administrácie",
+        "Je škálovateľná",
+        "Zariadenie v sieti má lepší výkon, keď pracuje zároveň ako klient aj ako server",
+        "Jednoduchšie sa vytvára",
+        "Je bezpečnejšia",
+        "Má väčšie náklady na implementáciu"
+      ],
+      "correct_answer": [
+        "Je škálovateľná",
+        "Je bezpečnejšia",
+        "Má väčšie náklady na implementáciu"
+      ]
+    },
+    {
+      "question": "Ktorá z nasledujúcich metód ochrany je najúčinnejšia pri bezdrôtových sieťach?",
+      "answers": [
+        "WPA",
+        "filtrácia MAC adries",
+        "WEP2",
+        "WEP",
+        "WPA2"
+      ],
+      "correct_answer": [
+        "WPA2"
+      ]
+    },
+    {
+      "question": "Ktoré funkcie patria medzi základné funkcie koncových zariadení v sieti?",
+      "answers": [
+        "sú rozhraním medzi používateľom a komunikačnou sieťou.",
+        "filtrujú tok dát, aby zvýšili bezpečnosť.",
+        "vytvárajú dáta, ktoré potom prechádzajú sieťou.",
+        "poskytujú vyhradený kanál, cez ktorý sa prenáša sieťová správa.",
+        "smerujú dáta cez náhradné cesty v prípade poruchy linky."
+      ],
+      "correct_answer": [
+        "sú rozhraním medzi používateľom a komunikačnou sieťou.",
+        "vytvárajú dáta, ktoré potom prechádzajú sieťou."
+      ]
+    },
+    {
+      "question": "Tím sieťových odborníkov porovnáva fyzické WAN topológie pre pripojenie pobočiek ku centrále. Ktorá topológia ponúka vysokú dostupnosť a pripojenie len niektorých pobočiek?",
+      "answers": [
+        "mesh",
+        "hub and spoke",
+        "partial mesh",
+        "point-to-point"
+      ],
+      "correct_answer": [
+        "partial mesh"
+      ]
+    },
+    {
+      "question": "Z ktorých častí pozostáva IPv4 adresa? (Vyberte dve.)",
+      "answers": [
+        "broadcastová časť (broadcast portion)",
+        "časť podsiete (subnet portion)",
+        "časť označujúca hosta (host portion)",
+        "sieťová časť (network portion)",
+        "logická časť (logical portion)"
+      ],
+      "correct_answer": [
+        "časť označujúca hosta (host portion)",
+        "sieťová časť (network portion)"
+      ]
+    },
+    {
+      "question": "Ktorý pojem popisuje stav siete, pri ktorom požiadavky na sieťové zdroje prevyšujú dostupnú kapacitu?",
+      "answers": [
+        "zaťaženie",
+        "nespoľahlivosť",
+        "optimalizácia",
+        "konvergencia",
+        "synchronizácia"
+      ],
+      "correct_answer": [
+        "zaťaženie"
+      ]
+    },
+    {
+      "question": "Vyberte charakteristiky špecifikované normou 10BaseT. (tri možnosti)",
+      "answers": [
+        "prenos 10 Mb/s",
+        "krútená dvojlinka",
+        "prenos viazaný na fyzické médium",
+        "maximálna dĺžka média približne 500 m",
+        "koaxiálny kábel"
+      ],
+      "correct_answer": [
+        "prenos 10 Mb/s",
+        "krútená dvojlinka",
+        "prenos viazaný na fyzické médium"
+      ]
+    },
+    {
+      "question": "Vyberte charakteristiky špecifikované normou 10Base5. (tri možnosti)",
+      "answers": [
+        "maximálna dĺžka média približne 500 m",
+        "prenos viazaný na fyzické médium",
+        "prenos 10 Mb/s",
+        "krútená dvojlinka",
+        "optické vlákno"
+      ],
+      "correct_answer": [
+        "maximálna dĺžka média približne 500 m",
+        "prenos viazaný na fyzické médium",
+        "prenos 10 Mb/s"
+      ]
+    },
+    {
+      "question": "Vyberte charakteristiky špecifikované normou 10Base2. (tri možnosti)",
+      "answers": [
+        "maximálna dĺžka média približne 200 m",
+        "prenos 10 Mb/s",
+        "prenos viazaný na fyzické médium",
+        "maximálna dĺžka média približne 500 m",
+        "bezdrôtový prenos"
+      ],
+      "correct_answer": [
+        "maximálna dĺžka média približne 200 m",
+        "prenos 10 Mb/s",
+        "prenos viazaný na fyzické médium"
+      ]
+    },
+    {
+      "question": "Ktoré informácie sú potrebné pre výpočet času potrebného na prenos súboru počítačovou sieťou? (dve možnosti)",
+      "answers": [
+        "šírka pásma spojenia",
+        "veľkosť súboru",
+        "MAC adresa",
+        "typ operačného systému"
+      ],
+      "correct_answer": [
+        "šírka pásma spojenia",
+        "veľkosť súboru"
+      ]
+    },
+    {
+      "question": "Ako dlho trvá poslať 4 MB súbor cez 1,5 Mb/s spojenie?",
+      "answers": [
+        "21.3 sekundy",
+        "2.13 sekundy",
+        "32 sekúnd",
+        "4 sekundy"
+      ],
+      "correct_answer": [
+        "21.3 sekundy"
+      ]
+    },
+    {
+      "question": "Ktoré tri faktory môžu znížiť priepustnosť siete (throughput) oproti šírke pásma? (tri možnosti)",
+      "answers": [
+        "spoľahlivosť chrbticovej gigabitovej Ethernetovej siete",
+        "zložitosť použitej metódy zapúzdrenia aplikovaný na dáta",
+        "množstvo prevádzky, ktorá aktuálne prechádza cez sieť",
+        "typ prevádzky, ktorá aktuálne prechádza cez sieť",
+        "šírka pásma WAN rozhrania do internetu",
+        "oneskorenie tvorené zariadeniami, cez ktoré prevádzka prechádza"
+      ],
+      "correct_answer": [
+        "zložitosť použitej metódy zapúzdrenia aplikovaný na dáta",
+        "množstvo prevádzky, ktorá aktuálne prechádza cez sieť",
+        "oneskorenie tvorené zariadeniami, cez ktoré prevádzka prechádza"
+      ]
+    },
+    {
+      "question": "Sieťový technik sa pripravuje na inštaláciu štruktúrovanej kabeláže pre firemnú sieť. Ktoré kritériá nie sú vôbec podstatné pri výbere vhodného sieťového média medzi zariadeniami?",
+      "answers": [
+        "operačný systém medzivrstvových zariadení nainštalovaných v sieti",
+        "prostredie, v ktorom má byť zvolené médium nainštalované",
+        "typy údajov, ktoré je potrebné pri prenose sieťou uprednostniť",
+        "cena koncových zariadení, ktoré sú použité v sieti",
+        "vzdialenosť, na akú je schopné zvolené médium preniesť signál"
+      ],
+      "correct_answer": [
+        "operačný systém medzivrstvových zariadení nainštalovaných v sieti",
+        "cena koncových zariadení, ktoré sú použité v sieti"
+      ]
+    },
+    {
+      "question": "Čo musíme spraviť, ak máme unshielded kábel a chceme zmierniť rušenie EMI?",
+      "answers": [
+        "použiť krútenie párov vodičov",
+        "odstrániť izoláciu",
+        "zvýšiť dĺžku kábla",
+        "zmeniť IP adresu"
+      ],
+      "correct_answer": [
+        "použiť krútenie párov vodičov"
+      ]
+    },
+    {
+      "question": "Aký typ kábla je zobrazený na obrázku?",
+      "answers": [
+        "FTP",
+        "UTP",
+        "STP",
+        "koaxiálny"
+      ],
+      "correct_answer": [
+        "FTP"
+      ],
+      "image": "assets/docx-media/image1.png"
+    },
+    {
+      "question": "Aký typ kábla je zobrazený na obrázku?",
+      "answers": [
+        "UTP",
+        "FTP",
+        "optický",
+        "koaxiálny"
+      ],
+      "correct_answer": [
+        "UTP"
+      ],
+      "image": "assets/docx-media/image2.png"
+    },
+    {
+      "question": "Aký typ kábla je zobrazený na obrázku?",
+      "answers": [
+        "koaxiálny",
+        "UTP",
+        "FTP",
+        "STP"
+      ],
+      "correct_answer": [
+        "koaxiálny"
+      ],
+      "image": "assets/docx-media/image3.png"
+    },
+    {
+      "question": "Ako sa nazýva komunikačná sieť prepájajúca koncové zariadenia, svojim rozsahom obmedzená maximálne na niekoľko kilometrov, najčastejšie používaná v domácnostiach, kancelárskych budovách alebo na prepojenie skupiny bodov?",
+      "answers": [
+        "LAN",
+        "WAN",
+        "MAN",
+        "PAN"
+      ],
+      "correct_answer": [
+        "LAN"
+      ]
+    },
+    {
+      "question": "Sieť, ktorá „patrí“ jednej osobe, s malým rozsahom, napr. 10 m, ktorá sa používa na prepájanie počítača s mobilom, PDA, tlačiarňou, kamerou a podobne, sa nazýva?",
+      "answers": [
+        "PAN",
+        "LAN",
+        "WAN",
+        "MAN"
+      ],
+      "correct_answer": [
+        "PAN"
+      ]
+    },
+    {
+      "question": "Ktorý z nasledujúcich typov sietí posúva token postupne medzi jednotlivými stanicami? (dve možnosti)",
+      "answers": [
+        "FDDI",
+        "Token Ring",
+        "Ethernet",
+        "Wi-Fi"
+      ],
+      "correct_answer": [
+        "FDDI",
+        "Token Ring"
+      ]
+    },
+    {
+      "question": "Na obrázku je znázornený spôsob prenosu údajov. Ako sa nazýva?",
+      "answers": [
+        "simplexný",
+        "poloduplexný",
+        "duplexný",
+        "paketový"
+      ],
+      "correct_answer": [
+        "simplexný"
+      ],
+      "image": "assets/question-images/ps_telegram-3-4.jpeg"
+    },
+    {
+      "question": "Na obrázku je znázornený spôsob prenosu údajov. Ako sa nazýva?",
+      "answers": [
+        "poloduplexný",
+        "simplexný",
+        "duplexný",
+        "asynchrónny"
+      ],
+      "correct_answer": [
+        "poloduplexný"
+      ],
+      "image": "assets/docx-media/image9.png"
+    },
+    {
+      "question": "Na obrázku je znázornený spôsob prenosu údajov. Ako sa nazýva?",
+      "answers": [
+        "paketový",
+        "simplexný",
+        "poloduplexný",
+        "duplexný"
+      ],
+      "correct_answer": [
+        "paketový"
+      ],
+      "image": "assets/docx-media/image4.png"
+    },
+    {
+      "question": "Na obrázku je znázornená fyzická topológia. Ako sa nazýva?",
+      "answers": [
+        "hviezda",
+        "zbernica",
+        "kruh",
+        "mesh"
+      ],
+      "correct_answer": [
+        "hviezda"
+      ],
+      "image": "assets/docx-media/image11.png"
+    },
+    {
+      "question": "Na obrázku je znázornená fyzická topológia. Ako sa nazýva?",
+      "answers": [
+        "zbernica",
+        "hviezda",
+        "kruh",
+        "mesh"
+      ],
+      "correct_answer": [
+        "zbernica"
+      ],
+      "image": "assets/docx-media/image13.png"
+    },
+    {
+      "question": "Na obrázku je znázornená fyzická topológia. Ako sa nazýva?",
+      "answers": [
+        "kruh",
+        "zbernica",
+        "hviezda",
+        "mesh"
+      ],
+      "correct_answer": [
+        "kruh"
+      ],
+      "image": "assets/docx-media/image12.png"
+    },
+    {
+      "question": "Na obrázku je znázornená fyzická topológia. Ako sa nazýva?",
+      "answers": [
+        "mesh",
+        "hviezda",
+        "zbernica",
+        "kruh"
+      ],
+      "correct_answer": [
+        "mesh"
+      ],
+      "image": "assets/docx-media/image10.png"
+    },
+    {
+      "question": "Ktorá topológia WAN ponúka vysokú dostupnosť a pripája len niektoré pobočky?",
+      "answers": [
+        "mesh",
+        "hub and spoke",
+        "partial mesh",
+        "point-to-point"
+      ],
+      "correct_answer": [
+        "partial mesh"
+      ]
+    },
+    {
+      "question": "Pomenujte vrstvy OSI modelu. Vrstva 1 je najnižšia.",
+      "answers": [
+        "fyzická, spojová, sieťová, transportná, relačná, prezentačná, aplikačná",
+        "aplikačná, prezentačná, relačná, transportná, sieťová, spojová, fyzická",
+        "fyzická, sieťová, transportná, aplikačná",
+        "TCP, IP, Ethernet, HTTP"
+      ],
+      "correct_answer": [
+        "fyzická, spojová, sieťová, transportná, relačná, prezentačná, aplikačná"
+      ]
+    },
+    {
+      "question": "Ktorá vrstva OSI špecifikuje spôsob zapuzdrenia pre konkrétny typ média?",
+      "answers": [
+        "spojová vrstva",
+        "sieťová vrstva",
+        "transportná vrstva",
+        "aplikačná vrstva"
+      ],
+      "correct_answer": [
+        "spojová vrstva"
+      ]
+    },
+    {
+      "question": "Ktoré tvrdenia platia o medziľahlých sieťových zariadeniach? (viac-výber)",
+      "answers": [
+        "prepájajú jednotlivé koncové zariadenia do siete",
+        "môžu smerovať dáta náhradnými cestami",
+        "môžu regenerovať a opakovať signál",
+        "sú rozhraním medzi používateľom a sieťou"
+      ],
+      "correct_answer": [
+        "prepájajú jednotlivé koncové zariadenia do siete",
+        "môžu smerovať dáta náhradnými cestami",
+        "môžu regenerovať a opakovať signál"
+      ]
+    },
+    {
+      "question": "Ktoré funkcie patria medzi základné funkcie koncových zariadení v sieti?",
+      "answers": [
+        "sú rozhraním medzi používateľom a komunikačnou sieťou",
+        "filtrujú tok dát, aby zvýšili bezpečnosť",
+        "vytvárajú dáta, ktoré potom prechádzajú sieťou",
+        "poskytujú vyhradený kanál, cez ktorý sa prenáša sieťová správa",
+        "smerujú dáta cez náhradné cesty v prípade poruchy linky"
+      ],
+      "correct_answer": [
+        "sú rozhraním medzi používateľom a komunikačnou sieťou",
+        "vytvárajú dáta, ktoré potom prechádzajú sieťou"
+      ]
+    },
+    {
+      "question": "Dáta sú prenášané cez sieťové médium vo forme jednotiek a núl. Ako vie prijímajúce zariadenie rozlíšiť začiatok a koniec rámca?",
+      "answers": [
+        "Vysielajúce zariadenie odošle najprv špeciálny signál",
+        "Prijímajúce zariadenie identifikuje začiatok rámca podľa fyzickej adresy",
+        "Vysielajúce zariadenie odošle out-of-band signál",
+        "Vysielajúce zariadenie vloží do rámca špeciálne začiatočné a koncové bity"
+      ],
+      "correct_answer": [
+        "Vysielajúce zariadenie vloží do rámca špeciálne začiatočné a koncové bity"
+      ]
+    },
+    {
+      "question": "Čo obsahuje pätka / trailer rámca?",
+      "answers": [
+        "kontrolný súčet FCS",
+        "zdrojovú IP adresu",
+        "cieľový port",
+        "TTL"
+      ],
+      "correct_answer": [
+        "kontrolný súčet FCS"
+      ]
+    },
+    {
+      "question": "Ktorá z nasledujúcich fyzických adries je vyhradená pre L2 Unicast?",
+      "answers": [
+        "00:00:00:00:00:01",
+        "FF:FF:FF:FF:FF:FF",
+        "01:00:5E:AB:C4:3A",
+        "33:33:00:00:00:01"
+      ],
+      "correct_answer": [
+        "00:00:00:00:00:01"
+      ]
+    },
+    {
+      "question": "Aká je dĺžka MAC adresy?",
+      "answers": [
+        "48 bitov",
+        "32 bitov",
+        "64 bitov",
+        "128 bitov"
+      ],
+      "correct_answer": [
+        "48 bitov"
+      ]
+    },
+    {
+      "question": "Ako sa nazýva aktívne sieťové zariadenie pracujúce na fyzickej vrstve, používané na predĺženie vzdialenosti medzi viacerými sieťovými segmentami?",
+      "answers": [
+        "opakovač",
+        "smerovač",
+        "prepínač",
+        "most"
+      ],
+      "correct_answer": [
+        "opakovač"
+      ]
+    },
+    {
+      "question": "Ako sa nazýva aktívne sieťové zariadenie pracujúce na linkovej vrstve, ktoré sa používa na prepojenie dvoch LAN segmentov?",
+      "answers": [
+        "most",
+        "opakovač",
+        "smerovač",
+        "hub"
+      ],
+      "correct_answer": [
+        "most"
+      ]
+    },
+    {
+      "question": "Ako sa nazýva proces, ktorý nastane na smerovači používajúci IPv4 protokol, pokiaľ je MTU výstupného rozhrania menšie ako vstupného?",
+      "answers": [
+        "fragmentácia",
+        "zapuzdrenie",
+        "segmentácia",
+        "broadcast"
+      ],
+      "correct_answer": [
+        "fragmentácia"
+      ]
+    },
+    {
+      "question": "Do ktorej triedy IP adries patrí IP adresa 132.25.237.14?",
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "correct_answer": [
+        "B"
+      ]
+    },
+    {
+      "question": "Do ktorej triedy IP adries patrí IP adresa 67.235.17.134?",
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "correct_answer": [
+        "A"
+      ]
+    },
+    {
+      "question": "Do ktorej triedy IP adries patrí IP adresa 237.32.92.65?",
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "correct_answer": [
+        "D"
+      ]
+    },
+    {
+      "question": "Do ktorej triedy IP adries patrí IP adresa 217.5.86.214?",
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "correct_answer": [
+        "C"
+      ]
+    },
+    {
+      "question": "Aká sieťová maska je reprezentovaná v CIDR notácií ako /24?",
+      "answers": [
+        "255.255.255.0",
+        "255.255.255.128",
+        "255.255.255.192",
+        "255.255.255.240"
+      ],
+      "correct_answer": [
+        "255.255.255.0"
+      ]
+    },
+    {
+      "question": "Aká sieťová maska je reprezentovaná v CIDR notácií ako /25?",
+      "answers": [
+        "255.255.255.0",
+        "255.255.255.128",
+        "255.255.255.192",
+        "255.255.255.240",
+        "255.255.252.0"
+      ],
+      "correct_answer": [
+        "255.255.255.128"
+      ]
+    },
+    {
+      "question": "Aká sieťová maska je reprezentovaná v CIDR notácií ako /28?",
+      "answers": [
+        "255.255.255.240",
+        "255.255.255.128",
+        "255.255.255.192",
+        "255.255.255.0"
+      ],
+      "correct_answer": [
+        "255.255.255.240"
+      ]
+    },
+    {
+      "question": "Koľko IP adries pre hostov poskytuje sieť 10.20.30.128/28?",
+      "answers": [
+        "14",
+        "16",
+        "30",
+        " hosts"
+      ],
+      "correct_answer": [
+        "14"
+      ]
+    },
+    {
+      "question": "Ktorá z nasledovných IP sietí je určená pre link-local použitie, teda dynamické prideľovanie adries bez existencie DHCP servera?",
+      "answers": [
+        "169.254.0.0/16",
+        "127.0.0.0/8",
+        "192.168.0.0/16",
+        "224.0.0.0/4"
+      ],
+      "correct_answer": [
+        "169.254.0.0/16"
+      ]
+    },
+    {
+      "question": "Ktorá IPv4 adresa v bodkovom desiatkovom zápise zodpovedá adrese 11010111.00000000.01110001.11010011 zapísanej v binárnom tvare?",
+      "answers": [
+        "209.165.201.223",
+        "198.51.100.201",
+        "192.0.2.199",
+        "203.0.113.211",
+        "215.0.113.211"
+      ],
+      "correct_answer": [
+        "215.0.113.211"
+      ]
+    },
+    {
+      "question": "Ktorá IPv4 adresa v bodkovom desiatkovom zápise zodpovedá binárnej adrese 11001011.00000000.01110001.11010011?",
+      "answers": [
+        "203.0.113.211",
+        "215.0.113.211",
+        "198.51.100.201",
+        "192.0.2.199"
+      ],
+      "correct_answer": [
+        "203.0.113.211"
+      ]
+    },
+    {
+      "question": "Aké sú vlastnosti UDP protokolu? (3 možnosti)",
+      "answers": [
+        "nespojovo orientovaný",
+        "negarantuje doručenie",
+        "má malú réžiu",
+        "spoľahlivý prenos s potvrdením",
+        "trojcestné nadviazanie spojenia"
+      ],
+      "correct_answer": [
+        "nespojovo orientovaný",
+        "negarantuje doručenie",
+        "má malú réžiu"
+      ]
+    },
+    {
+      "question": "Koľko segmentov si musia komunikujúce strany vymeniť pri úplnom ukončení TCP spojenia?",
+      "answers": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "correct_answer": [
+        "4"
+      ]
+    },
+    {
+      "question": "Aká je maximálna veľkosť záhlavia TCP segmentu?",
+      "answers": [
+        "60 B",
+        "20 B",
+        "40 B",
+        "32 B"
+      ],
+      "correct_answer": [
+        "60 B"
+      ]
+    },
+    {
+      "question": "Odosielateľ a príjemca sú na transportnej vrstve určený:",
+      "answers": [
+        "číslami portov",
+        "MAC adresami",
+        "sieťovou maskou",
+        "TLD"
+      ],
+      "correct_answer": [
+        "číslami portov"
+      ]
+    },
+    {
+      "question": "Ktoré protokoly patria na transportnú vrstvu TCP/IP? (2)",
+      "answers": [
+        "TCP",
+        "UDP",
+        "IP",
+        "HTTP",
+        "Ethernet"
+      ],
+      "correct_answer": [
+        "TCP",
+        "UDP"
+      ]
+    },
+    {
+      "question": "Čo patrí do súboru protokolov TCP/IP?",
+      "answers": [
+        "TCP",
+        "IP",
+        "UDP",
+        "HTTP"
+      ],
+      "correct_answer": [
+        "TCP",
+        "IP",
+        "UDP",
+        "HTTP"
+      ]
+    },
+    {
+      "question": "Čo z doménového mena \"www.military.gov.sk\" predstavuje TLD?",
+      "answers": [
+        "sk",
+        "gov",
+        "military",
+        "www"
+      ],
+      "correct_answer": [
+        "sk"
+      ]
+    },
+    {
+      "question": "Čo z doménového mena \"www.zahornadolina.edu.sk\" predstavuje TLD?",
+      "answers": [
+        "sk",
+        "edu",
+        "zahornadolina",
+        "www"
+      ],
+      "correct_answer": [
+        "sk"
+      ]
+    },
+    {
+      "question": "Ktorá z nasledujúcich TLD nie je generická?",
+      "answers": [
+        "com",
+        "org",
+        "net",
+        "tv",
+        "info"
+      ],
+      "correct_answer": [
+        "tv"
+      ]
+    },
+    {
+      "question": "Ktorá z nasledujúcich TLD nie je generická?",
+      "answers": [
+        "sk",
+        "com",
+        "org",
+        "net",
+        "info"
+      ],
+      "correct_answer": [
+        "sk"
+      ]
+    },
+    {
+      "question": "Na akom type name servera sa nenachádza žiadny súbor zóny?",
+      "answers": [
+        "caching-only name server",
+        "primárny name server",
+        "sekundárny name server",
+        "TLD name server"
+      ],
+      "correct_answer": [
+        "caching-only name server"
+      ]
+    },
+    {
+      "question": "Na akom type name servera môžeme editovať súbor zóny?",
+      "answers": [
+        "primárny name server",
+        "sekundárny name server",
+        "caching-only name server",
+        "root server"
+      ],
+      "correct_answer": [
+        "primárny name server"
+      ]
+    },
+    {
+      "question": "Na akých typoch name servera sú uložené údaje o TLD?",
+      "answers": [
+        "TLD name servery",
+        "root name servery",
+        "caching-only servery",
+        "lokálne resolvery"
+      ],
+      "correct_answer": [
+        "TLD name servery"
+      ]
+    },
+    {
+      "question": "Usporiadajte jednotlivé kroky neautoritatívneho DNS dotazu na doménové meno www.zoznam.sk.",
+      "answers": [
+        "klient -> lokálny DNS -> root -> TLD .sk -> autoritatívny server -> odpoveď klientovi",
+        "klient -> autoritatívny server -> root -> odpoveď",
+        "klient -> DHCP -> DNS -> odpoveď"
+      ],
+      "correct_answer": [
+        "klient -> lokálny DNS -> root -> TLD .sk -> autoritatívny server -> odpoveď klientovi"
+      ]
+    },
+    {
+      "question": "Usporiadajte jednotlivé kroky autoritatívneho DNS dotazu pre doménu www.ukf.sk.",
+      "answers": [
+        "resolver sa pýta autoritatívneho servera zóny ukf.sk a dostane finálnu odpoveď",
+        "resolver sa pýta DHCP servera",
+        "klient sa pýta FTP servera"
+      ],
+      "correct_answer": [
+        "resolver sa pýta autoritatívneho servera zóny ukf.sk a dostane finálnu odpoveď"
+      ]
+    },
+    {
+      "question": "Ako sa nazýva hlavička reprezentujúca adresu skrytého príjemcu správy?",
+      "answers": [
+        "BCC",
+        "CC",
+        "TO",
+        "FROM"
+      ],
+      "correct_answer": [
+        "BCC"
+      ]
+    },
+    {
+      "question": "Ako sa nazýva hlavička reprezentujúca adresu nie primárneho príjemcu správy?",
+      "answers": [
+        "CC",
+        "BCC",
+        "TO",
+        "FROM"
+      ],
+      "correct_answer": [
+        "CC"
+      ]
+    },
+    {
+      "question": "Nižšie je zobrazená hlavička e-mailovej správy. Z akého počítača bola táto správa odoslaná?",
+      "answers": [
+        "posta.ukf.sk",
+        "moodle.cz",
+        "spsfm.cz",
+        "inmail.ukf.sk",
+        "titan.pedf.cuni.cz"
+      ],
+      "correct_answer": [
+        "spsfm.cz"
+      ]
+    },
+    {
+      "question": "Ktorý protokol na sťahovanie e-mailov poskytuje centralizované ukladanie a zálohovanie správ, vhodný pre malé a stredné podniky?",
+      "answers": [
+        "POP",
+        "IMAP",
+        "SMTP",
+        "HTTPS"
+      ],
+      "correct_answer": [
+        "IMAP"
+      ]
+    },
+    {
+      "question": "Ako sa nazýva zoznam výnimiek, IP adries, na ktoré sa nebude aplikovať blacklist ani greylist?",
+      "answers": [
+        "DKIM",
+        "SPF",
+        "Greylist",
+        "Whitelist",
+        "RBL"
+      ],
+      "correct_answer": [
+        "Whitelist"
+      ]
+    },
+    {
+      "question": "Ktorá z nasledovných techník boja proti SPAMu v DNS publikuje verejný kľúč pre overenie identity algoritmom RSA?",
+      "answers": [
+        "DKIM",
+        "SPF",
+        "Greylist",
+        "RBL"
+      ],
+      "correct_answer": [
+        "DKIM"
+      ]
+    },
+    {
+      "question": "Ktorá z nasledovných techník boja proti SPAMu používa na rozhodovanie verejný zoznam IP adries, ktoré rozposielajú SPAM?",
+      "answers": [
+        "RBL",
+        "DKIM",
+        "SPF",
+        "Greylist"
+      ],
+      "correct_answer": [
+        "RBL"
+      ]
+    },
+    {
+      "question": "Ktorá z nasledovných techník boja proti SPAMu dočasne odmietne prijatie e-mailu?",
+      "answers": [
+        "Greylist",
+        "Whitelist",
+        "DKIM",
+        "SPF"
+      ],
+      "correct_answer": [
+        "Greylist"
+      ]
+    },
+    {
+      "question": "Medzi FTP klientom (137.68.271.92:2049) a FTP serverom (66.42.58.223:21) je nadviazané TCP spojenie a vytvorený príkazový kanál. Klient a server spolu komunikujú v aktívnom režime FTP. Po zadaní príkazu dir na strane klienta sa na server pošle informácia o vytvorení údajového kanála. Aký príkaz informuje FTP server?",
+      "answers": [
+        "PORT 137.68.271.92,8,1",
+        "DIR",
+        "LIST",
+        "PORT 66.42.58.223,0,21",
+        "PORT 137.68.271.92,2049"
+      ],
+      "correct_answer": [
+        "PORT 137.68.271.92,8,1"
+      ]
+    },
+    {
+      "question": "Ktorá bezdrôtová technológia pracuje v nelicencovanom pásme 2,4 GHz, je lacná, má nízku spotrebu a dosah na krátku vzdialenosť?",
+      "answers": [
+        "Bluetooth",
+        "Wi-Fi",
+        "GSM",
+        "WiMAX"
+      ],
+      "correct_answer": [
+        "Bluetooth"
+      ]
+    },
+    {
+      "question": "V asymetrickej kryptografii ktoré kľúčové slová sa používajú?",
+      "answers": [
+        "verejný a súkromný kľúč",
+        "symetrický a zdieľaný kľúč",
+        "session a MAC kľúč"
+      ],
+      "correct_answer": [
+        "verejný a súkromný kľúč"
+      ]
+    },
+    {
+      "question": "Aké kľúčové slová používame v asymetrickej kryptografii?",
+      "answers": [
+        "verejný kľúč",
+        "súkromný kľúč",
+        "zdieľaný kľúč",
+        "symetrický kľúč"
+      ],
+      "correct_answer": [
+        "verejný kľúč",
+        "súkromný kľúč"
+      ]
+    },
+    {
+      "question": "Ako prebieha postup digitálneho podpisu?",
+      "answers": [
+        "vytvorí sa hash správy a zašifruje sa súkromným kľúčom odosielateľa",
+        "správa sa zašifruje verejným kľúčom príjemcu bez hashu",
+        "podpis sa vytvorí MAC adresou"
+      ],
+      "correct_answer": [
+        "vytvorí sa hash správy a zašifruje sa súkromným kľúčom odosielateľa"
+      ]
+    },
+    {
+      "question": "Ktoré tri základné vlastnosti zabezpečuje elektronický podpis?",
+      "answers": [
+        "autenticita",
+        "integrita",
+        "nepopierateľnosť",
+        "dostupnosť",
+        "kompresia"
+      ],
+      "correct_answer": [
+        "autenticita",
+        "integrita",
+        "nepopierateľnosť"
+      ]
+    },
+    {
+      "question": "Aké typy SSL certifikátov poznáme?",
+      "answers": [
+        "DV",
+        "OV",
+        "EV",
+        "UDP",
+        "FTP"
+      ],
+      "correct_answer": [
+        "DV",
+        "OV",
+        "EV"
+      ]
+    },
+    {
+      "question": "Spoločnosť zvažuje, či má použiť model siete: klient/server alebo peer-to-peer. Aké sú tri charakteristiky siete typu klient-server?",
+      "answers": [
+        "Je bez centralizovanej administrácie",
+        "Je škálovateľná",
+        "Zariadenie v sieti má lepší výkon, keď pracuje zároveň ako klient aj ako server",
+        "Jednoduchšie sa vytvára",
+        "Je bezpečnejšia",
+        "Má väčšie náklady na implementáciu"
+      ],
+      "correct_answer": [
+        "Je škálovateľná",
+        "Je bezpečnejšia",
+        "Má väčšie náklady na implementáciu"
+      ]
+    },
+    {
+      "question": "Vyberte správny pojem pre nasledujúcu charakteristiku: Používatelia domácej siete využívajú existujúce elektrické vedenie pre pripojenie konkrétneho zariadenia do počítačovej siete. Využiť môžu ktorúkoľvek elektrickú zásuvku, čo šetrí náklady na inštaláciu dátovej kabeláže.",
+      "answers": [
+        "Cloud computing",
+        "Bring Your Own Device",
+        "Powerline networking",
+        "Internet of Everything"
+      ],
+      "correct_answer": [
+        "Powerline networking"
+      ]
+    },
+    {
+      "question": "Ktorý výraz pravdivo popisuje sieťovú technológiu powerline, t.j. po elektrických napäťových rozvodoch?",
+      "answers": [
+        "Bezdrôtové prístupové body používajú powerline adaptéry",
+        "Domáca sieť je nainštalovaná bez použitia akejkoľvek fyzickej kabeláže",
+        "Sieťové zariadenia sa prepájajú cez powerline adaptér pripojený do elektrickej zásuvky",
+        "Použitá je nová inteligentná elektrická kabeláž"
+      ],
+      "correct_answer": [
+        "Sieťové zariadenia sa prepájajú cez powerline adaptér pripojený do elektrickej zásuvky"
+      ]
+    },
+    {
+      "question": "Vyberte pre každý podpis správnu formu komunikácie.",
+      "answers": [
+        "zvukovo-založená služba, ktorá umožňuje používateľom doručovať ich zvukové záznamy širokej verejnosti: podcast",
+        "komunikácia medzi dvoma alebo viacerými ľuďmi prebiehajúca v reálnom čase: instant messaging",
+        "webové stránky, ktoré môžu ľudia v skupine spoločne prezerať a editovať: wiki",
+        "interaktívne stránky, prostredníctvom ktorých ľudia tvoria a zdieľajú používateľmi vytvorený obsah s priateľmi a rodinou: social media"
+      ],
+      "correct_answer": [
+        "zvukovo-založená služba, ktorá umožňuje používateľom doručovať ich zvukové záznamy širokej verejnosti: podcast",
+        "komunikácia medzi dvoma alebo viacerými ľuďmi prebiehajúca v reálnom čase: instant messaging",
+        "webové stránky, ktoré môžu ľudia v skupine spoločne prezerať a editovať: wiki",
+        "interaktívne stránky, prostredníctvom ktorých ľudia tvoria a zdieľajú používateľmi vytvorený obsah s priateľmi a rodinou: social media"
+      ]
+    },
+    {
+      "question": "Čo umožňuje NFS?",
+      "answers": [
+        "zdieľanie súborov cez sieť ako vzdialený súborový systém",
+        "odosielanie e-mailov",
+        "preklad doménových mien",
+        "šifrovanie Wi-Fi"
+      ],
+      "correct_answer": [
+        "zdieľanie súborov cez sieť ako vzdialený súborový systém"
+      ]
+    },
+    {
+      "question": "Aké výhody môže mať používanie NFS v sieti?",
+      "answers": [
+        "centrálne zdieľanie súborov",
+        "prístup k súborom zo vzdialených klientov",
+        "jednoduchšia správa dát",
+        "nahrádza DNS"
+      ],
+      "correct_answer": [
+        "centrálne zdieľanie súborov",
+        "prístup k súborom zo vzdialených klientov",
+        "jednoduchšia správa dát"
+      ]
+    },
+    {
+      "question": "Ktorá verzia NFS používala UDP a mala 32-bit veľkosť súboru?",
+      "answers": [
+        "NFSv2",
+        "NFSv3",
+        "NFSv4",
+        "CIFS"
+      ],
+      "correct_answer": [
+        "NFSv2"
+      ]
+    },
+    {
+      "question": "Ktorá verzia NFS používa TCP, 64-bit veľkosť súboru a podporuje asynchrónne zápisy na server?",
+      "answers": [
+        "NFSv3",
+        "NFSv2",
+        "NFSv4",
+        "SMB1"
+      ],
+      "correct_answer": [
+        "NFSv3"
+      ]
+    },
+    {
+      "question": "Aké vlastnosti má NFSv4?",
+      "answers": [
+        "používa TCP",
+        "má stavový protokol",
+        "podporuje silnejšiu bezpečnosť",
+        "používa iba UDP"
+      ],
+      "correct_answer": [
+        "používa TCP",
+        "má stavový protokol",
+        "podporuje silnejšiu bezpečnosť"
+      ]
+    },
+    {
+      "question": "Aké typy správ zahŕňa CIFS?",
+      "answers": [
+        "session control",
+        "file access",
+        "printer access",
+        "message notification"
+      ],
+      "correct_answer": [
+        "session control",
+        "file access",
+        "printer access",
+        "message notification"
+      ]
+    },
+    {
+      "question": "Aké vlastnosti má CIFS?",
+      "answers": [
+        "sieťové zdieľanie súborov a tlačiarní",
+        "beží nad TCP/IP",
+        "používa UNC cesty",
+        "je smerovací protokol"
+      ],
+      "correct_answer": [
+        "sieťové zdieľanie súborov a tlačiarní",
+        "beží nad TCP/IP",
+        "používa UNC cesty"
+      ]
+    },
+    {
+      "question": "Čo znamená UNC v kontexte CIFS?",
+      "answers": [
+        "Universal Naming Convention",
+        "User Network Cache",
+        "Unified Node Channel",
+        "Unique Name Code"
+      ],
+      "correct_answer": [
+        "Universal Naming Convention"
+      ]
+    },
+    {
+      "question": "V peer-to-peer sieti BitTorrent, čo znamená peer?",
+      "answers": [
+        "účastník siete, ktorý sťahuje alebo odosiela časti súboru",
+        "centrálny server",
+        "DNS záznam",
+        "šifrovací kľúč"
+      ],
+      "correct_answer": [
+        "účastník siete, ktorý sťahuje alebo odosiela časti súboru"
+      ]
+    },
+    {
+      "question": "V BitTorrent, čo znamená seed / seeder?",
+      "answers": [
+        "peer, ktorý má celý súbor a odosiela ho ostatným",
+        "peer bez žiadnych dát",
+        "centrálny index domén",
+        "typ certifikátu"
+      ],
+      "correct_answer": [
+        "peer, ktorý má celý súbor a odosiela ho ostatným"
+      ]
+    },
+    {
+      "question": "V BitTorrent, čo znamená leecher?",
+      "answers": [
+        "peer, ktorý súbor ešte sťahuje a nemá ho celý",
+        "peer s kompletným súborom",
+        "tracker server",
+        "hash súboru"
+      ],
+      "correct_answer": [
+        "peer, ktorý súbor ešte sťahuje a nemá ho celý"
+      ]
+    },
+    {
+      "question": "V BitTorrent, čo je tracker?",
+      "answers": [
+        "server, ktorý pomáha peerom nájsť sa navzájom",
+        "peer s celým súborom",
+        "šifrovací algoritmus",
+        "typ rámca"
+      ],
+      "correct_answer": [
+        "server, ktorý pomáha peerom nájsť sa navzájom"
+      ]
+    },
+    {
+      "question": "V BitTorrent, čo je swarm?",
+      "answers": [
+        "skupina peerov zdieľajúcich rovnaký torrent",
+        "jeden centrálny súborový server",
+        "DNS zóna",
+        "MAC tabuľka"
+      ],
+      "correct_answer": [
+        "skupina peerov zdieľajúcich rovnaký torrent"
+      ]
+    },
+    {
+      "question": "Aké základné časti obsahuje torrent súbor?",
+      "answers": [
+        "metainfo o súboroch",
+        "hash častí",
+        "informácie o trackerovi",
+        "SMTP hlavičku"
+      ],
+      "correct_answer": [
+        "metainfo o súboroch",
+        "hash častí",
+        "informácie o trackerovi"
+      ]
+    },
+    {
+      "question": "Počítač využíva hviezdicovú štruktúru adresárov. Pravda alebo nepravda?",
+      "answers": [
+        "nepravda",
+        "pravda"
+      ],
+      "correct_answer": [
+        "nepravda"
+      ]
+    },
+    {
+      "question": "Aké pamäťové registre poznáme?",
+      "answers": [
+        "MAR",
+        "MDR",
+        "PC",
+        "IR"
+      ],
+      "correct_answer": [
+        "MAR",
+        "MDR",
+        "PC",
+        "IR"
+      ]
+    },
+    {
+      "question": "Transportná vrstva rozkladá údaje na pakety. Pravda alebo nepravda?",
+      "answers": [
+        "nepravda",
+        "pravda"
+      ],
+      "correct_answer": [
+        "nepravda"
+      ]
+    },
+    {
+      "question": "Rozdelenie programu na vlákna definuje čo?",
+      "answers": [
+        "viacvláknové spracovanie",
+        "virtuálna pamäť",
+        "plánovanie disku",
+        "segmentácia siete"
+      ],
+      "correct_answer": [
+        "viacvláknové spracovanie"
+      ]
+    },
+    {
+      "question": "Aké problémy rieši virtuálna pamäť?",
+      "answers": [
+        "nedostatok fyzickej pamäte",
+        "izoláciu adresných priestorov procesov",
+        "spúšťanie väčších programov",
+        "výber MAC adresy"
+      ],
+      "correct_answer": [
+        "nedostatok fyzickej pamäte",
+        "izoláciu adresných priestorov procesov",
+        "spúšťanie väčších programov"
+      ]
+    },
+    {
+      "question": "Koľko existuje fáz inštrukčného cyklu?",
+      "answers": [
+        "4",
+        "2",
+        "3",
+        "7"
+      ],
+      "correct_answer": [
+        "4"
+      ]
+    },
+    {
+      "question": "Komu poskytuje správa zariadení funkcie vstupno/výstupných zariadení?",
+      "answers": [
+        "procesom a používateľským programom",
+        "iba BIOSu",
+        "iba smerovačom",
+        "DNS serverom"
+      ],
+      "correct_answer": [
+        "procesom a používateľským programom"
+      ]
+    },
+    {
+      "question": "Ktorá vrstva OSI sa zaoberá riadením siete?",
+      "answers": [
+        "sieťová vrstva",
+        "aplikačná vrstva",
+        "fyzická vrstva",
+        "prezentačná vrstva"
+      ],
+      "correct_answer": [
+        "sieťová vrstva"
+      ]
+    },
+    {
+      "question": "Veľkosť virtuálnej pamäti nesmie presahovať veľkosť fyzickej pamäti. Pravda alebo nepravda?",
+      "answers": [
+        "nepravda",
+        "pravda"
+      ],
+      "correct_answer": [
+        "nepravda"
+      ]
+    },
+    {
+      "question": "Na presun čoho slúži inštrukcia MOV?",
+      "answers": [
+        "dát medzi registrami a pamäťou",
+        "paketov medzi sieťami",
+        "súborov cez FTP",
+        "procesov medzi vláknami"
+      ],
+      "correct_answer": [
+        "dát medzi registrami a pamäťou"
+      ]
+    },
+    {
+      "question": "Aké sú stratégie / kritériá plánovania procesora?",
+      "answers": [
+        "FCFS",
+        "SJF",
+        "Round Robin",
+        "prioritné plánovanie"
+      ],
+      "correct_answer": [
+        "FCFS",
+        "SJF",
+        "Round Robin",
+        "prioritné plánovanie"
+      ]
+    },
+    {
+      "question": "Ktoré komprimačné algoritmy prihliadajú na logickú hodnotu dát?",
+      "answers": [
+        "stratové algoritmy",
+        "bezstratové algoritmy",
+        "šifrovacie algoritmy",
+        "plánovacie algoritmy"
+      ],
+      "correct_answer": [
+        "stratové algoritmy"
+      ]
+    },
+    {
+      "question": "Koľko vlákien sa v každom procese vytvorí automaticky?",
+      "answers": [
+        "jedno",
+        "dve",
+        "žiadne",
+        "štyri"
+      ],
+      "correct_answer": [
+        "jedno"
+      ]
+    },
+    {
+      "question": "Pamäťový podsystém netvorí blok adresovaných pamäťových buniek. Pravda alebo nepravda?",
+      "answers": [
+        "nepravda",
+        "pravda"
+      ],
+      "correct_answer": [
+        "nepravda"
+      ]
+    },
+    {
+      "question": "Plánovanie činnosti disku patrí do aktivity správy primárnej pamäte. Pravda alebo nepravda?",
+      "answers": [
+        "nepravda",
+        "pravda"
+      ],
+      "correct_answer": [
+        "nepravda"
+      ]
+    },
+    {
+      "question": "Označte správne typy súborových systémov.",
+      "answers": [
+        "FAT32",
+        "NTFS",
+        "ext4",
+        "TCP/IP"
+      ],
+      "correct_answer": [
+        "FAT32",
+        "NTFS",
+        "ext4"
+      ]
+    },
+    {
+      "question": "Koľko-bitová je disková adresácia pri NTFS?",
+      "answers": [
+        "64-bitová",
+        "32-bitová",
+        "16-bitová",
+        "128-bitová"
+      ],
+      "correct_answer": [
+        "64-bitová"
+      ]
+    },
+    {
+      "question": "Ktorá zbernica prepája zásuvné jednotky / plug-in cards?",
+      "answers": [
+        "PCI",
+        "USB",
+        "SATA",
+        "HDMI"
+      ],
+      "correct_answer": [
+        "PCI"
+      ]
+    },
+    {
+      "question": "Kto nastavuje segment / obsah segmentového registra?",
+      "answers": [
+        "operačný systém",
+        "DNS server",
+        "prepínač",
+        "používateľský e-mail klient"
+      ],
+      "correct_answer": [
+        "operačný systém"
+      ]
+    },
+    {
+      "question": "Čo obsahuje Petriho sieť?",
+      "answers": [
+        "miesta",
+        "prechody",
+        "hrany",
+        "tokeny"
+      ],
+      "correct_answer": [
+        "miesta",
+        "prechody",
+        "hrany",
+        "tokeny"
+      ]
+    },
+    {
+      "question": "Modul prideľovania sleduje a eviduje stav všetkých úloh v systéme. Pravda alebo nepravda?",
+      "answers": [
+        "pravda",
+        "nepravda"
+      ],
+      "correct_answer": [
+        "pravda"
+      ]
+    },
+    {
+      "question": "Koľko-stavové modely procesov poznáme?",
+      "answers": [
+        "dvojstavové, trojstavové, päťstavové a sedemstavové",
+        "iba dvojstavové",
+        "iba sedemstavové",
+        "štvorvrstvové"
+      ],
+      "correct_answer": [
+        "dvojstavové, trojstavové, päťstavové a sedemstavové"
+      ]
+    },
+    {
+      "question": "Spojová vrstva sa zaoberá prepájaním údajov do paketov. Pravda alebo nepravda?",
+      "answers": [
+        "nepravda",
+        "pravda"
+      ],
+      "correct_answer": [
+        "nepravda"
+      ]
+    },
+    {
+      "question": "Vyhľadávacia doba / seek time predstavuje čas potrebný disku na čítanie. Pravda alebo nepravda?",
+      "answers": [
+        "nepravda",
+        "pravda"
+      ],
+      "correct_answer": [
+        "nepravda"
+      ]
+    },
+    {
+      "question": "Aké prvky obsahuje Petriho sieť?",
+      "answers": [
+        "miesta",
+        "prechody",
+        "orientované hrany",
+        "tokeny"
+      ],
+      "correct_answer": [
+        "miesta",
+        "prechody",
+        "orientované hrany",
+        "tokeny"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "autotest": "part_1",
+  "id": 1,
+  "questions": [
+    {
+      "question": "Ktorý z HTTP metód použije proxy server na zisteníe aktuálnosti stránky uloženej v cache?",
+      "answers": [
+        "GET",
+        "DIFF",
+        "COMPARE",
+        "PUT",
+        "HEAD"
+      ],
+      "correct_answer": ["HEAD"]
+    },
+    {
+      "question": "Ktorý z nasledujúcich príznakov určených pre riadenie fragmentácie IP datagramu zakáže fragmentáciu?",
+      "answers": [
+        "101",
+        "010",
+        "001",
+        "111",
+        "100"
+      ],
+      "correct_answer": ["010"]
+    },
+    {
+      "question": "Na obrázku je znázornený spôsob prenosu údajov. Ako sa nazýva?",
+      "answers": [
+        "paketový",
+        "simplexný",
+        "poloduplexný",
+        "duplexný",
+        "asynchrónny"
+      ],
+      "correct_answer": ["duplexný"]
+    },
+    {
+      "question": "Vyberte pre každý podpis správnu formu komunikácie.",
+      "answers": [
+        "zvukovo-založená služba, ktorá umožňuje používateľom doručovať ich zvukové záznamy širokej verejnosti: podcast",
+        "komunikácia medzi dvoma alebo viacerými ľuďmi prebiehajúca v reálnom čase: instant messaging",
+        "webové stránky, ktoré môžu ľudia v skupine spoločne prezerať a editovať: wiki",
+        "interaktívne stránky, prostredníctvom ktorých ľudia tvoria a zdieľajú používateľmi vytvorený obsah so svojimi priateľmi a rodinou: social media"
+      ],
+      "correct_answer": [
+        "zvukovo-založená služba, ktorá umožňuje používateľom doručovať ich zvukové záznamy širokej verejnosti: podcast",
+        "komunikácia medzi dvoma alebo viacerými ľuďmi prebiehajúca v reálnom čase: instant messaging",
+        "webové stránky, ktoré môžu ľudia v skupine spoločne prezerať a editovať: wiki",
+        "interaktívne stránky, prostredníctvom ktorých ľudia tvoria a zdieľajú používateľmi vytvorený obsah so svojimi priateľmi a rodinou: social media"
+      ]
+    },
+    {
+      "question": "Aký dopad na kolíziu domén bude mať pridanie 8-portového prepínača do siete? (2 možnosti)",
+      "answers": [
+        "zvýšenie počtu broadcast domén",
+        "nemá žiadny dopad na broadcast domény",
+        "nemá žiadny dopad na kolíznu doménu",
+        "zníženie počtu kolíznych domén",
+        "zvýšenie počtu kolíznych domén"
+      ],
+      "correct_answer": ["nemá žiadny dopad na broadcast domény", "zvýšenie počtu kolíznych domén"]
+    },
+    {
+      "question": "Ktorý protokol preberá malú ponuku jednotností, centralizované ukladanie zálohovaní správ, a je vhodný pre malé a stredné podniky?",
+      "answers": [
+        "POP",
+        "IMAP",
+        "SMTP",
+        "HTTPS"
+      ],
+      "correct_answer": ["IMAP"]
+    },
+    {
+      "question": "Na základe akého fyzikálneho princípu pracujú optické vlákna?",
+      "answers": [
+        "totálna disperzia svetelného lúča",
+        "totálna reflexia svetelného lúča",
+        "parciálna refrakcia svetelného lúča",
+        "parciálna reflexia svetelného lúča"
+      ],
+      "correct_answer": ["totálna reflexia svetelného lúča"]
+    },
+    {
+      "question": "Sieťový administrátor meria priepustnosť siete kritické situácie jednotnej aplikácie. Pri meraní zistí, že priepustnosť siete (throughput) je výrazne nižšia ako šírka pásma (bandwidth). Ktoré tri faktory môžu ovplyvniť priepustnosť? (Vyberte tri)",
+      "answers": [
+        "spoľahlivosť chrbticovej (backbone) gigabitovej Ethernetovej siete",
+        "zložitosť použitej metódy zapúzdrenia aplikovaný na dáta",
+        "množstvo prevádzky, ktorá aktuálne prechádza cez sieť",
+        "typ prevádzky, ktorá aktuálne prechádza cez sieť",
+        "šírka pásma (bandwidth) WAN rozhrania do internetu",
+        "oneskorenie tvorené zariadeniami, cez ktoré prevádzka prechádza"
+      ],
+      "correct_answer": ["zložitosť použitej metódy zapúzdrenia aplikovaný na dáta", "množstvo prevádzky, ktorá aktuálne prechádza cez sieť", "oneskorenie tvorené zariadeniami, cez ktoré prevádzka prechádza"]
+    },
+    {
+      "question": "Medzi FTP klientom (92.65.78.18:2561) a FTP serverom (26.147.65.123:21) je nadviazané TCP spojenie a vytvorený príkazový kanál. Klient je v aktívnom režime FTP. Po zadaní príkazu dir na strane klienta sa na server pošle informácia o vytvorení dátového kanála. Ako vyzerá systémový FTP príkaz, ktorý informuje o tejto skutočnosti FTP server? OZNAČTE JEDNU ODPOVEĎ:",
+      "answers": [
+        "LIST",
+        "DIR",
+        "PORT 92,65,78,18,10,1",
+        "PORT 26,147,65,123,0,21",
+        "PORT 92,65,78,18,2561,0"
+      ],
+      "correct_answer": ["PORT 92,65,78,18,10,1"]
+    },
+    {
+      "question": "Ktorá z nasledujúcich vrstiev OSI modelu ponúka prenos dát od zdroja k cieľu jednou alebo viacerými sieťami?",
+      "answers": [
+        "prezentačná",
+        "transportná",
+        "spojová / linková",
+        "aplikačná",
+        "sieťová"
+      ],
+      "correct_answer": ["sieťová"]
+    },
+    {
+      "question": "Ktoré tri adresy sú privátne? (Vyberte tri.)",
+      "answers": [
+        "224.6.6.6",
+        "192.168.5.5",
+        "250.167.10.10",
+        "172.16.4.4",
+        "10.1.1.1"
+      ],
+      "correct_answer": ["192.168.5.5", "172.16.4.4", "10.1.1.1"]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "autotest": "part_7",
+  "id": 7,
+  "questions": [
+    {
+      "question": "Medzi FTP klientom (137.68.271.92:2049) a FTP serverom (66.42.58.223:21) je nadviazané TCP spojenie a vytvorený príkazový kanál. Používateľ zadá príkaz PASV. Aká bude odpoveď FTP servera, ak bude ukazovať vytvorenie dátového kanála?",
+      "answers": [
+        "Entering Passive Mode (137.68.271.98,8,1)",
+        "Entering Passive Mode (137.68.271.98, 2049)",
+        "Entering Passive Mode (66.42.58.223, 8, 2)",
+        "Entering Passive Mode (66.42.58.223, 2049)",
+        "Entering Passive Mode (66.42.58.223, 2050)"
+      ],
+      "correct_answer": ["Entering Passive Mode (66.42.58.223, 8, 2)"]
+    },
+    {
+      "question": "Ktoré sú tri rozsahy privátnych IP adries?",
+      "answers": [
+        "10.0.0.0/8",
+        "64.100.0.0/14",
+        "127.0.0.0/8",
+        "192.31.7.0/24",
+        "192.168.0.0/16",
+        "172.16.0.0/12"
+      ],
+      "correct_answer": ["10.0.0.0/8", "192.168.0.0/16", "172.16.0.0/12"]
+    },
+    {
+      "question": "Máme IP adresu 195.160.5.13/30. Koľko bitov je v nej použitých na identifikáciu siete?",
+      "answers": [
+        "30"
+      ],
+      "correct_answer": ["30"]
+    },
+    {
+      "question": "Ktorý z nasledovných algoritmov zaraďujeme k algoritmom asymetrickej kryptografie?",
+      "answers": [
+        "MD5",
+        "DES",
+        "AES",
+        "SHA-1",
+        "RSA"
+      ],
+      "correct_answer": ["RSA"]
+    },
+    {
+      "question": "Spoločnosť zvažuje, či má použiť model siete: klient/server alebo peer-to-peer. Aké sú tri charakteristiky siete typu klient server? (Vyberte tri.)",
+      "answers": [
+        "Je bez centralizovanej administrácie",
+        "Je škálovateľná",
+        "Zariadenie v sieti má lepší výkon, keď pracuje zároveň ako klient aj ako server",
+        "Jednoduchšie sa vytvára",
+        "Je bezpečnejšia",
+        "Má väčšie náklady na implementáciu"
+      ],
+      "correct_answer": ["Je škálovateľná", "Je bezpečnejšia", "Má väčšie náklady na implementáciu"]
+    },
+    {
+      "question": "Ktorá z nasledujúcich metód ochrany je najúčinnejšia pri bezdrôtových sieťach?",
+      "answers": [
+        "WPA",
+        "filtrácia MAC adries",
+        "WEP2",
+        "WEP",
+        "WPA2"
+      ],
+      "correct_answer": ["WPA2"]
+    },
+    {
+      "question": "Ktoré funkcie patria medzi základné funkcie koncových zariadení v sieti?",
+      "answers": [
+        "sú rozhraním medzi používateľom a komunikačnou sieťou.",
+        "filtrujú tok dát, aby zvýšili bezpečnosť.",
+        "vytvárajú dáta, ktoré potom prechádzajú sieťou.",
+        "poskytujú vyhradený kanál, cez ktorý sa prenáša sieťová správa.",
+        "smerujú dáta cez náhradné cesty v prípade poruchy linky."
+      ],
+      "correct_answer": ["sú rozhraním medzi používateľom a komunikačnou sieťou.", "vytvárajú dáta, ktoré potom prechádzajú sieťou."]
+    },
+    {
+      "question": "Tím sieťových odborníkov porovnáva fyzické WAN topológie pre pripojenie pobočiek ku centrále. Ktorá topológia ponúka vysokú dostupnosť a pripojenie len niektorých pobočiek?",
+      "answers": [
+        "mesh",
+        "hub and spoke",
+        "partial mesh",
+        "point-to-point"
+      ],
+      "correct_answer": ["partial mesh"]
+    },
+    {
+      "question": "Z ktorých častí pozostáva IPv4 adresa? (Vyberte dve.)",
+      "answers": [
+        "broadcastová časť (broadcast portion)",
+        "časť podsiete (subnet portion)",
+        "časť označujúca hosta (host portion)",
+        "sieťová časť (network portion)",
+        "logická časť (logical portion)"
+      ],
+      "correct_answer": ["časť označujúca hosta (host portion)", "sieťová časť (network portion)"]
+    },
+    {
+      "question": "Ktorý pojem popisuje stav siete, pri ktorom požiadavky na sieťové zdroje prevyšujú dostupnú kapacitu?",
+      "answers": [
+        "zaťaženie",
+        "nespoľahlivosť",
+        "optimalizácia",
+        "konvergencia",
+        "synchronizácia"
+      ],
+      "correct_answer": ["zaťaženie"]
+    }
+  ]
+}
